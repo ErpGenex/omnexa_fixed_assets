@@ -1,160 +1,161 @@
-1 Star,بند واجهة
-2 Star,بند واجهة
-3 Star,بند واجهة
-4 Star,بند واجهة
-5 Star,بند واجهة
-5 Star Deluxe,بند واجهة
+1 Star,1 Star
+2 Star,2 Star
+3 Star,3 Star
+4 Star,4 Star
+5 Star,5 Star
+5 Star Deluxe,5 Star Deluxe
 <,<
 <=,<=
 >,>
 >=,>=
 Accepted,مقبول
 Accounting,المحاسبة
-Accounts Manager,بند واجهة
+Accounts Manager,حسابات مدير
 Accounts Payable,الذمم الدائنة
 Accounts Receivable,الذمم المدينة
-Accounts User,بند واجهة
-Accum. Depreciation,بند واجهة
-Accumulated Depreciation,بند واجهة
-Accumulated depreciation,بند واجهة
-Accumulated depreciation account,بند واجهة
+Accounts User,حسابات مستخدم
+Accum. Depreciation,Accum. Depreciation
+Accumulated Depreciation,Accumulated Depreciation
+Accumulated depreciation,Accumulated depreciation
+Accumulated depreciation account,Accumulated depreciation account
 Acknowledged,مُقرّ به
-acquired,بند واجهة
-Acquisition,بند واجهة
-Acquisition Cost,بند واجهة
-Acquisition cost,بند واجهة
-Acquisition Date,بند واجهة
-Acquisition documents over time,بند واجهة
+acquired,acquired
+Acquisition,Acquisition
+Acquisition Cost,Acquisition Cost
+Acquisition cost,Acquisition cost
+Acquisition Date,Acquisition Date
+Acquisition documents over time,Acquisition documents over time
 Action,إجراء
-Action Payload,بند واجهة
-Action Type,إجراء النوع
+Action Payload,Action Payload
+Action Type,نوع إجراء
 Actions,إجراءات
 Active,نشط
-Actual Cost,بند واجهة
-add_asset,بند واجهة
+Actual Cost,Actual Cost
+add_asset,إضافة أصل
 Address,العنوان
 Administrator,المسؤول
-Age Weight,بند واجهة
+Age Weight,Age Weight
 Agriculture,الزراعة
 AI & Intelligence,الذكاء الاصطناعي والتحليلات
 AI Recommendation,AI التوصية
 Alert,تنبيه
 Alert Category,تنبيه الفئة
-Alert name is required.,تنبيه الاسم is مطلوب .
-Alert Time,بند واجهة
-Alert Type,تنبيه النوع
+Alert name is required.,تنبيه الاسم مطلوب
+Alert Time,تنبيه الوقت
+Alert Type,نوع تنبيه
 All,الكل
 All activities,كل الأنشطة
 All branches,كل الفروع
-Allow Photo,بند واجهة
-Allow Signature,بند واجهة
+Allow Photo,Allow Photo
+Allow Signature,السماح التوقيع
 ALM,إدارة الأصول والخصوم
-Already completed.,بند واجهة
+Already completed.,بالفعل مكتمل.
 Amended From,معدّل من
 Amount,المبلغ
-Amount exceeds remaining depreciable balance ({0}).,بند واجهة
-Amount must be positive.,يجب أن المبلغ بند واجهة.
+Amount exceeds remaining depreciable balance ({0}).,Amount exceeds remaining depreciable balance ({0}).
+Amount must be positive.,Amount must be positive.
 Analytics Dashboard,لوحة التحليلات
-Annual percentage applied to carrying amount (monthly = annual / 12). Used when method is Declining Balance.,بند واجهة / بند واجهة
-Annual Premium,بند واجهة
-Antenna ID,ID — بند واجهة
+Annual percentage applied to carrying amount (monthly = annual / 12). Used when method is Declining Balance.,Annual percentage applied to carrying amount (monthly = annual / 12). Used when method is Declining Balance.
+Annual Premium,سنوي متميز
+Antenna ID,Antenna ID
 API,واجهة API
-API Token,API — بند واجهة
+API Token,واجهة API رمز
 Approval,موافقة
+APPROVED,معتمد
 Approved,معتمد
-Area Code,بند واجهة
-Area Code must be unique per hotel property.,يجب أن بند واجهة بند واجهة.
-Area Name,بند واجهة
-Area Type,بند واجهة
-As Of,حتى
-As Of Date,As Of التاريخ
-Asset,بند واجهة
-Asset account,بند واجهة
-Asset Alert,بند واجهة
-Asset Condition Snapshot,بند واجهة
-Asset cost in books at validation time.,بند واجهة
-Asset Count,بند واجهة
-Asset Depreciation Schedule,بند واجهة
-Asset Disposal Report,تقرير بند واجهة
-Asset does not exist.,بند واجهة
-Asset Failure Event,بند واجهة
-Asset has no gross book value to derecognize.,بند واجهة
-Asset Health Formula Settings,إعدادات بند واجهة
-Asset Health Report,تقرير بند واجهة
-Asset Health Rule,بند واجهة
-Asset Inspection,بند واجهة
-Asset Inspection Template,بند واجهة
-Asset Inspection Template Line,بند واجهة
+Area Code,رمز مساحة
+Area Code must be unique per hotel property.,Area Code must be unique per hotel property.
+Area Name,اسم مساحة
+Area Type,نوع مساحة
+As Of,كـ من
+As Of Date,تاريخ كـ من
+Asset,أصل
+Asset account,أصل حساب
+Asset Alert,أصل تنبيه
+Asset Condition Snapshot,أصل شرط لقطة
+Asset cost in books at validation time.,Asset cost in books at validation time.
+Asset Count,أصل عدد
+Asset Depreciation Schedule,أصل إهلاك جدولة
+Asset Disposal Report,Asset Disposal Report
+Asset does not exist.,أصل غير موجود
+Asset Failure Event,أصل فشل حدث
+Asset has no gross book value to derecognize.,Asset has no gross book value to derecognize.
+Asset Health Formula Settings,Asset Health Formula Settings
+Asset Health Report,تقرير أصل الصحة
+Asset Health Rule,أصل الصحة قاعدة
+Asset Inspection,أصل فحص
+Asset Inspection Template,أصل فحص قالب
+Asset Inspection Template Line,أصل فحص قالب خط
 Asset Insurance,تأمين الأصول
 Asset Insurance Register,سجل تأمين الأصول
-Asset IoT Gateway Settings,إعدادات IoT — بند واجهة
-Asset is already disposed.,بند واجهة
-Asset is required.,بند واجهة
-Asset Level,بند واجهة
-Asset Lifecycle Wizard Session,بند واجهة
-Asset Lifecycle Wizards,بند واجهة
-Asset Maintenance Report,تقرير بند واجهة
-Asset Media & Attachments,بند واجهة و مرفقات
-Asset Media Attachment,بند واجهة
-Asset Meter Reading,بند واجهة
-Asset Meter Reading DocType is not installed,بند واجهة
-Asset Movement Report,تقرير بند واجهة
-Asset must belong to the same company and branch.,يجب أن بند واجهة ينتمي إلى نفس الشركة و الفرع.
-Asset Name,بند واجهة
-Asset name,بند واجهة
-Asset not found.,بند واجهة
-Asset not seen via RFID for {0}+ days — missing risk.,RFID — بند واجهة — مفقود مخاطر .
-Asset Owner,بند واجهة
-Asset Path,بند واجهة
-Asset Recommendation,بند واجهة
-Asset Register Report,تقرير سجل بند واجهة
-Asset Relationship,بند واجهة
-Asset Reliability Trend,بند واجهة
-Asset Risk Matrix,بند واجهة
-Asset Risk Register,سجل بند واجهة
-Asset Threshold Profile,بند واجهة
-Asset uses cost model; revaluation is optional under IAS 16 revaluation model.,بند واجهة
-Asset Valuation Report,تقرير بند واجهة
-Asset Work Order,بند واجهة
-Asset {0} does not exist.,بند واجهة
-"Asset, linen RFID tag, or identifier is required.",RFID — بند واجهة
-Assets,بند واجهة
-Assets by category,بند واجهة
-Assets by lifecycle status,بند واجهة
-Assets by Room,بند واجهة
-Assigned,بند واجهة
+Asset IoT Gateway Settings,إعدادات أصل Io T بوابة
+Asset is already disposed.,Asset is already disposed.
+Asset is required.,أصل مطلوب
+Asset Level,أصل مستوى
+Asset Lifecycle Wizard Session,Asset Lifecycle Wizard Session
+Asset Lifecycle Wizards,Asset Lifecycle Wizards
+Asset Maintenance Report,تقرير أصل صيانة
+Asset Media & Attachments,Asset Media & Attachments
+Asset Media Attachment,Asset Media Attachment
+Asset Meter Reading,Asset Meter Reading
+Asset Meter Reading DocType is not installed,Asset Meter Reading Doc Type is not installed
+Asset Movement Report,Asset Movement Report
+Asset must belong to the same company and branch.,يجب أن ينتمي أصل لنفس الشركة و فرع.
+Asset Name,اسم أصل
+Asset name,أصل الاسم
+Asset not found.,لم يُعثر على أصل
+Asset not seen via RFID for {0}+ days — missing risk.,Asset not seen via RFID for {0}+ days — missing risk.
+Asset Owner,أصل المالك
+Asset Path,أصل مسار
+Asset Recommendation,أصل التوصية
+Asset Register Report,تقرير سجل أصل
+Asset Relationship,Asset Relationship
+Asset Reliability Trend,Asset Reliability Trend
+Asset Risk Matrix,Asset Risk Matrix
+Asset Risk Register,سجل أصل مخاطر
+Asset Threshold Profile,أصل عتبة الملف الشخصي
+Asset uses cost model; revaluation is optional under IAS 16 revaluation model.,Asset uses cost model; revaluation is optional under IAS 16 revaluation model.
+Asset Valuation Report,Asset Valuation Report
+Asset Work Order,أصل عمل أمر
+Asset {0} does not exist.,أصل {0} غير موجود
+"Asset, linen RFID tag, or identifier is required.","Asset, linen RFID tag, or identifier is required."
+Assets,أصول
+Assets by category,أصول بواسطة فئة
+Assets by lifecycle status,Assets by lifecycle status
+Assets by Room,أصول بواسطة غرفة
+Assigned,مُسند
 Assigned To,مُسند إلى
 Assigned To Me,المُسند إليّ
 Attachments,المرفقات
 Audit,التدقيق
-Audit reconciliation wizard,بند واجهة
-audit_reconciliation,بند واجهة
-Auditor,بند واجهة
-Auto Depreciation,بند واجهة
-Auto-numbered asset code (equals document name).,بند واجهة
-Automated depreciation entries support cost model only.,بند واجهة
-Availability %,بند واجهة
+Audit reconciliation wizard,تدقيق تسوية معالج
+audit_reconciliation,تدقيق تسوية
+Auditor,مدقق
+Auto Depreciation,آلي إهلاك
+Auto-numbered asset code (equals document name).,Auto-numbered asset code (equals document name).
+Automated depreciation entries support cost model only.,آلي إهلاك قيود دعم التكلفة نموذج فقط .
+Availability %,Availability %
 Available,متاح
-Back of House,بند واجهة
+Back of House,Back of House
 Balance Sheet,الميزانية العمومية
 Bank Unmatched Statement Lines,بنود كشف بنك غير مطابقة
-Barcode,بند واجهة
-Barcode Image,بند واجهة
-Bath Mat,بند واجهة
-Bath Towel,بند واجهة
-Bedsheet,بند واجهة
+Barcode,Barcode
+Barcode Image,Barcode Image
+Bath Mat,Bath Mat
+Bath Towel,Bath Towel
+Bedsheet,Bedsheet
 Billing & collections,الفوترة والتحصيل
-Blanket,بند واجهة
+Blanket,Blanket
 Bookings & registration,الحجوزات والتسجيل
-Boolean,بند واجهة
+Boolean,Boolean
 BOQ,جدول الكميات
 Branch,الفرع
 Branch belongs to a different company.,الفرع ينتمي لشركة أخرى.
-Branch does not belong to this company.,بند واجهة
-Branch filter (optional),بند واجهة
-Branch is required — hotel demo is branch-scoped only.,الفرع is مطلوب — بند واجهة
+Branch does not belong to this company.,الفرع يفعل لا ينتمي إلى هذا الشركة.
+Branch filter (optional),الفرع تصفية (اختياري)
+Branch is required — hotel demo is branch-scoped only.,Branch is required — hotel demo is branch-scoped only.
 Branch {0} does not exist.,الفرع {0} غير موجود.
-Brand,بند واجهة
+Brand,العلامة
 Budget & cost control,الميزانية وضبط التكلفة
 Buy,المشتريات
 CAM & recoveries,المصاريف المشتركة والاستردادات
@@ -162,64 +163,64 @@ CAM Budget,ميزانية المصاريف المشتركة
 Campaign ROI,عائد الحملة
 Cancel,إلغاء
 Cancelled,ملغى
-Cannot cancel a completed wizard.,بند واجهة
-Cannot capitalize a disposed asset.,بند واجهة
-Cannot edit a {0} wizard session.,بند واجهة
-Cannot post depreciation for this asset status.,بند واجهة
-Capacity (guests),بند واجهة
+Cannot cancel a completed wizard.,لا يمكن إلغاء a مكتمل معالج.
+Cannot capitalize a disposed asset.,Cannot capitalize a disposed asset.
+Cannot edit a {0} wizard session.,لا يمكن تعديل a {0} معالج جلسة.
+Cannot post depreciation for this asset status.,لا يمكن منشور إهلاك لـ هذا أصل الحالة.
+Capacity (guests),Capacity (guests)
 Capacity Warning,السعة تحذير
-Capital Risk,بند واجهة
-Capitalization,بند واجهة
-Capitalization amount,بند واجهة
-Capitalization amount must be positive.,يجب أن بند واجهة بند واجهة.
-Capitalization date,بند واجهة
-Capitalization journal entry,بند واجهة
-Capitalize the asset before depreciation.,بند واجهة
-Capitalized cost (Dr on acquisition),بند واجهة
-Caption,بند واجهة
+Capital Risk,رأس المال مخاطر
+Capitalization,Capitalization
+Capitalization amount,Capitalization amount
+Capitalization amount must be positive.,Capitalization amount must be positive.
+Capitalization date,Capitalization date
+Capitalization journal entry,Capitalization journal entry
+Capitalize the asset before depreciation.,Capitalize the asset before depreciation.
+Capitalized cost (Dr on acquisition),Capitalized cost (Dr on acquisition)
+Caption,Caption
 Car Rental,تأجير السيارات
 Card Break,قسم
-Carrying Amount,بند واجهة
-Carrying amount,بند واجهة
-Carrying amount (IAS 16.67–72),بند واجهة
-Cash / bank account,نقدي / بند واجهة
+Carrying Amount,Carrying Amount
+Carrying amount,Carrying amount
+Carrying amount (IAS 16.67–72),Carrying amount (IAS 16.67–72)
+Cash / bank account,نقدي / بنك حساب
 Category,الفئة
-Category Code,الفئة الرمز
-Category does not exist.,بند واجهة
-Category must belong to the same company.,يجب أن الفئة ينتمي إلى نفس الشركة.
-Category Name,الفئة الاسم
-Cause,بند واجهة
-chainway,بند واجهة
+Category Code,رمز الفئة
+Category does not exist.,الفئة غير موجود
+Category must belong to the same company.,يجب أن ينتمي الفئة لنفس الشركة.
+Category Name,اسم الفئة
+Cause,Cause
+chainway,chainway
 Chart,مخطط
 Chart of Accounts,دليل الحسابات
-Check Item,بند واجهة
-City / address or geographic label,المدينة / بند واجهة
+Check Item,فحص الصنف
+City / address or geographic label,City / address or geographic label
 Claim Amount,مبلغ المطالبة
-Claim Date,بند واجهة
-Claim Status,بند واجهة
+Claim Date,تاريخ مطالبة
+Claim Status,حالة مطالبة
 Claims Register,سجل المطالبات
 Classification Code,رمز التصنيف
-Clean Storage,بند واجهة
+Clean Storage,تنظيف التخزين
 Closed,مغلق
 Collected,مجمّع
-Color,بند واجهة
+Color,لون
 Commission Accrual,استحقاق العمولات
 Commission Schedule,جدول العمولات
 Company,الشركة
-Company and floor are required.,بند واجهة
-Company filter is required.,الشركة تصفية is مطلوب .
-Company is required,الشركة is مطلوب
-Company is required.,الشركة is مطلوب.
-Company must match the selected Insurance Policy.,يجب أن الشركة بند واجهة.
-Company Name,الشركة الاسم
-Company {0} has no default currency; cannot post Journal Entry.,بند واجهة
-Comparison Operator,بند واجهة
+Company and floor are required.,الشركة و طابق مطلوبة
+Company filter is required.,الشركة تصفية مطلوب
+Company is required,الشركة مطلوب
+Company is required.,الشركة مطلوب
+Company must match the selected Insurance Policy.,Company must match the selected Insurance Policy.
+Company Name,اسم الشركة
+Company {0} has no default currency; cannot post Journal Entry.,الشركة {0} لديه لا افتراضي عملة; لا يمكن منشور يومية قيد.
+Comparison Operator,Comparison Operator
 Completed,مكتمل
 completed,مكتمل
-Completed At,مكتمل At
-Completion Date,بند واجهة
+Completed At,مكتمل في
+Completion Date,Completion Date
 Compliance,امتثال
-Compliance Basis,بند واجهة
+Compliance Basis,Compliance Basis
 Compliance checks complete,اكتملت فحوصات الامتثال
 Compliance Exceptions,استثناءات الامتثال
 Compliance Exceptions (IFRS),استثناءات الامتثال (IFRS)
@@ -227,109 +228,109 @@ Compliance Exceptions (Tax),استثناءات الامتثال (ضريبي)
 Compliance Exceptions Dashboard,لوحة استثناءات الامتثال
 Compliance Reference,امتثال المرجع
 Compliance Reports,تقارير الامتثال
-Condition,بند واجهة
-Condition Expression,بند واجهة
-Condition Rating (1-5),بند واجهة
-Condition review wizard,بند واجهة
-Condition State,بند واجهة
-Condition Weight,بند واجهة
-Conditional Branch Rule,بند واجهة
+Condition,شرط
+Condition Expression,Condition Expression
+Condition Rating (1-5),شرط التقييم (1 5)
+Condition review wizard,شرط مراجعة معالج
+Condition State,شرط الحالة
+Condition Weight,شرط وزن
+Conditional Branch Rule,Conditional Branch Rule
 Confidence,الثقة
-Confidence Score,بند واجهة
-Connected To,بند واجهة
+Confidence Score,الثقة درجة
+Connected To,متصل إلى
 Construction,المقاولات
 Construction & Engineering,المقاولات والهندسة
 Consumer Finance,التمويل الاستهلاكي
-Contact Person,بند واجهة
-Contra-asset (Cr on depreciation),بند واجهة
-Convention Center,بند واجهة
+Contact Person,Contact Person
+Contra-asset (Cr on depreciation),Contra-asset (Cr on depreciation)
+Convention Center,Convention Center
 Core ERP,ERP الأساسي
 Core Work Order,النواة عمل أمر
-Corrective,بند واجهة
+Corrective,Corrective
 Cost,التكلفة
-Cost & dates,التكلفة و بند واجهة
+Cost & dates,التكلفة و تواريخ
 Cost Amount,التكلفة المبلغ
 Cost Center,مركز التكلفة
-Cost Efficiency Weight,بند واجهة
-Cost Model,بند واجهة
+Cost Efficiency Weight,التكلفة كفاءة وزن
+Cost Model,التكلفة نموذج
 Country,الدولة
-Coverage period,بند واجهة
-Coverage Type,بند واجهة
+Coverage period,Coverage period
+Coverage Type,Coverage Type
 Create,إنشاء
 Create Alert,أنشئ تنبيه
-Create at least one Branch for company {0}.,بند واجهة
-Create Inspection,بند واجهة
-Create or review your first **Fixed Asset Category** record from this workspace.,أنشئ أو راجع أول سجل **بند واجهة** من مساحة العمل هذه.
-Create or review your first **Fixed Asset Depreciation Method** record from this workspace.,أنشئ أو راجع أول سجل **بند واجهة** من مساحة العمل هذه.
-Create or review your first **Fixed Asset Location** record from this workspace.,أنشئ أو راجع أول سجل **بند واجهة** من مساحة العمل هذه.
-Create or review your first **Fixed Asset Status** record from this workspace.,أنشئ أو راجع أول سجل **بند واجهة** من مساحة العمل هذه.
-Create or review your first **Fixed Asset** record from this workspace.,أنشئ أو راجع أول سجل **بند واجهة** من مساحة العمل هذه.
-Create or review your first **Insurance Claim** record from this workspace.,أنشئ أو راجع أول سجل **بند واجهة** من مساحة العمل هذه.
+Create at least one Branch for company {0}.,Create at least one Branch for company {0}.
+Create Inspection,أنشئ فحص
+Create or review your first **Fixed Asset Category** record from this workspace.,أنشئ أو راجع أول سجل **ثابت أصل الفئة** من مساحة العمل هذه.
+Create or review your first **Fixed Asset Depreciation Method** record from this workspace.,أنشئ أو راجع أول سجل **ثابت أصل إهلاك طريقة** من مساحة العمل هذه.
+Create or review your first **Fixed Asset Location** record from this workspace.,أنشئ أو راجع أول سجل **ثابت أصل الموقع** من مساحة العمل هذه.
+Create or review your first **Fixed Asset Status** record from this workspace.,أنشئ أو راجع أول سجل **حالة ثابت أصل** من مساحة العمل هذه.
+Create or review your first **Fixed Asset** record from this workspace.,أنشئ أو راجع أول سجل **ثابت أصل** من مساحة العمل هذه.
+Create or review your first **Insurance Claim** record from this workspace.,أنشئ أو راجع أول سجل **تأمين مطالبة** من مساحة العمل هذه.
 Create or review your first **Insurance Policy** record from this workspace.,أنشئ أو راجع أول سجل **تأمين سياسة** من مساحة العمل هذه.
 Create Work Order,أنشئ عمل أمر
-Credit account (cash / payables),بند واجهة / بند واجهة
-Credit account cannot be the same as the asset GL account.,GL — بند واجهة
-Credit account must be a leaf account.,يجب أن بند واجهة بند واجهة.
-Credit account must be a leaf GL account for this company.,يجب أن بند واجهة GL — بند واجهة.
+Credit account (cash / payables),Credit account (cash / payables)
+Credit account cannot be the same as the asset GL account.,Credit account cannot be the same as the asset GL account.
+Credit account must be a leaf account.,يجب أن دائن حساب يكون a ورقة حساب.
+Credit account must be a leaf GL account for this company.,يجب أن دائن حساب يكون a ورقة GL حساب لـ هذا الشركة.
 Credit Engine,محرك الائتمان
-"Credit for gain, debit for loss (balancing line).",بند واجهة
+"Credit for gain, debit for loss (balancing line).","Credit for gain, debit for loss (balancing line)."
 Credit Risk,مخاطر الائتمان
 Critical,حرج
-Critical Failure,بند واجهة
-Critical Threshold,بند واجهة
-Criticality,بند واجهة
-Criticality Weight,بند واجهة
+Critical Failure,حرج فشل
+Critical Threshold,حرج عتبة
+Criticality,Criticality
+Criticality Weight,Criticality Weight
 CRM,إدارة العملاء
 Cross-module operations,عمليات متكاملة
 Currency,العملة
-Current Location,بند واجهة
-Current Step,بند واجهة
-Custodian,بند واجهة
+Current Location,Current Location
+Current Step,Current Step
+Custodian,Custodian
 Custom,مخصص
 Custom Documents,المستندات المخصصة
 Customer,العميل
 Customer Portal,العميل بوابة
-Cycle Date,بند واجهة
-Cycle Number,بند واجهة
-Damage Count,بند واجهة
-Damaged,بند واجهة
+Cycle Date,تاريخ دورة
+Cycle Number,دورة الرقم
+Damage Count,Damage Count
+Damaged,Damaged
 Dashboard,لوحة معلومات
-Days ahead cannot be negative.,بند واجهة
-Days Remaining,بند واجهة
-Days Since,بند واجهة
-Days to Expiry,بند واجهة
-Declining Balance,بند واجهة
-Declining balance annual rate %,بند واجهة
-Default declining balance rate % (annual),بند واجهة
-Default depreciation,بند واجهة
-Default depreciation (IAS 16),بند واجهة
-Default depreciation method,بند واجهة
-Default GL accounts (IAS 16),GL — بند واجهة
-Default Location,بند واجهة
-Default total units (UoP),بند واجهة
-Default useful life (months),بند واجهة
-Default useful life must be at least 1 month.,يجب أن بند واجهة بند واجهة.
-Degradation Index,بند واجهة
-Degraded,بند واجهة
+Days ahead cannot be negative.,Days ahead cannot be negative.
+Days Remaining,أيام متبقٍ
+Days Since,أيام منذ
+Days to Expiry,أيام إلى انتهاء
+Declining Balance,Declining Balance
+Declining balance annual rate %,Declining balance annual rate %
+Default declining balance rate % (annual),Default declining balance rate % (annual)
+Default depreciation,افتراضي إهلاك
+Default depreciation (IAS 16),Default depreciation (IAS 16)
+Default depreciation method,افتراضي إهلاك طريقة
+Default GL accounts (IAS 16),Default GL accounts (IAS 16)
+Default Location,افتراضي الموقع
+Default total units (UoP),افتراضي الإجمالي وحدات (Uo P)
+Default useful life (months),Default useful life (months)
+Default useful life must be at least 1 month.,Default useful life must be at least 1 month.
+Degradation Index,Degradation Index
+Degraded,Degraded
 Delete,حذف
-Deluxe,بند واجهة
-Department,بند واجهة
-Depends On,بند واجهة
-Depreciable amount,بند واجهة
-Depreciation,بند واجهة
-depreciation,بند واجهة
-Depreciation Amount,بند واجهة
-Depreciation amount,بند واجهة
-Depreciation amount must be positive.,يجب أن بند واجهة بند واجهة.
-Depreciation book,بند واجهة
-Depreciation Entry,بند واجهة
-Depreciation expense,بند واجهة
-Depreciation expense account,بند واجهة
-Depreciation method,بند واجهة
-Depreciation start date,بند واجهة
-Depreciation start date cannot be before capitalization date.,بند واجهة
-Depreciation {0} — {1},بند واجهة — {1}
-Derecognition {0} — {1},بند واجهة — {1}
+Deluxe,Deluxe
+Department,قسم
+Depends On,Depends On
+Depreciable amount,Depreciable amount
+Depreciation,إهلاك
+depreciation,إهلاك
+Depreciation Amount,إهلاك المبلغ
+Depreciation amount,إهلاك المبلغ
+Depreciation amount must be positive.,Depreciation amount must be positive.
+Depreciation book,Depreciation book
+Depreciation Entry,إهلاك قيد
+Depreciation expense,إهلاك مصروف
+Depreciation expense account,إهلاك مصروف حساب
+Depreciation method,إهلاك طريقة
+Depreciation start date,إهلاك بدء التاريخ
+Depreciation start date cannot be before capitalization date.,Depreciation start date cannot be before capitalization date.
+Depreciation {0} — {1},إهلاك {0} — {1}
+Derecognition {0} — {1},Derecognition {0} — {1}
 Description,الوصف
 Design & quantities (BOQ),التصميم والكميات (جدول الكميات)
 Desk,المكتب
@@ -339,523 +340,530 @@ Development Budget,ميزانية التطوير
 Development Project,مشروع تطوير
 Development Project Register,سجل مشاريع التطوير
 Development project register,سجل مشاريع التطوير
-Device,بند واجهة
+Device,Device
 Digital Channel,رقمي قناة
-Dirty,بند واجهة
-Disposal,بند واجهة
-disposal,بند واجهة
-Disposal Date,بند واجهة
-Disposal date,بند واجهة
-Disposal Reason Code,بند واجهة
-Dispose,بند واجهة
-Disposed,بند واجهة
-disposed,بند واجهة
-Docstatus,بند واجهة
+Dirty,Dirty
+Disposal,Disposal
+disposal,disposal
+Disposal Date,Disposal Date
+Disposal date,Disposal date
+Disposal Reason Code,Disposal Reason Code
+Dispose,Dispose
+Disposed,Disposed
+disposed,disposed
+Docstatus,Docstatus
 Document,مستند
 Documents & Integration,المستندات والتكامل
 Done,منجز
-Downtime (h),بند واجهة
-Downtime (hours),بند واجهة
-Downtime Hours,بند واجهة
+Downtime (h),Downtime (h)
+Downtime (hours),Downtime (hours)
+Downtime Hours,Downtime Hours
+DRAFT,مسودة
 Draft,مسودة
 draft,مسودة
 Duplicate,نسخ
-Duplicate linen read suppressed.,بند واجهة
-Duplicate read suppressed.,بند واجهة
-Duvet,بند واجهة
+Duplicate linen read suppressed.,Duplicate linen read suppressed.
+Duplicate read suppressed.,Duplicate read suppressed.
+Duvet,Duvet
 E-Invoice,الفاتورة الإلكترونية
 Edit,تعديل
 Education,التعليم
 Email,البريد الإلكتروني
-Emergency,بند واجهة
-Enable monthly auto depreciation,بند واجهة
+Emergency,Emergency
+Enable monthly auto depreciation,تفعيل شهري آلي إهلاك
 Enabled,مفعّل
-End Date,النهاية التاريخ
-End Date cannot be before Start Date.,بند واجهة
-Energy,بند واجهة
-Engineering Attention,بند واجهة
+End Date,تاريخ النهاية
+End Date cannot be before Start Date.,النهاية التاريخ لا يمكن يكون قبل بدء التاريخ.
+Energy,Energy
+Engineering Attention,Engineering Attention
 Engineering Consulting,الاستشارات الهندسية
-Engineering Manager,بند واجهة
-Engineering Status,بند واجهة
-Engineering Zone,بند واجهة
-Enterprise Hierarchy,بند واجهة
-Entity Name,بند واجهة
-Entity Type,بند واجهة
+Engineering Manager,هندسة مدير
+Engineering Status,حالة هندسة
+Engineering Zone,هندسة منطقة
+Enterprise Hierarchy,Enterprise Hierarchy
+Entity Name,Entity Name
+Entity Type,Entity Type
 Erpgenex Property Mgmt,إدارة العقارات
 Erpgenex Realestate Dev,التطوير العقاري
 Erpgenex Realestate Sales,التسويق العقاري
 ERPGENEX — Core ERP,ERPGENEX — ERP الأساسي
 ERPGENEX — Dashboard,ERPGENEX — لوحة المعلومات
 Error Message,خطأ رسالة
-Escalate,بند واجهة
+Escalate,Escalate
 Escalation Rule,قاعدة تصعيد الإيجار
-Estimated Cost,بند واجهة
+Estimated Cost,Estimated Cost
 Event,حدث
-Event Time,بند واجهة
-Event Type,حدث النوع
-events must be a JSON list.,يجب أن بند واجهة be JSON قائمة.
-Excellent,بند واجهة
-Executed at,بند واجهة
-Execution Window,بند واجهة
+Event Time,حدث الوقت
+Event Type,نوع حدث
+events must be a JSON list.,يجب أن أحداث يكون a JSON قائمة.
+Excellent,Excellent
+Executed at,نُفّذ في
+Execution Window,Execution Window
 Executive Dashboard,لوحة المدير التنفيذية
-Expected Life Cycles,بند واجهة
+Expected Life Cycles,Expected Life Cycles
 Expired,منتهي
-Expiring Policies Report,تقرير بند واجهة
+Expiring Policies Report,Expiring Policies Report
 Explore this workspace,استكشف مساحة العمل
-External Event ID,ID — بند واجهة
-Extreme,بند واجهة
-Face Towel,بند واجهة
+External Event ID,خارجي حدث المعرّف
+Extreme,Extreme
+Face Towel,Face Towel
 Factoring,التخصيم
-Fail,بند واجهة
+Fail,Fail
 Failed,فشل
-Failure Analysis Report,تقرير بند واجهة
-Failure Count,بند واجهة
-Failure Freq,بند واجهة
-Failure Frequency,بند واجهة
-Failure Spike,بند واجهة
-Fair,بند واجهة
+Failure Analysis Report,تقرير فشل التحليل
+Failure Count,فشل عدد
+Failure Freq,Failure Freq
+Failure Frequency,فشل التكرار
+Failure Spike,Failure Spike
+Fair,Fair
 Field PWA,تطبيق الميدان
 File,ملف
 Filters,المرشحات
-Finance Asset Controller,بند واجهة
+Filters Applied,الفلاتر المطبقة
+Finance Asset Controller,Finance Asset Controller
 Finance Control Exceptions,استثناءات الضوابط المالية
 Finance Control Violations,مخالفات الضوابط المالية
 Finance Controls,الضوابط المالية
-Finance Desk,بند واجهة
+Finance Desk,مالية المكتب
 Finance Engine,محرك التمويل
 Finance Group,المجموعة المالية
 Finance SoD Blocks,حظر فصل المهام (SoD)
 Finance Workcenter,مركز عمل المالية
-First Time,بند واجهة
-Fixed,بند واجهة
-Fixed Asset,بند واجهة
-Fixed Asset Acquisition,بند واجهة
-Fixed asset acquisition {0} — {1},بند واجهة — {1}
-Fixed Asset Auto Depreciation Policy,بند واجهة
-Fixed Asset Category,بند واجهة
-Fixed Asset Depreciation Entry,بند واجهة
-Fixed Asset Depreciation Method,بند واجهة
-Fixed Asset Depreciation Posting Summary,ملخص بند واجهة
-Fixed Asset Disposal,بند واجهة
-Fixed Asset does not exist.,بند واجهة
-Fixed Asset Inspection,بند واجهة
-Fixed Asset Location,بند واجهة
-Fixed Asset Maintenance,بند واجهة
-Fixed Asset Movement Log,بند واجهة
-Fixed Asset must belong to the same company.,يجب أن بند واجهة ينتمي إلى نفس الشركة.
-Fixed Asset NBV by Category,بند واجهة
-Fixed Asset Revaluation,بند واجهة
-Fixed Asset Status,بند واجهة
-Fixed Asset Summary,ملخص بند واجهة
-Fixed Asset Transfer,بند واجهة
-Fixed Asset Write-Off,بند واجهة
+First Time,أول الوقت
+Fixed,ثابت
+Fixed Asset,ثابت أصل
+Fixed Asset Acquisition,Fixed Asset Acquisition
+Fixed asset acquisition {0} — {1},Fixed asset acquisition {0} — {1}
+Fixed Asset Auto Depreciation Policy,ثابت أصل آلي إهلاك سياسة
+Fixed Asset Category,ثابت أصل الفئة
+Fixed Asset Depreciation Entry,ثابت أصل إهلاك قيد
+Fixed Asset Depreciation Method,ثابت أصل إهلاك طريقة
+Fixed Asset Depreciation Posting Summary,ملخص ثابت أصل إهلاك ترحيل
+Fixed Asset Disposal,Fixed Asset Disposal
+Fixed Asset does not exist.,ثابت أصل غير موجود
+Fixed Asset Inspection,ثابت أصل فحص
+Fixed Asset Location,ثابت أصل الموقع
+Fixed Asset Maintenance,ثابت أصل صيانة
+Fixed Asset Movement Log,Fixed Asset Movement Log
+Fixed Asset must belong to the same company.,يجب أن ينتمي ثابت أصل لنفس الشركة.
+Fixed Asset NBV by Category,Fixed Asset NBV by Category
+Fixed Asset Revaluation,Fixed Asset Revaluation
+Fixed Asset Status,حالة ثابت أصل
+Fixed Asset Summary,ملخص ثابت أصل
+Fixed Asset Transfer,ثابت أصل تحويل
+Fixed Asset Write-Off,ثابت أصل كتابة إيقاف
 Fixed Assets,الأصول الثابتة
-Fixed assets,بند واجهة
-Fixed Assets Workcenter,بند واجهة
-Floor,بند واجهة
-Floor Label,بند واجهة
-Floor Plan,بند واجهة
-Floor Plan Image,بند واجهة
-Food & Beverage,طعام و بند واجهة
-For units-of-production method only.,بند واجهة
+Fixed assets,ثابت أصول
+Fixed Assets Workcenter,ثابت أصول مركز العمل
+Floor,طابق
+Floor Label,طابق التسمية
+Floor Plan,طابق الخطة
+Floor Plan Image,طابق الخطة صورة
+Food & Beverage,Food & Beverage
+For units-of-production method only.,لـ وحدات من إنتاج طريقة فقط.
 Form,نموذج
-From Date and To Date are required.,بند واجهة
-From Hotel Property,بند واجهة
-From Hotel Room,بند واجهة
+From Date and To Date are required.,تاريخ من التاريخ و إلى مطلوبة
+From Hotel Property,From Hotel Property
+From Hotel Room,From Hotel Room
 From Location,من الموقع
 From Property,من عقار
-From Room,بند واجهة
-From room and To room cannot be the same.,بند واجهة
-fully_depreciated,بند واجهة
-Functional Area,بند واجهة
-Functional Area must belong to the same hotel property.,يجب أن بند واجهة بند واجهة.
-Functional Location,بند واجهة
-Functional Location Name,بند واجهة
+From Room,من غرفة
+From room and To room cannot be the same.,From room and To room cannot be the same.
+fully_depreciated,fully_depreciated
+Functional Area,Functional Area
+Functional Area must belong to the same hotel property.,Functional Area must belong to the same hotel property.
+Functional Location,Functional Location
+Functional Location Name,Functional Location Name
 Further,المزيد
-Gain / Loss,بند واجهة / بند واجهة
-Gain or loss,بند واجهة
-Gain or loss on disposal (P&L),بند واجهة
-Gallery,بند واجهة
-Gate,بند واجهة
-Gateway API Key,API — بند واجهة
-Gateway ID,ID — بند واجهة
-Gateway ID and API token are required.,ID API — بند واجهة
-Gateway Name,بند واجهة
-Gateway Offline,بند واجهة
-Gateway rate limit exceeded.,بند واجهة
+Gain / Loss,Gain / Loss
+Gain or loss,Gain or loss
+Gain or loss on disposal (P&L),Gain or loss on disposal (P&L)
+Gallery,Gallery
+Gate,Gate
+Gateway API Key,بوابة واجهة API مفتاح
+Gateway ID,بوابة المعرّف
+Gateway ID and API token are required.,بوابة المعرّف و واجهة API رمز مطلوبة
+Gateway Name,اسم بوابة
+Gateway Offline,بوابة غير متصل
+Gateway rate limit exceeded.,Gateway rate limit exceeded.
 General Ledger,دفتر الأستاذ العام
-generic,بند واجهة
-Get started with Fixed Asset,بند واجهة
-Get started with Fixed Asset Category,بند واجهة
-Get started with Fixed Asset Depreciation Method,بند واجهة
-Get started with Fixed Asset Location,بند واجهة
-Get started with Fixed Asset Status,بند واجهة
-Get started with Insurance Claim,بند واجهة
-Get started with Insurance Policy,بند واجهة
+Generated at,أُنشئ في
+Generated by,أُنشئ بواسطة
+generic,generic
+Get started with Fixed Asset,ابدأ بـ ثابت أصل
+Get started with Fixed Asset Category,ابدأ بـ ثابت أصل الفئة
+Get started with Fixed Asset Depreciation Method,ابدأ بـ ثابت أصل إهلاك طريقة
+Get started with Fixed Asset Location,ابدأ بـ ثابت أصل الموقع
+Get started with Fixed Asset Status,ابدأ بـ حالة ثابت أصل
+Get started with Insurance Claim,ابدأ بـ تأمين مطالبة
+Get started with Insurance Policy,ابدأ بـ تأمين سياسة
 GL,الأستاذ العام
-GL & hierarchy,GL و بند واجهة
+GL & hierarchy,GL & hierarchy
 GL Account,حساب GL
-GL Account {0} does not exist.,GL — بند واجهة
-GL Accounts,GL — بند واجهة
-GL accounts,GL — بند واجهة
-GL accounts (override),GL — بند واجهة
+GL Account {0} does not exist.,GL حساب {0} غير موجود
+GL Accounts,GL حسابات
+GL accounts,GL حسابات
+GL accounts (override),GL accounts (override)
 Global Defaults,الإعدادات العامة
-Global Hospitality Portfolio,بند واجهة
-Good,بند واجهة
+Global Hospitality Portfolio,Global Hospitality Portfolio
+Good,Good
 Governance,الحوكمة
 Governance Overview,نظرة عامة على الحوكمة
-Gross Carrying Amount,بند واجهة
-Gross carrying amount,بند واجهة
-Gross less accumulated depreciation before derecognition.,بند واجهة
+Gross Carrying Amount,Gross Carrying Amount
+Gross carrying amount,Gross carrying amount
+Gross less accumulated depreciation before derecognition.,Gross less accumulated depreciation before derecognition.
 Guest,زائر
-Guest Rooms,بند واجهة
-Hand Towel,بند واجهة
-Handheld,بند واجهة
+Guest Rooms,Guest Rooms
+Hand Towel,Hand Towel
+Handheld,Handheld
 Handover & defects (snagging),التسليم والعيوب
 Handover Package,حزمة التسليم
-Health,بند واجهة
-Health Score,بند واجهة
-Health Status,بند واجهة
+Health,الصحة
+Health Score,الصحة درجة
+Health Status,حالة الصحة
 Healthcare,الرعاية الصحية
 Help,مساعدة
-Hierarchy,بند واجهة
+Hierarchy,Hierarchy
 High,مرتفع
 Home,الرئيسية
-Hospitality Audit Event,بند واجهة
-Hospitality Command Center,بند واجهة
-Hotel,بند واجهة
-Hotel Asset Admin,بند واجهة
-Hotel Asset Depreciation,بند واجهة
-Hotel Asset Inspection,بند واجهة
-Hotel Asset Management,بند واجهة
-Hotel Asset Operations,بند واجهة
-Hotel Asset Register,سجل بند واجهة
-Hotel Asset Transfer,بند واجهة
-Hotel asset warranty expires on {0} ({1}),بند واجهة
-Hotel Assets & Inspections,بند واجهة و بند واجهة
-Hotel Assets by Floor,بند واجهة
-Hotel Assets Dashboard,لوحة بند واجهة
-Hotel Floor Plan,بند واجهة
-Hotel Functional Area,بند واجهة
-Hotel IAS 16 Disclosure Schedule,بند واجهة
-Hotel Inspection Summary,ملخص بند واجهة
-Hotel Movement History,بند واجهة
-Hotel NBV by Property,بند واجهة
-Hotel Operational Asset Status,بند واجهة
-Hotel Property,بند واجهة
-Hotel Property does not exist.,بند واجهة
-Hotel Property must belong to the same company.,يجب أن بند واجهة ينتمي إلى نفس الشركة.
-Hotel Property must use the same branch.,يجب أن بند واجهة الاستخدام نفس الفرع.
-Hotel Room,بند واجهة
-Hotel Structure,بند واجهة
-Hotel vertical,بند واجهة
-Hotel Zone,بند واجهة
-Hotel-linked assets,بند واجهة
-Hotel-linked assets by property,بند واجهة
-Housekeeping,بند واجهة
-Housekeeping Attention,بند واجهة
-Housekeeping Status,بند واجهة
-Housekeeping Supervisor,بند واجهة
+Hospitality Audit Event,Hospitality Audit Event
+Hospitality Command Center,Hospitality Command Center
+Hotel,Hotel
+Hotel Asset Admin,Hotel Asset Admin
+Hotel Asset Depreciation,Hotel Asset Depreciation
+Hotel Asset Inspection,Hotel Asset Inspection
+Hotel Asset Management,Hotel Asset Management
+Hotel Asset Operations,Hotel Asset Operations
+Hotel Asset Register,Hotel Asset Register
+Hotel Asset Transfer,Hotel Asset Transfer
+Hotel asset warranty expires on {0} ({1}),Hotel asset warranty expires on {0} ({1})
+Hotel Assets & Inspections,Hotel Assets & Inspections
+Hotel Assets by Floor,Hotel Assets by Floor
+Hotel Assets Dashboard,Hotel Assets Dashboard
+Hotel Floor Plan,Hotel Floor Plan
+Hotel Functional Area,Hotel Functional Area
+Hotel IAS 16 Disclosure Schedule,Hotel IAS 16 Disclosure Schedule
+Hotel Inspection Summary,Hotel Inspection Summary
+Hotel Movement History,Hotel Movement History
+Hotel NBV by Property,Hotel NBV by Property
+Hotel Operational Asset Status,Hotel Operational Asset Status
+Hotel Property,Hotel Property
+Hotel Property does not exist.,Hotel Property does not exist.
+Hotel Property must belong to the same company.,Hotel Property must belong to the same company.
+Hotel Property must use the same branch.,Hotel Property must use the same branch.
+Hotel Room,Hotel Room
+Hotel Structure,Hotel Structure
+Hotel vertical,Hotel vertical
+Hotel Zone,Hotel Zone
+Hotel-linked assets,Hotel-linked assets
+Hotel-linked assets by property,Hotel-linked assets by property
+Housekeeping,Housekeeping
+Housekeeping Attention,Housekeeping Attention
+Housekeeping Status,Housekeeping Status
+Housekeeping Supervisor,Housekeeping Supervisor
 HR,الموارد البشرية
-IAS 16,بند واجهة
-IAS 16 / IFRS,بند واجهة / IFRS
-IAS 16 Disclosure Schedule,بند واجهة
-"IAS 16.30–31 — After recognition, measure at cost or revalued amount. Revaluation ledger is not automated in this version.",بند واجهة — بند واجهة
-IAS 16.43 — Choose a systematic basis when the asset is ready for use; None until policy is applied.,بند واجهة — بند واجهة
-IAS 16.43–59 — Systematic allocation of depreciable amount over useful life.,بند واجهة — بند واجهة
-IAS 16.53 — Cost less residual value (cost model).,بند واجهة — بند واجهة
-IAS 16.56 — Total expected production units for units-of-production method.,بند واجهة — بند واجهة
-"IAS 16.6 — Estimated amount currently obtainable from disposal less costs, if asset were already of age and condition at end of useful life.",بند واجهة — بند واجهة
-IAS 16.6 — Under cost model: cost less accumulated depreciation and impairment (impairment not automated here).,بند واجهة — بند واجهة
-IAS 16.72 — Consideration received.,بند واجهة — بند واجهة
-Identification,بند واجهة
-Identification (no inventory link),بند واجهة
-"If set, only this branch is processed; otherwise all company branches.",بند واجهة
+IAS 16,IAS 16
+IAS 16 / IFRS,IAS 16 / IFRS
+IAS 16 Disclosure Schedule,IAS 16 Disclosure Schedule
+"IAS 16.30–31 — After recognition, measure at cost or revalued amount. Revaluation ledger is not automated in this version.","IAS 16.30–31 — After recognition, measure at cost or revalued amount. Revaluation ledger is not automated in this version."
+IAS 16.43 — Choose a systematic basis when the asset is ready for use; None until policy is applied.,IAS 16.43 — Choose a systematic basis when the asset is ready for use; None until policy is applied.
+IAS 16.43–59 — Systematic allocation of depreciable amount over useful life.,IAS 16.43–59 — Systematic allocation of depreciable amount over useful life.
+IAS 16.53 — Cost less residual value (cost model).,IAS 16.53 — Cost less residual value (cost model).
+IAS 16.56 — Total expected production units for units-of-production method.,IAS 16.56 — Total expected production units for units-of-production method.
+"IAS 16.6 — Estimated amount currently obtainable from disposal less costs, if asset were already of age and condition at end of useful life.","IAS 16.6 — Estimated amount currently obtainable from disposal less costs, if asset were already of age and condition at end of useful life."
+IAS 16.6 — Under cost model: cost less accumulated depreciation and impairment (impairment not automated here).,IAS 16.6 — Under cost model: cost less accumulated depreciation and impairment (impairment not automated here).
+IAS 16.72 — Consideration received.,IAS 16.72 — Consideration received.
+Identification,Identification
+Identification (no inventory link),Identification (no inventory link)
+"If set, only this branch is processed; otherwise all company branches.","إذا تعيين, فقط هذا فرع هو مُعالَج; وإلا كل الشركة فروع."
 IFRS,IFRS
 IFRS & cost,IFRS و التكلفة
 IFRS 16 Liability,التزام الإيجار IFRS 16
 Image,صورة
-Image Count,بند واجهة
-Impact,بند واجهة
-Impact Score,بند واجهة
-impinj,بند واجهة
+Image Count,صورة عدد
+Impact,Impact
+Impact Score,Impact Score
+impinj,impinj
 In Progress,قيد التنفيذ
 In Use,قيد الاستخدام
-in_progress,بند واجهة
-in_use,في الاستخدام
-Incident Date,بند واجهة
-Incomplete wizard data.,بند واجهة
+in_progress,in_progress
+in_use,في استخدام
+Incident Date,Incident Date
+Incomplete wizard data.,غير مكتمل معالج بيانات.
 Industry Solutions,حلول القطاعات
-Initial inspection via Add Asset Wizard,بند واجهة
+Initial inspection via Add Asset Wizard,Initial inspection via Add Asset Wizard
 Insights,رؤى وتحليلات
-Inspect,بند واجهة
-Inspection,بند واجهة
-inspection,بند واجهة
-Inspection Compliance Report,تقرير بند واجهة
-Inspection Date,بند واجهة
-Inspection Due,بند واجهة
-Inspection Failure,بند واجهة
-Inspection Frequency (Days),بند واجهة
-Inspection Pending,بند واجهة
-Inspection Weight,بند واجهة
-Inspection-Triggered,بند واجهة
-Inspections,بند واجهة
-Inspector,بند واجهة
-Inspector sign-off,بند واجهة
-Insurance Claim,بند واجهة
+Inspect,Inspect
+Inspection,فحص
+inspection,فحص
+Inspection Compliance Report,تقرير فحص امتثال
+Inspection Date,تاريخ فحص
+Inspection Due,فحص مستحق
+Inspection Failure,فحص فشل
+Inspection Frequency (Days),فحص التكرار (أيام)
+Inspection Pending,فحص قيد الانتظار
+Inspection Weight,فحص وزن
+Inspection-Triggered,Inspection-Triggered
+Inspections,Inspections
+Inspector,Inspector
+Inspector sign-off,Inspector sign-off
+Insurance Claim,تأمين مطالبة
 Insurance Company,تأمين الشركة
-Insurance Coverage Type,بند واجهة
-Insurance Incident,بند واجهة
+Insurance Coverage Type,Insurance Coverage Type
+Insurance Incident,Insurance Incident
 Insurance Policy,تأمين سياسة
-Insurance Renewal,بند واجهة
+Insurance Renewal,Insurance Renewal
 Integration,تكامل
-Internal Code,بند واجهة
-Internal Code must match the Asset ID.,يجب أن بند واجهة ID — بند واجهة.
-Invalid company.,بند واجهة
-Invalid gateway credentials.,بند واجهة
-Invalid IoT gateway API key,IoT API — بند واجهة
-Invalid step payload JSON.,JSON — بند واجهة
-Invalid wizard step.,بند واجهة
+Internal Code,رمز داخلي
+Internal Code must match the Asset ID.,Internal Code must match the Asset ID.
+Invalid company.,الشركة. غير صالح
+Invalid gateway credentials.,Invalid gateway credentials.
+Invalid IoT gateway API key,Io T بوابة واجهة API مفتاح غير صالح
+Invalid step payload JSON.,Invalid step payload JSON.
+Invalid wizard step.,معالج خطوة. غير صالح
 Inventory & development context,المخزون وسياق التطوير
 Inventory KPI Dashboard,لوحة مؤشرات المخزون
 Inventory KPIs,مؤشرات المخزون
 Inventory Low Stock Items,أصناف منخفضة المخزون
 Inventory Reorder Needed,أصناف تحتاج إعادة طلب
-Inventory Scan Count,بند واجهة
+Inventory Scan Count,Inventory Scan Count
 Inventory Stock Items,أصناف المخزون
 IP Address,IP العنوان
-Is Active,Is نشط
-Is Group,بند واجهة
-Issue,بند واجهة
-Issued,بند واجهة
-Issued Quantity,بند واجهة
+Is Active,هو نشط
+Is Group,هو مجموعة
+Issue,مشكلة
+Issued,Issued
+Issued Quantity,Issued Quantity
 Item,الصنف
-Items,بند واجهة
+Items,أصناف
 Journal Entry,قيد يومية
 Jump to the **Analytics Dashboard** page.,انتقل إلى صفحة **لوحة التحليلات**.
-Jump to the **Asset Scan PWA** page.,انتقل إلى صفحة **PWA — بند واجهة**.
+Jump to the **Asset Scan PWA** page.,Jump to the **Asset Scan PWA** page.
 Jump to the **Executive Dashboard** page.,انتقل إلى صفحة **لوحة المدير التنفيذية**.
-Jump to the **Fixed Assets Workcenter** page.,انتقل إلى صفحة **بند واجهة**.
-Jump to the **Operations Desk** page.,انتقل إلى صفحة **بند واجهة**.
-Kitchen,بند واجهة
-Kitchen Linen,بند واجهة
+Jump to the **Fixed Assets Workcenter** page.,انتقل إلى صفحة **ثابت أصول مركز العمل**.
+Jump to the **Operations Desk** page.,انتقل إلى صفحة **عمليات المكتب**.
+Kitchen,Kitchen
+Kitchen Linen,Kitchen Linen
 Land & project charter,الأرض وميثاق المشروع
 Land Parcel,قطعة أرض
 Language,اللغة
-Last depreciation posting,بند واجهة
-Last Inspection,بند واجهة
-Last Inventory Scan,بند واجهة
-Last Laundry Cycle,بند واجهة
-Last Location,بند واجهة
+Last depreciation posting,آخر إهلاك ترحيل
+Last Inspection,آخر فحص
+Last Inventory Scan,Last Inventory Scan
+Last Laundry Cycle,Last Laundry Cycle
+Last Location,آخر الموقع
 Last Month,الشهر الماضي
-Last Reader,بند واجهة
-Last run,بند واجهة
-Last run at,بند واجهة
-Last run message,بند واجهة
-Last run status,بند واجهة
-Last Scan,بند واجهة
-Last Seen,بند واجهة
-Last Seen Assets,بند واجهة
-Last Seen At,بند واجهة
-Last Seen Time,بند واجهة
-Last target posting date,بند واجهة
-Last Update,بند واجهة
+Last Reader,Last Reader
+Last run,آخر تشغيل
+Last run at,آخر تشغيل في
+Last run message,آخر تشغيل رسالة
+Last run status,آخر تشغيل الحالة
+Last Scan,Last Scan
+Last Seen,Last Seen
+Last Seen Assets,Last Seen Assets
+Last Seen At,Last Seen At
+Last Seen Time,Last Seen Time
+Last target posting date,آخر هدف ترحيل التاريخ
+Last Update,آخر تحديث
 Last Week,الأسبوع الماضي
-Laundry,بند واجهة
-Laundry cycle #{0},بند واجهة
-Laundry Vendor,بند واجهة
+Laundry,Laundry
+Laundry cycle #{0},Laundry cycle #{0}
+Laundry Vendor,Laundry Vendor
 Lead acquisition & qualification,اكتساب العملاء وتأهيلهم
-Leaf categories should define all three; used when creating assets unless overridden on the asset.,بند واجهة
-Leaf category requires {0}.,يتطلب بند واجهة {0}.
+Leaf categories should define all three; used when creating assets unless overridden on the asset.,Leaf categories should define all three; used when creating assets unless overridden on the asset.
+Leaf category requires {0}.,يتطلب ورقة فئة {0}.
 Leasing & occupancy (IFRS 16 / IPSAS rent),التأجير والإشغال (IFRS 16 / IPSAS)
 Leasing Finance,التمويل التأجيري
 Leasing Mandate,تفويض تأجير
-Left,بند واجهة
-Lifecycle,بند واجهة
-Lifecycle Cost,بند واجهة
-Lifecycle Cost Intelligence,بند واجهة
-Lifecycle Stage,بند واجهة
-Linen Dashboard,لوحة بند واجهة
-Linen Issue Batch,بند واجهة
-Linen Item,بند واجهة
-Linen item not found for RFID tag.,RFID — بند واجهة
-Linen Laundry Cycle,بند واجهة
-Linen Movement,بند واجهة
-Linen Name,بند واجهة
-Linen Shortage Alert,بند واجهة
-"LINEN SHORTAGE: {0} {1} missing (issued {2}, returned {3}).",بند واجهة
-Linen Type,بند واجهة
-Linen {0} has {1} wash cycles remaining.,بند واجهة
-Linen {0}: {1} wash cycles remaining — plan replacement.,بند واجهة — بند واجهة
-Linked ERPGenEx Maintenance Core work order (set by bridge; no cross-app Link).,بند واجهة
+Left,يسار
+Lifecycle,Lifecycle
+Lifecycle Cost,Lifecycle Cost
+Lifecycle Cost Intelligence,Lifecycle Cost Intelligence
+Lifecycle Stage,Lifecycle Stage
+Linen Dashboard,Linen Dashboard
+Linen Issue Batch,Linen Issue Batch
+Linen Item,Linen Item
+Linen item not found for RFID tag.,Linen item not found for RFID tag.
+Linen Laundry Cycle,Linen Laundry Cycle
+Linen Movement,Linen Movement
+Linen Name,Linen Name
+Linen Shortage Alert,Linen Shortage Alert
+"LINEN SHORTAGE: {0} {1} missing (issued {2}, returned {3}).","LINEN SHORTAGE: {0} {1} missing (issued {2}, returned {3})."
+Linen Type,Linen Type
+Linen {0} has {1} wash cycles remaining.,Linen {0} has {1} wash cycles remaining.
+Linen {0}: {1} wash cycles remaining — plan replacement.,Linen {0}: {1} wash cycles remaining — plan replacement.
+Linked ERPGenEx Maintenance Core work order (set by bridge; no cross-app Link).,Linked ERPGen Ex Maintenance Core work order (set by bridge; no cross-app Link).
 List,قائمة
-Live Asset Tracking,بند واجهة
-Load,بند واجهة
-Lobby,بند واجهة
+Live Asset Tracking,مباشر أصل تتبع
+Load,تحميل
+Lobby,Lobby
 Local,محلي
 Location,الموقع
-Location correction wizard,بند واجهة
-Location Name,الموقع الاسم
-Location Path,بند واجهة
-Location Type,الموقع النوع
-location_correction,بند واجهة
+Location correction wizard,Location correction wizard
+Location Name,اسم الموقع
+Location Path,الموقع مسار
+Location Type,نوع الموقع
+location_correction,location_correction
 Login,تسجيل الدخول
 Login required,تسجيل الدخول مطلوب
 Logout,تسجيل الخروج
-Loss Investigation,بند واجهة
+Loss Investigation,Loss Investigation
 Low,منخفض
 Maintenance,صيانة
 maintenance,صيانة
-Maintenance Burden,بند واجهة
-Maintenance Cost to Date,صيانة التكلفة إلى التاريخ
-Maintenance Events,بند واجهة
-Maintenance Strategy,بند واجهة
-Maintenance Type,صيانة النوع
-Maintenance Weight,بند واجهة
+Maintenance Burden,Maintenance Burden
+Maintenance Cost to Date,تاريخ صيانة التكلفة إلى
+Maintenance Events,صيانة أحداث
+Maintenance Strategy,صيانة استراتيجية
+Maintenance Type,نوع صيانة
+Maintenance Weight,صيانة وزن
 Maintenance — service requests,الصيانة — طلبات الخدمة
-maintenance_return,صيانة ارجع
-maintenance_send,بند واجهة
-Major Issue,بند واجهة
+maintenance_return,صيانة عائد
+maintenance_send,maintenance_send
+Major Issue,رئيسي مشكلة
 Management Agreement,اتفاقية إدارة
-Mandatory,بند واجهة
+Mandatory,Mandatory
 Manual Action,يدوي إجراء
 Manufacturing,التصنيع
-Mattress Protector,بند واجهة
-Max assets per run,بند واجهة
-Max assets per run must be at least 1.,يجب أن بند واجهة بند واجهة.
-Maximum Value,بند واجهة
-Measurement model,بند واجهة
-"Media Files (Images, Videos, Documents)",بند واجهة
-Media Type,بند واجهة
+Mattress Protector,Mattress Protector
+Max assets per run,Max assets per run
+Max assets per run must be at least 1.,Max assets per run must be at least 1.
+Maximum Value,الحد الأقصى القيمة
+Measurement model,Measurement model
+"Media Files (Images, Videos, Documents)","Media Files (Images, Videos, Documents)"
+Media Type,Media Type
 Medium,متوسط
 Menu,القائمة
 Message,رسالة
-Meter Type,بند واجهة
-meter_type is required,بند واجهة
-Method Name,بند واجهة
-Method Type,بند واجهة
-Minimum Value,بند واجهة
-Minor Issue,بند واجهة
-Mismatch,بند واجهة
+Meter Type,Meter Type
+meter_type is required,meter_type is required
+Method Name,اسم طريقة
+Method Type,نوع طريقة
+Minimum Value,الحد الأدنى القيمة
+Minor Issue,ثانوي مشكلة
+Mismatch,Mismatch
 Missing,مفقود
-Missing Asset,بند واجهة
-Missing Assets,بند واجهة
-Missing Linen,بند واجهة
-Missing Quantity,مفقود الكمية
-Missing Scan,بند واجهة
-Mixed Use,بند واجهة
+Missing Asset,أصل مفقود
+Missing Assets,أصول مفقود
+Missing Linen,Missing Linen
+Missing Quantity,الكمية مفقود
+Missing Scan,Missing Scan
+Mixed Use,Mixed Use
 Mobile,الجوال
 Moderate,متوسط
-Monitor,بند واجهة
-Monitoring,بند واجهة
-Monitoring Enabled,بند واجهة
-Month End,بند واجهة
-Month Start,بند واجهة
+Monitor,مراقبة
+Monitoring,مراقبة
+Monitoring Enabled,مراقبة مفعّل
+Month End,شهر النهاية
+Month Start,شهر بدء
 Mortgage Finance,التمويل العقاري
-Movement Time,بند واجهة
-Movement Type,بند واجهة
-MTBF (h),بند واجهة
-MTBF (hours),بند واجهة
-MTTR (h),بند واجهة
-MTTR (hours),بند واجهة
+Movement Time,Movement Time
+Movement Type,Movement Type
+MTBF (h),MTBF (h)
+MTBF (hours),MTBF (hours)
+MTTR (h),MTTR (h)
+MTTR (hours),MTTR (hours)
 My work,عملي
 Name,الاسم
-NBV,بند واجهة
-Net Book Value,بند واجهة
-Network Path,بند واجهة
+NBV,NBV
+Net Book Value,Net Book Value
+Network Path,شبكة مسار
 New,جديد
-New End Date,جديد النهاية التاريخ
-NFC identifier,NFC — بند واجهة
-NFC tag UID or NDEF payload reference (mobile readiness).,NFC — بند واجهة
-No asset or linen found for RFID tag.,RFID — بند واجهة
-No branch found for company {0}.,بند واجهة
-No Data,بند واجهة
-No leaf Fixed Asset Category with GL accounts found for company {0}.,GL — بند واجهة
-No suitable leaf GL account for acquisition credit (exclude asset accounts) for company {0}.,GL — بند واجهة
+New End Date,تاريخ جديد النهاية
+NFC identifier,معرّف NFC
+NFC tag UID or NDEF payload reference (mobile readiness).,NFC tag UID or NDEF payload reference (mobile readiness).
+No asset or linen found for RFID tag.,No asset or linen found for RFID tag.
+No branch found for company {0}.,لا فرع وُجد لـ الشركة {0}.
+No Data,لا بيانات
+No leaf Fixed Asset Category with GL accounts found for company {0}.,لا ورقة ثابت أصل الفئة مع GL حسابات وُجد لـ الشركة {0}.
+No suitable leaf GL account for acquisition credit (exclude asset accounts) for company {0}.,No suitable leaf GL account for acquisition credit (exclude asset accounts) for company {0}.
 None,لا شيء
-Normal,بند واجهة
-Not permitted.,بند واجهة
-Not Scanned,بند واجهة
+Normal,Normal
+Not permitted.,Not permitted.
+Not Scanned,Not Scanned
 Notes,ملاحظات
 Notifications,الإشعارات
 Number Card,بطاقة رقمية
-Number of Floors,بند واجهة
-Numeric,بند واجهة
+Number of Floors,Number of Floors
+Numeric,Numeric
 Occupancy,الإشغال
 Occupied,مشغول
-Office,بند واجهة
-Offline,بند واجهة
-Offline event already synced.,بند واجهة
-Old Parent,بند واجهة
+Office,مكتب
+Offline,غير متصل
+Offline event already synced.,غير متصل حدث بالفعل متزامن.
+Old Parent,قديم أب
 Omnexa Accounting Settings,إعدادات محاسبة Omnexa
 Omnexa Marketplace Settings,إعدادات سوق Omnexa
 Omnexa Purchase Settings,إعدادات مشتريات Omnexa
 Omnexa Sales Settings,إعدادات مبيعات Omnexa
 Omnexa Settings,إعدادات Omnexa
 Omnexa Stock Settings,إعدادات مخزون Omnexa
-Online,بند واجهة
-Only capitalized assets can be derecognized.,بند واجهة
-Only System Manager can run this action.,بند واجهة
+Online,متصل
+Only capitalized assets can be derecognized.,Only capitalized assets can be derecognized.
+Only System Manager can run this action.,فقط النظام مدير يمكن تشغيل هذا إجراء.
 Open,مفتوح
-open,فتح
+open,مفتوح
 Open Analytics Dashboard,لوحة فتح التحليلات
-Open asset alerts,بند واجهة
-Open Asset Scan PWA,PWA — بند واجهة
-Open Executive Dashboard,لوحة بند واجهة
-Open Fixed Assets Workcenter,بند واجهة
-Open Operations Desk,بند واجهة
+Open asset alerts,فتح أصل تنبيهات
+Open Asset Scan PWA,Open Asset Scan PWA
+Open Executive Dashboard,لوحة فتح تنفيذي
+Open Fixed Assets Workcenter,فتح ثابت أصول مركز العمل
+Open Operations Desk,فتح عمليات المكتب
 Open report Compliance Exceptions Dashboard,فتح تقرير لوحة استثناءات الامتثال
-Open report Expiring Policies Report,فتح تقرير تقرير بند واجهة
-Open report Uninsured Assets Report,فتح تقرير تقرير بند واجهة
+Open report Expiring Policies Report,Open report Expiring Policies Report
+Open report Uninsured Assets Report,Open report Uninsured Assets Report
 Open Work Order,فتح عمل أمر
-Operating Cycles,بند واجهة
+Operating Cycles,Operating Cycles
 Operating Scenarios,سيناريوهات التشغيل
-Operational,بند واجهة
-Operational Monitoring,بند واجهة
+Operational,Operational
+Operational Monitoring,Operational Monitoring
 Operational Risk,المخاطر التشغيلية
-Operational Status,بند واجهة
-Operations,بند واجهة
-Operations Desk,بند واجهة
-Optional defaults copied to new assets in this category (can be overridden per asset).,بند واجهة
+Operational Status,Operational Status
+Operations,عمليات
+Operations Desk,عمليات المكتب
+Optional defaults copied to new assets in this category (can be overridden per asset).,Optional defaults copied to new assets in this category (can be overridden per asset).
 Other,أخرى
-Out of Service,بند واجهة
+Out of Service,خارج من خدمة
 Overdue,متأخر
 Overview,نظرة عامة
 Owner,المالك
 Owner reporting & trust accounting,تقارير الملاك والحسابات الائتمانية
 Owner Statement,كشف حساب المالك
-Parallel depreciation ledger (SAP FI-AA multi-book). Default Local — existing assets unchanged.,بند واجهة — بند واجهة
-Parent Asset,بند واجهة
-Parent asset cannot be the same asset.,بند واجهة
-Parent asset does not exist.,بند واجهة
-Parent asset must belong to the same company.,يجب أن بند واجهة ينتمي إلى نفس الشركة.
-Parent Category,بند واجهة
-Parent category must belong to the same company.,يجب أن بند واجهة ينتمي إلى نفس الشركة.
-Parent Location,بند واجهة
-Parent-Child,بند واجهة
-Parking,بند واجهة
-Partial Shutdown,بند واجهة
-Pass,بند واجهة
-Pattern Drift,بند واجهة
-Payload JSON,JSON — بند واجهة
+Page,صفحة
+Parallel depreciation ledger (SAP FI-AA multi-book). Default Local — existing assets unchanged.,Parallel depreciation ledger (SAP FI-AA multi-book). Default Local — existing assets unchanged.
+Parent Asset,أب أصل
+Parent asset cannot be the same asset.,Parent asset cannot be the same asset.
+Parent asset does not exist.,أب أصل غير موجود
+Parent asset must belong to the same company.,يجب أن ينتمي أب أصل لنفس الشركة.
+Parent Category,أب الفئة
+Parent category must belong to the same company.,يجب أن ينتمي أب فئة لنفس الشركة.
+Parent Location,أب الموقع
+Parent-Child,أب فرعي
+Parking,Parking
+Partial Shutdown,Partial Shutdown
+Pass,Pass
+Pattern Drift,Pattern Drift
+Payload JSON,Payload JSON
 Payment Entry,سند قبض/صرف
 Payment Plan Item,بند خطة السداد
+PENDING,قيد الانتظار
 Pending,قيد الانتظار
 Pending Approval,قيد الانتظار موافقة
 Pending Review,قيد الانتظار مراجعة
-Period (YYYY-MM),بند واجهة
+PENDING_APPROVAL,قيد الموافقة
+Period (YYYY-MM),Period (YYYY-MM)
 Permit Milestone,معلم التصريح
 Phone,الهاتف
-Photo,بند واجهة
-Photo / attachment,بند واجهة / مرفق
-Photos & documents,بند واجهة و المستندات
-Pillowcase,بند واجهة
+Photo,Photo
+Photo / attachment,Photo / attachment
+Photos & documents,Photos & documents
+Pillowcase,Pillowcase
 Planned,مخطط
 planned,مخطط
 Planned End,مخطط النهاية
-Planned End cannot be before Planned Start.,بند واجهة
+Planned End cannot be before Planned Start.,مخطط النهاية لا يمكن يكون قبل مخطط بدء.
 Planned Start,مخطط بدء
-Plant,بند واجهة
+Plant,مصنع
 Platform & Administration,المنصة والإدارة
 PMC Lease Liability Schedule,جدول التزام الإيجار IFRS 16
 PMC Leasing Mandate,تفويض تأجير
@@ -870,64 +878,64 @@ PMC Rent Aging,أعمار الإيجارات
 PMC Rent Billing Register,سجل فوترة الإيجار
 PMC Rent Roll,سجل الإيجارات
 PMC Rental Contract Register,سجل عقود الإيجار
-Policy name is required.,سياسة الاسم is مطلوب .
+Policy name is required.,سياسة الاسم مطلوب
 Policy Number,سياسة الرقم
 Policy Reference,مرجع الوثيقة
-Policy Status,سياسة الحالة
-Pool,بند واجهة
-Pool Towel,بند واجهة
-Poor,بند واجهة
+Policy Status,حالة سياسة
+Pool,مجموعة
+Pool Towel,Pool Towel
+Poor,Poor
 Portfolio & asset registry,المحفظة وسجل الأصول
-Posted depreciation trend,بند واجهة
+Posted depreciation trend,Posted depreciation trend
 Posting,ترحيل
-Posting Date,ترحيل التاريخ
+Posting Date,تاريخ ترحيل
 Posting date,تاريخ الترحيل
-Posting date cannot be before depreciation start date on the asset.,بند واجهة
+Posting date cannot be before depreciation start date on the asset.,Posting date cannot be before depreciation start date on the asset.
 Posting Reference,ترحيل المرجع
-Postings,بند واجهة
-Predictive,بند واجهة
-Predictive maintenance for {0},بند واجهة
-Pressure,بند واجهة
-Preventive,بند واجهة
-Previous asset status,بند واجهة
+Postings,Postings
+Predictive,Predictive
+Predictive maintenance for {0},Predictive maintenance for {0}
+Pressure,Pressure
+Preventive,Preventive
+Previous asset status,السابق أصل الحالة
 Priority,الأولوية
-Probability Score,بند واجهة
-Problem,بند واجهة
-Proceeds,بند واجهة
-Proceeds & GL,بند واجهة و GL
-Proceeds (cash),بند واجهة
+Probability Score,Probability Score
+Problem,مشكلة
+Proceeds,Proceeds
+Proceeds & GL,Proceeds & GL
+Proceeds (cash),Proceeds (cash)
 Processing,قيد المعالجة
 Procurement link,المشتريات رابط
 Procurement Reference,المشتريات المرجع
 Profile,الملف الشخصي
-Profile Name,الملف الشخصي الاسم
+Profile Name,اسم الملف الشخصي
 Profit and Loss,الأرباح والخسائر
-Profit and loss expense (Dr on depreciation),بند واجهة
+Profit and loss expense (Dr on depreciation),ربح و خسارة مصروف (Dr في إهلاك)
 Project EV,القيمة المكتسبة للمشروع
 Projects & Services,المشاريع والخدمات
 Projects PM,إدارة المشاريع
 Property,عقار
 Property Management,إدارة العقارات
-Property Name,عقار الاسم
+Property Name,اسم عقار
 Property Sales Booking Register,سجل حجوزات البيع
 Property Sales Lead,عميل مبيعات عقارية
-Property Type,عقار النوع
-"Property, plant and equipment — cost or revaluation model; depreciate depreciable amount over useful life.",بند واجهة — بند واجهة
-Provide revalued amount or condition assessment.,بند واجهة
-Provide SVG content or attach a floor plan image.,بند واجهة
-Provider,مزود
-Purchase Date,شراء التاريخ
+Property Type,نوع عقار
+"Property, plant and equipment — cost or revaluation model; depreciate depreciable amount over useful life.","Property, plant and equipment — cost or revaluation model; depreciate depreciable amount over useful life."
+Provide revalued amount or condition assessment.,Provide revalued amount or condition assessment.
+Provide SVG content or attach a floor plan image.,Provide SVG content or attach a floor plan image.
+Provider,المزود
+Purchase Date,تاريخ شراء
 Purchase Invoice,فاتورة شراء
 Purchase Order,شراء أمر
 Purchase Register,سجل المشتريات
-Purchased,بند واجهة
-QR Code,QR الرمز
+Purchased,Purchased
+QR Code,رمز QR
 QR Code Image,QR الرمز صورة
-QR payload,بند واجهة
+QR payload,QR payload
 Quality Result,الجودة النتيجة
-Quality Score,بند واجهة
-Quantities,بند واجهة
-Rapid Degradation,بند واجهة
+Quality Score,الجودة درجة
+Quantities,Quantities
+Rapid Degradation,Rapid Degradation
 RE BOQ,جدول كميات التطوير
 RE Development,التطوير العقاري
 RE Handover Package,حزمة التسليم
@@ -938,114 +946,115 @@ RE Subcontract Commitment,التزام مقاول باطن
 RE Unit Inventory,مخزون وحدات التطوير
 RE unit inventory (sales),مخزون وحدات البيع
 RE Unit Inventory Overview,نظرة عامة على مخزون الوحدات
-Reader,بند واجهة
-Reader Device,بند واجهة
-Reader ID,ID — بند واجهة
-Reader Name,بند واجهة
-Reader Type,بند واجهة
-Reading Time,بند واجهة
-Ready,بند واجهة
+Reader,Reader
+Reader Device,Reader Device
+Reader ID,Reader ID
+Reader Name,Reader Name
+Reader Type,Reader Type
+Reading Time,Reading Time
+Ready,جاهز
 Real Estate,العقارات
 Reason,السبب
-Reclassified,بند واجهة
-Recommend Shutdown,بند واجهة
+Reclassified,Reclassified
+Recommend Shutdown,Recommend Shutdown
 Recommendation,التوصية
-Recommendation Date,التوصية التاريخ
-Recommendations,بند واجهة
+Recommendation Date,تاريخ التوصية
+Recommendations,Recommendations
 Recurrence,تكرار
-Redundant,بند واجهة
-Reference DocType,نوع المستند المرجعي
+Redundant,Redundant
+Reference DocType,Reference Doc Type
 Reference Doctype,المرجع نوع المستند
-Reference Name,المرجع الاسم
+Reference Name,اسم المرجع
 Refresh,تحديث
-Registration,بند واجهة
+Registration,تسجيل
+REJECTED,مرفوض
 Rejected,مرفوض
-Related Asset,بند واجهة
-Relationship Type,بند واجهة
-Reliability %,بند واجهة
-Reliability & Health,بند واجهة و بند واجهة
-Reliability Report,تقرير بند واجهة
-Reliability Score,بند واجهة
-Reliability Weight,بند واجهة
+Related Asset,Related Asset
+Relationship Type,Relationship Type
+Reliability %,Reliability %
+Reliability & Health,Reliability & Health
+Reliability Report,Reliability Report
+Reliability Score,Reliability Score
+Reliability Weight,Reliability Weight
 Reload,إعادة تحميل
 Remarks,ملاحظات
-Renewal Date,بند واجهة
+Renewal Date,Renewal Date
 Rent Aging,أعمار الإيجارات
 Rent billing register,سجل فوترة الإيجار
 Rent Billing Run,تشغيل فوترة الإيجار
 Rent Roll,سجل الإيجارات
 Rental Contract,عقد إيجار
 Rental contract register,سجل عقود الإيجار
-Repair,بند واجهة
-Repair Efficiency,بند واجهة
-Repeated,بند واجهة
-Replace,بند واجهة
-Replacement candidate: low NBV ratio or poor health.,بند واجهة
-Replacement Forecast Report,تقرير بند واجهة
-Replacement Projection,بند واجهة
-Replacement Recommendation,بند واجهة
-Replacement Warning,بند واجهة
+Repair,إصلاح
+Repair Efficiency,إصلاح كفاءة
+Repeated,Repeated
+Replace,Replace
+Replacement candidate: low NBV ratio or poor health.,Replacement candidate: low NBV ratio or poor health.
+Replacement Forecast Report,Replacement Forecast Report
+Replacement Projection,Replacement Projection
+Replacement Recommendation,Replacement Recommendation
+Replacement Warning,Replacement Warning
 Report,تقرير
-Requested,بند واجهة
+Requested,مطلوب
 Requires Work Order,يتطلب عمل أمر
 Reservation register,سجل الحجوزات
 Reservations & unit holds,الحجوزات وحجز الوحدات
-Residual value,بند واجهة
-Residual value cannot exceed acquisition cost.,بند واجهة
-Resolution,بند واجهة
-Resolution Notes,بند واجهة
-Resort,بند واجهة
-Response Type,بند واجهة
+Residual value,Residual value
+Residual value cannot exceed acquisition cost.,Residual value cannot exceed acquisition cost.
+Resolution,Resolution
+Resolution Notes,Resolution Notes
+Resort,Resort
+Response Type,نوع استجابة
 Restaurant,المطاعم
 Result,النتيجة
 Result Action,النتيجة إجراء
 Result action,النتيجة إجراء
-Result Detail,بند واجهة
-Result DocType,النتيجة نوع المستند
-Result Name,النتيجة الاسم
-Results & evidence,بند واجهة و دليل
-Retire,بند واجهة
+Result Detail,النتيجة تفصيل
+Result DocType,Result Doc Type
+Result Name,اسم النتيجة
+Results & evidence,نتائج و دليل
+Retire,Retire
 Return,ارجع
 Return from maintenance wizard,ارجع من صيانة معالج
 "Return here for shortcuts, charts, and lists for **Asset Insurance**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **تأمين الأصول**.
 "Return here for shortcuts, charts, and lists for **Audit & Compliance**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **التدقيق والامتثال**.
 "Return here for shortcuts, charts, and lists for **Core ERP**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **ERP الأساسي**.
-"Return here for shortcuts, charts, and lists for **Fixed assets**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **بند واجهة**.
-Returned Quantity,بند واجهة
-Returned quantity cannot exceed issued quantity.,بند واجهة
-revaluation,بند واجهة
-Revaluation Model,بند واجهة
-Revalued Amount,بند واجهة
-Revalued amount is close to current net book value.,بند واجهة
-Revalued Amount must be positive,بند واجهة
+"Return here for shortcuts, charts, and lists for **Fixed assets**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **ثابت أصول**.
+Returned Quantity,Returned الكمية
+Returned quantity cannot exceed issued quantity.,Returned quantity cannot exceed issued quantity.
+revaluation,revaluation
+Revaluation Model,Revaluation Model
+Revalued Amount,Revalued Amount
+Revalued amount is close to current net book value.,Revalued amount is close to current net book value.
+Revalued Amount must be positive,Revalued Amount must be positive
 RFID,RFID
-RFID assignment,RFID — بند واجهة
-RFID detected asset at {0},RFID — بند واجهة
+RFID assignment,تعيين RFID
+RFID detected asset at {0},RFID detected asset at {0}
 RFID Event,RFID حدث
-RFID Gateway,RFID — بند واجهة
-RFID movement: {0} → {1},RFID — بند واجهة
-RFID Operator,RFID — بند واجهة
-RFID Reader,RFID — بند واجهة
-RFID Scan,RFID — بند واجهة
-RFID scan at {0},RFID — بند واجهة
-RFID Scan Log,RFID — بند واجهة
-RFID Tag,RFID — بند واجهة
-RFID Tag already assigned to Fixed Asset {0},RFID — بند واجهة
-RFID tag is required.,RFID — بند واجهة
-RFID Tag must be unique. Existing linen: {0},RFID — بند واجهة
-rfid_assignment,بند واجهة
-Right,بند واجهة
-Risk Level,بند واجهة
-Risk Score,بند واجهة
-Room,بند واجهة
-Room Assets,بند واجهة
-Room Number,بند واجهة
-Room Type,بند واجهة
+RFID Gateway,RFID بوابة
+RFID movement: {0} → {1},RFID movement: {0} → {1}
+RFID Operator,RFID مشغّل
+RFID Reader,RFID Reader
+RFID Scan,RFID Scan
+RFID scan at {0},RFID scan at {0}
+RFID Scan Log,RFID Scan Log
+RFID Tag,RFID وسم
+RFID Tag already assigned to Fixed Asset {0},RFID وسم بالفعل مُسند إلى ثابت أصل {0}
+RFID tag is required.,RFID وسم مطلوب
+RFID Tag must be unique. Existing linen: {0},RFID Tag must be unique. Existing linen: {0}
+rfid_assignment,rfid_assignment
+Right,يمين
+Risk Level,مخاطر مستوى
+Risk Score,مخاطر درجة
+Room,غرفة
+Room Assets,غرفة أصول
+Room Number,غرفة الرقم
+Room Type,نوع غرفة
 Rule Name,اسم القاعدة
-Running total of units posted via depreciation entries (UoP).,بند واجهة
-Runtime,بند واجهة
-Runtime Hours,بند واجهة
-Safety cap per monthly run.,بند واجهة
+Running total of units posted via depreciation entries (UoP).,Running total of units posted via depreciation entries (Uo P).
+Runtime,Runtime
+Runtime Hours,Runtime Hours
+Safety cap per monthly run.,Safety cap per monthly run.
 Safety Critical,السلامة حرج
 Sales Booking,حجز بيع
 Sales booking register,سجل حجوزات البيع
@@ -1056,204 +1065,208 @@ Sales Lead,عميل محتمل
 Sales Portal,بوابة المبيعات
 Sales Register,سجل المبيعات
 Save,حفظ
-Scan Mismatch,بند واجهة
-Scan Result,بند واجهة
-Scan Status,بند واجهة
-Scan Time,بند واجهة
-Schedule & costs,الجدول و بند واجهة
-Score,بند واجهة
+Scan Mismatch,Scan Mismatch
+Scan Result,Scan Result
+Scan Status,Scan Status
+Scan Time,Scan Time
+Schedule & costs,Schedule & costs
+Score,درجة
 Search or type a command,ابحث أو اكتب أمرًا
 Search or type a command ({0}),ابحث أو اكتب أمرًا ({0})
-Seen,بند واجهة
-Select a company in the desk navbar to view this dashboard.,بند واجهة
-Select a leaf category with GL accounts.,GL — بند واجهة
+Seen,Seen
+Select a company in the desk navbar to view this dashboard.,Select a company in the desk navbar to view this dashboard.
+Select a leaf category with GL accounts.,اختيار a ورقة فئة مع GL حسابات.
 Sell,المبيعات
-Sensor Silence,بند واجهة
-Sensor Stability Weight,بند واجهة
-Sensor State,بند واجهة
-Sequence Number,بند واجهة
-Serial Number,بند واجهة
-Serial number or physical tag on the asset label.,بند واجهة
+Sensor Silence,Sensor Silence
+Sensor Stability Weight,Sensor Stability Weight
+Sensor State,Sensor State
+Sequence Number,تسلسل الرقم
+Serial Number,تسلسلي الرقم
+Serial number or physical tag on the asset label.,Serial number or physical tag on the asset label.
 Series,سلسلة
-Service Area,بند واجهة
-Service Provider,بند واجهة
-Serviced Apartments,بند واجهة
+Service Area,خدمة مساحة
+Service Provider,خدمة المزود
+Serviced Apartments,Serviced Apartments
 Services,الخدمات
-Set a depreciation method on the asset.,بند واجهة
-Set a positive annual rate for declining balance depreciation.,بند واجهة
-Set a positive default declining balance annual rate %.,بند واجهة
-Set by capitalization posting; may be zero until acquisition is submitted.,بند واجهة
-Set default total estimated units for units-of-production.,بند واجهة
-Set {0} on the asset or category.,بند واجهة
+Set a depreciation method on the asset.,Set a depreciation method on the asset.
+Set a positive annual rate for declining balance depreciation.,Set a positive annual rate for declining balance depreciation.
+Set a positive default declining balance annual rate %.,Set a positive default declining balance annual rate %.
+Set by capitalization posting; may be zero until acquisition is submitted.,Set by capitalization posting; may be zero until acquisition is submitted.
+Set default total estimated units for units-of-production.,Set default total estimated units for units-of-production.
+Set {0} on the asset or category.,Set {0} on the asset or category.
 Settings,الإعدادات
 Settled,مسوّى
 Severity,الشدة
-Shortage,بند واجهة
+Shortage,Shortage
 Shortcut,اختصار
-Shutdown,بند واجهة
-Signal Strength,بند واجهة
+Shutdown,Shutdown
+Signal Strength,Signal Strength
 Signature,التوقيع
-Silent,بند واجهة
+Silent,Silent
 Site,الموقع
-Size,بند واجهة
-SLA Breach,SLA — بند واجهة
-SLA Due,SLA — بند واجهة
-SLA Hours,SLA — بند واجهة
+Size,حجم
+SLA Breach,SLA Breach
+SLA Due,SLA مستحق
+SLA Hours,SLA ساعات
 SME Microfinance,التمويل متناهي الصغر
 SME Retail Finance,تمويل المنشآت والتجزئة
-Snapshot Time,بند واجهة
+Snapshot Time,لقطة الوقت
 Source,المصدر
-Source of funding: e.g. bank or accounts payable (Cr on acquisition).,بند واجهة
-Spa,بند واجهة
-Spa Linen,بند واجهة
-Stable identifier for mobile scan APIs (e.g. FA name or UUID).,UUID — بند واجهة
-Staff Uniform,بند واجهة
-Standard,بند واجهة
-Star Classification,بند واجهة
+Source of funding: e.g. bank or accounts payable (Cr on acquisition).,Source of funding: e.g. bank or accounts payable (Cr on acquisition).
+Spa,Spa
+Spa Linen,Spa Linen
+Stable identifier for mobile scan APIs (e.g. FA name or UUID).,Stable identifier for mobile scan APIs (e.g. FA name or UUID).
+Staff Uniform,Staff Uniform
+Standard,معيار
+Star Classification,Star Classification
 Start Date,تاريخ البدء
 Status,الحالة
-Status Name,الحالة الاسم
-Step Data (JSON),JSON — بند واجهة
+Status Name,اسم الحالة
+Step Data (JSON),خطوة بيانات (JSON)
 Stock,المخزون
-Stock item,مخزون الصنف
-Straight Line,بند واجهة
-Strategy,بند واجهة
-Strategy Name,بند واجهة
-Strategy Type,بند واجهة
+Stock item,مخزون صنف
+Straight Line,Straight Line
+Strategy,استراتيجية
+Strategy Name,اسم استراتيجية
+Strategy Type,نوع استراتيجية
 Subcontract,مقاول باطن
 Submit,إرسال
-Submit entries automatically,بند واجهة
-Submit only after workflow status is Approved.,بند واجهة
+Submit entries automatically,إرسال قيود تلقائيًا
+Submit only after workflow status is Approved.,إرسال فقط بعد سير عمل الحالة هو معتمد.
 Submitted,مُرسل
 Success,نجاح
-Suggested (IAS 16),بند واجهة
-Suite,بند واجهة
+Suggested (IAS 16),Suggested (IAS 16)
+Suite,Suite
 Supplier,المورد
 Supplier Reference,المورد المرجع
 Supporting Attachment,مرفق داعم
-SVG Content,بند واجهة
-Swimming Pool,بند واجهة
-System Automation,بند واجهة
-System Group,بند واجهة
+SVG Content,SVG Content
+Swimming Pool,Swimming Pool
+System Automation,System Automation
+System Group,النظام مجموعة
 System Manager,مدير النظام
-System suggestion for this period; adjust posting date or units (UoP) and match your policy.,بند واجهة
-Table Linen,بند واجهة
-Tagged,بند واجهة
-tagged,بند واجهة
+System suggestion for this period; adjust posting date or units (UoP) and match your policy.,System suggestion for this period; adjust posting date or units (Uo P) and match your policy.
+Table Linen,Table Linen
+Tagged,Tagged
+tagged,tagged
 Task List,قائمة المهام
-Tax,بند واجهة
-Temperature,بند واجهة
+Tax,ضريبة
+Temperature,Temperature
 Template Name,اسم القالب
-Text,بند واجهة
-This asset is already capitalized.,بند واجهة
+Tenant (Customer),المستأجر (العميل)
+Text,Text
+This asset is already capitalized.,This asset is already capitalized.
 This Month,هذا الشهر
-This policy is disabled.,هذا سياسة is معطّل .
+This policy is disabled.,هذا سياسة هو معطّل.
 This Week,هذا الأسبوع
-Threshold Breach,بند واجهة
+Threshold Breach,Threshold Breach
 Timezone,المنطقة الزمنية
 Title,العنوان
-To Hotel Property,بند واجهة
-To Hotel Room,بند واجهة
+To Hotel Property,To Hotel Property
+To Hotel Room,To Hotel Room
 To Location,إلى الموقع
 To Property,إلى عقار
-To Room,بند واجهة
+To Room,إلى غرفة
 Today,اليوم
 ToDo,مهمة
-Token Last Rotated,بند واجهة
-Total active assets,بند واجهة
-Total Assets,بند واجهة
+Token Last Rotated,Token Last Rotated
+Total,الإجمالي
+Total active assets,الإجمالي نشط أصول
+Total Assets,الإجمالي أصول
 Total Attachments,الإجمالي مرفقات
-Total estimated units (UoP),بند واجهة
-Total estimated units is required for units-of-production depreciation.,بند واجهة
-Total net book value,بند واجهة
-Total Rooms,بند واجهة
+Total estimated units (UoP),Total estimated units (Uo P)
+Total estimated units is required for units-of-production depreciation.,Total estimated units is required for units-of-production depreciation.
+Total net book value,Total net book value
+Total Rooms,Total Rooms
 Tourism,السياحة
-Tracking,بند واجهة
+Tracking,تتبع
 Trading,التجارة
 Trading & Manufacturing,التجارة والتصنيع
-Transfer,بند واجهة
-transfer,بند واجهة
-Transfer Owner,بند واجهة
-transferred,بند واجهة
+Transfer,تحويل
+transfer,تحويل
+Transfer Owner,تحويل المالك
+transferred,حُوّل
 Trial Balance,ميزان المراجعة
 Type,النوع
-Typed name or reference; use attachment for captured signature image.,بند واجهة
-Unable to process RFID scan.,RFID — بند واجهة
-Unauthorized Movement,بند واجهة
+Typed name or reference; use attachment for captured signature image.,Typed name or reference; use attachment for captured signature image.
+Unable to process RFID scan.,Unable to process RFID scan.
+Unauthorized Movement,Unauthorized Movement
 Under Review,قيد المراجعة
-under_maintenance,بند واجهة
-Uninsured Assets Report,تقرير بند واجهة
+under_maintenance,تحت صيانة
+Uninsured Assets Report,Uninsured Assets Report
 Unit,وحدة
 Unit Inventory,مخزون الوحدات
 Unit inventory & sales readiness,مخزون الوحدات وجاهزية البيع
 Unit inventory overview,نظرة عامة على مخزون الوحدات
 Unit Reservation,حجز وحدة
 Unit Reservation Register,سجل حجز الوحدات
-Units depreciated to date,بند واجهة
-Units of Production,بند واجهة
-Units this run (UoP),بند واجهة
+Units depreciated to date,Units depreciated to date
+Units of Production,وحدات من إنتاج
+Units this run (UoP),وحدات هذا تشغيل (Uo P)
 Unknown,غير معروف
-Unknown asset,بند واجهة
-Unknown RFID gateway.,RFID — بند واجهة
+Unknown asset,غير معروف أصل
+Unknown RFID gateway.,غير معروف RFID بوابة .
 Unknown wizard type.,غير معروف معالج النوع .
 Unknown wizard type: {0},غير معروف معالج النوع : { 0 }
-Unrated,بند واجهة
-Unscanned Assets,بند واجهة
-Unusual movement: {0} RFID moves in {1} minutes.,RFID — بند واجهة
+Unrated,Unrated
+Unscanned Assets,Unscanned Assets
+Unusual movement: {0} RFID moves in {1} minutes.,Unusual movement: {0} RFID moves in {1} minutes.
 Update,تحديث
-Uploaded By,بند واجهة
-Uptime (hours),بند واجهة
-Usage Count,بند واجهة
-Useful life (months),بند واجهة
-Useful life in months is required for straight-line depreciation.,بند واجهة
+Uploaded By,رُفع بواسطة
+Uptime (hours),وقت التشغيل (ساعات)
+Usage Count,الاستخدام عدد
+Useful life (months),Useful life (months)
+Useful life in months is required for straight-line depreciation.,Useful life in months is required for straight-line depreciation.
 User,مستخدم
-Utilization,بند واجهة
-Validation,بند واجهة
-Valuation Basis,بند واجهة
-Value,بند واجهة
+Utilization,استخدام
+Validation,التحقق
+Valuation Basis,Valuation Basis
+Value,القيمة
 Vehicle Finance,تمويل المركبات
-Verification date,بند واجهة
-Verified by,بند واجهة
-Vibration,بند واجهة
-Video,بند واجهة
+Verification date,Verification date
+Verified by,مُحقَّق بواسطة
+Verify,تحقق
+Vibration,Vibration
+Video,Video
 Warehouse,المستودع
-Warning Threshold,بند واجهة
+Warning Threshold,تحذير عتبة
 Warranty,الضمان
-Warranty & supply chain,الضمان و بند واجهة
+Warranty & supply chain,Warranty & supply chain
 Warranty end,الضمان النهاية
-Warranty End Date,الضمان النهاية التاريخ
-Warranty Expiring Assets,بند واجهة
+Warranty End Date,تاريخ الضمان النهاية
+Warranty Expiring Assets,Warranty Expiring Assets
 Warranty reference / policy,الضمان مرجع / سياسة
 Warranty start,الضمان بدء
 Warranty Supplier,الضمان المورد
-Warranty terms / coverage,بند واجهة / بند واجهة
-Warranty vendor,بند واجهة
+Warranty terms / coverage,Warranty terms / coverage
+Warranty vendor,الضمان مورد
 Warranty Warning,الضمان تحذير
-Wash Count,بند واجهة
-Washed,بند واجهة
-Watch,بند واجهة
-Wing / Zone,بند واجهة / بند واجهة
-Wizard Data,بند واجهة
-Wizard executor not implemented.,بند واجهة
-Wizard session was cancelled.,بند واجهة
-Wizard Type,معالج النوع
-Work Order Type,عمل أمر النوع
-Workflow status,بند واجهة
+Wash Count,Wash Count
+Washed,Washed
+Watch,Watch
+Wing / Zone,Wing / Zone
+Wizard Data,معالج بيانات
+Wizard executor not implemented.,Wizard executor not implemented.
+Wizard session was cancelled.,معالج جلسة كان أُلغي.
+Wizard Type,نوع معالج
+Work Order Type,نوع عمل أمر
+Workflow status,سير عمل الحالة
+Working paper — not a statutory audit opinion,ورقة عمل — ليست رأي تدقيق قانوني
 Workspace,مساحة العمل
-Workspace {0} not found.,بند واجهة
+Workspace {0} not found.,لم يُعثر على مساحة العمل {0}
 Workspaces,مساحات العمل
-Write-Off Amount,بند واجهة
-Write-Off Reason,بند واجهة
+Write-Off Amount,كتابة إيقاف المبلغ
+Write-Off Reason,كتابة إيقاف السبب
 Yesterday,أمس
 You are ready to work in Core ERP.,أنت جاهز للعمل في ERP الأساسي.
-zebra,بند واجهة
-Zone,بند واجهة
-{0} is required.,{0} is مطلوب.
-{0} must be unique. Existing asset: {1},بند واجهة
-{0}: account must belong to the same company.,يجب أن بند واجهة ينتمي إلى نفس الشركة.
-{0}: invalid account for company.,بند واجهة
-{0}: invalid GL account.,GL — بند واجهة
-{0}: must be a leaf account.,يجب أن {0}: بند واجهة.
+zebra,zebra
+Zone,منطقة
+{0} is required.,{0} مطلوب
+{0} must be unique. Existing asset: {1},{0} must be unique. Existing asset: {1}
+{0}: account must belong to the same company.,يجب أن ينتمي {0}: حساب لنفس الشركة.
+{0}: invalid account for company.,{0}: غير صالح حساب لـ الشركة.
+{0}: invalid GL account.,{0}: غير صالح GL حساب.
+{0}: must be a leaf account.,يجب أن {0}: يكون a ورقة حساب.
 ✅ Handover,✅ التسليم
 🎯 CRM,🎯 إدارة العملاء
 🏗️ Projects,🏗️ المشاريع
