@@ -1,0 +1,32 @@
+{
+ "content": null,
+ "creation": "2026-12-05 20:56:25.781220",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-12-05 20:57:17.956232",
+ "modified_by": "Administrator",
+ "module": "Omnexa Fixed Assets",
+ "name": "insurance_timeline",
+ "owner": "Administrator",
+ "page_name": "insurance-timeline",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Asset Insurance Manager"
+  },
+  {
+   "role": "Insurance Officer"
+  },
+  {
+   "role": "Desk User"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Insurance Timeline"
+}

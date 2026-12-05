@@ -1316,3 +1316,60 @@ def preview_wizard_depreciation(asset: str, posting_date: str | None = None) -> 
 	pd = getdate(posting_date or today())
 	amount = suggest_monthly_depreciation(asset, posting_date=pd)
 	return {"ok": True, "posting_date": str(pd), "depreciation_amount": amount}
+
+
+@frappe.whitelist()
+def get_insurance_timeline(company=None, from_date=None, to_date=None, limit=200):
+	"""Return insurance events (policy lifecycle + claims) for the timeline page."""
+	filters = {}
+	if company:
+		filters["company"] = company
+	if from_date:
+		filters["posting_date"] = [">=", from_date]
+	if to_date:
+		filters.setdefault("posting_date", ["<=", to_date])
+
+	policies = frappe.get_all(
+		"Insurance Policy",
+		filters=filters or None,
+		fields=["name", "policy_number", "insurance_company", "coverage_type", "fixed_asset",
+			"posting_date", "start_date", "end_date", "annual_premium", "policy_status"],
+		order_by="posting_date desc",
+		limit_page_length=limit,
+	)
+	claims = frappe.get_all(
+		"Insurance Claim",
+		filters={"company": company} if company else None,
+		fields=["name", "insurance_policy", "claim_date", "claim_status", "claim_amount"],
+		order_by="claim_date desc",
+		limit_page_length=limit,
+	)
+
+	events = []
+	for p in policies:
+		events.append({
+			"date": p.posting_date,
+			"type": "Policy",
+			"doctype": "Insurance Policy",
+			"name": p.name,
+			"label": p.policy_number or p.name,
+			"detail": f"{p.insurance_company or ''} · {p.coverage_type or ''}".strip(" ·"),
+			"status": p.policy_status,
+			"amount": p.annual_premium,
+			"end_date": p.end_date,
+		})
+	for c in claims:
+		events.append({
+			"date": c.claim_date,
+			"type": "Claim",
+			"doctype": "Insurance Claim",
+			"name": c.name,
+			"label": c.insurance_policy or c.name,
+			"detail": f"Claim {c.name}",
+			"status": c.claim_status,
+			"amount": c.claim_amount,
+			"end_date": None,
+		})
+
+	events.sort(key=lambda e: e.date or frappe.utils.nowdate(), reverse=True)
+	return events[:limit]
