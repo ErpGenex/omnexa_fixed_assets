@@ -81,6 +81,19 @@ def enforce_supported_frappe_version():
 		)
 
 
+def enforce_maintenance_core_installed():
+	"""Fixed Assets requires the shared CMMS engine — enforced at install time only.
+
+	Kept out of ``required_apps`` so ``erpgenex_maintenance_core`` can be
+	uninstalled later without removing this app first.
+	"""
+	if "erpgenex_maintenance_core" not in (frappe.get_installed_apps() or []):
+		frappe.throw(
+			"omnexa_fixed_assets requires erpgenex_maintenance_core to be installed first.",
+			frappe.ValidationError,
+		)
+
+
 def ensure_fixed_assets_workspace():
 	"""Sync Fixed Assets workspace so /app/fixed-assets resolves on desk."""
 	if getattr(frappe.flags, "in_test", False):

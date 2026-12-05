@@ -1298,7 +1298,7 @@
    "type": "Link"
   }
  ],
- "modified": "2026-08-25 18:20:23.946674",
+ "modified": "2026-12-04 23:21:19.858169",
  "modified_by": "Administrator",
  "module": "Omnexa Fixed Assets",
  "name": "Fixed assets",
@@ -1353,12 +1353,12 @@
   }
  ],
  "owner": "Administrator",
- "parent_page": "ERP",
+ "parent_page": "Core & Infrastructure",
  "public": 1,
  "quick_lists": [],
  "restrict_to_domain": "",
  "roles": [],
- "sequence_id": 2.14,
+ "sequence_id": 2.07,
  "shortcuts": [
   {
    "color": "Blue",

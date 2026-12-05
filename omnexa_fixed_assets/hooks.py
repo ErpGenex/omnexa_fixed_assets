@@ -8,7 +8,7 @@ app_license = "mit"
 # Apps
 # ------------------
 
-required_apps = ["omnexa_core", "omnexa_accounting", "erpgenex_maintenance_core"]
+required_apps = ["omnexa_core", "omnexa_accounting"]
 
 # Each item in the list will be shown as an app in the apps page
 add_to_apps_screen = [
@@ -89,7 +89,10 @@ doctype_js = {
 # Installation
 # ------------
 
-before_install = "omnexa_fixed_assets.install.enforce_supported_frappe_version"
+before_install = [
+	"omnexa_fixed_assets.install.enforce_supported_frappe_version",
+	"omnexa_fixed_assets.install.enforce_maintenance_core_installed",
+]
 before_migrate = "omnexa_fixed_assets.install.enforce_supported_frappe_version"
 after_migrate = [
 	"omnexa_fixed_assets.install.after_migrate",
