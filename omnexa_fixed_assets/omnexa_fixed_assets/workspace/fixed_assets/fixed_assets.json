@@ -24,7 +24,7 @@
  "doctype": "Workspace",
  "for_user": "",
  "hide_custom": 0,
- "icon": "folder-normal",
+ "icon": "assets",
  "idx": 0,
  "is_hidden": 0,
  "label": "Fixed assets",
@@ -1298,7 +1298,7 @@
    "type": "Link"
   }
  ],
- "modified": "2026-12-04 23:21:19.858169",
+ "modified": "2026-12-05 20:40:03.226712",
  "modified_by": "Administrator",
  "module": "Omnexa Fixed Assets",
  "name": "Fixed assets",
@@ -1358,7 +1358,7 @@
  "quick_lists": [],
  "restrict_to_domain": "",
  "roles": [],
- "sequence_id": 2.07,
+ "sequence_id": 2.06,
  "shortcuts": [
   {
    "color": "Blue",
