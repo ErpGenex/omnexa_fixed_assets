@@ -278,6 +278,10 @@ def ensure_asset_insurance_on_fixed_assets_workspace() -> None:
 		ws.save(ignore_permissions=True)
 
 	# Nest directly under Fixed Assets in the sidebar (first child, right after parent sequence).
+	from omnexa_core.omnexa_core.sidebar_freeze import sidebar_freeze_active
+
+	if sidebar_freeze_active():
+		return
 	ai = frappe.get_doc("Workspace", "Asset Insurance")
 	ai_updates: dict[str, object] = {}
 	parent = "Fixed Assets"
