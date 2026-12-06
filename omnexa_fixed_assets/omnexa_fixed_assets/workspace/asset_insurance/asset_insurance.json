@@ -28,7 +28,7 @@
  "doctype": "Workspace",
  "for_user": "",
  "hide_custom": 0,
- "icon": "permission",
+ "icon": "es-line-security",
  "idx": 0,
  "is_hidden": 0,
  "label": "Asset Insurance",
@@ -171,11 +171,11 @@
   }
  ],
  "owner": "Administrator",
- "parent_page": "Fixed assets",
+ "parent_page": "",
  "public": 1,
  "quick_lists": [],
  "roles": [],
- "sequence_id": 43.0,
+ "sequence_id": 35.0,
  "shortcuts": [
   {
    "color": "Blue",
