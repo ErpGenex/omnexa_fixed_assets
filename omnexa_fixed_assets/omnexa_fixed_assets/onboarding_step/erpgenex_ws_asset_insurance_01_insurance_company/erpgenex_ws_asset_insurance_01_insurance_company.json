@@ -1,0 +1,21 @@
+{
+ "action": "Create Entry",
+ "action_label": "Create",
+ "creation": "2026-12-05 23:48:28.629901",
+ "description": "Create or review your first **Insurance Company** record from this workspace.",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "idx": 0,
+ "is_complete": 0,
+ "is_single": 0,
+ "is_skipped": 0,
+ "modified": "2026-12-06 15:30:10.320208",
+ "modified_by": "Administrator",
+ "name": "ERPGENEX-WS-asset_insurance-01-insurance_company",
+ "owner": "Administrator",
+ "reference_document": "Insurance Company",
+ "show_form_tour": 0,
+ "show_full_form": 0,
+ "title": "Get started with Insurance Company",
+ "validate_action": 1
+}

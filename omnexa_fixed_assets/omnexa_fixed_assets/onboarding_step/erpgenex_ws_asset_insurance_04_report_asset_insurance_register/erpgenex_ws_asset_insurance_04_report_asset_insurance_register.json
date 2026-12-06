@@ -1,0 +1,23 @@
+{
+ "action": "View Report",
+ "action_label": "Open report",
+ "creation": "2026-07-20 01:45:25.087947",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "idx": 0,
+ "is_complete": 0,
+ "is_single": 0,
+ "is_skipped": 0,
+ "modified": "2026-12-05 23:16:10.295198",
+ "modified_by": "Administrator",
+ "name": "ERPGENEX-WS-asset_insurance-04-report-asset_insurance_register",
+ "owner": "Administrator",
+ "reference_report": "Asset Insurance Register",
+ "report_description": "Operational follow-up using **Asset Insurance Register**.",
+ "report_reference_doctype": "Insurance Policy",
+ "report_type": "Script Report",
+ "show_form_tour": 0,
+ "show_full_form": 0,
+ "title": "Open report Asset Insurance Register",
+ "validate_action": 1
+}

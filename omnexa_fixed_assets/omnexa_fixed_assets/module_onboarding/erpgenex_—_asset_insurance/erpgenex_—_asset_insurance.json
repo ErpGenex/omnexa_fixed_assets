@@ -13,23 +13,23 @@
  "documentation_url": "https://frappe.io/framework",
  "idx": 0,
  "is_complete": 0,
- "modified": "2026-12-04 23:21:06.728137",
+ "modified": "2026-12-06 15:30:10.362588",
  "modified_by": "Administrator",
  "module": "Omnexa Fixed Assets",
  "name": "ERPGENEX \u2014 Asset Insurance",
  "owner": "Administrator",
  "steps": [
   {
-   "step": "ERPGENEX-WS-asset_insurance-01-insurance_policy"
+   "step": "ERPGENEX-WS-asset_insurance-01-insurance_company"
   },
   {
-   "step": "ERPGENEX-WS-asset_insurance-02-insurance_claim"
+   "step": "ERPGENEX-WS-asset_insurance-02-insurance_coverage_type"
   },
   {
-   "step": "ERPGENEX-WS-asset_insurance-03-report-expiring_policies_report"
+   "step": "ERPGENEX-WS-asset_insurance-03-insurance_policy"
   },
   {
-   "step": "ERPGENEX-WS-asset_insurance-04-report-uninsured_assets_report"
+   "step": "ERPGENEX-WS-asset_insurance-04-insurance_renewal"
   },
   {
    "step": "ERPGENEX-WS-asset_insurance-home"
