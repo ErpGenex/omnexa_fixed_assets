@@ -1,27 +1,27 @@
 {
  "charts": [
   {
-   "chart_name": "OMX FA INS \u2014 Policies by status",
+   "chart_name": "OMX FA INS — Policies by status",
    "label": "Policies by status"
   },
   {
-   "chart_name": "OMX FA INS \u2014 Claims by status",
+   "chart_name": "OMX FA INS — Claims by status",
    "label": "Claims by status"
   },
   {
-   "chart_name": "OMX FA INS \u2014 Policies by coverage",
+   "chart_name": "OMX FA INS — Policies by coverage",
    "label": "Policies by coverage"
   },
   {
-   "chart_name": "OMX FA INS \u2014 Claims filed trend",
+   "chart_name": "OMX FA INS — Claims filed trend",
    "label": "Claims filed trend"
   },
   {
-   "chart_name": "OMX FA INS \u2014 New policies trend",
+   "chart_name": "OMX FA INS — New policies trend",
    "label": "New policies trend"
   }
  ],
- "content": "[{\"id\": \"erpgenex-onboarding\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"ERPGENEX \u2014 Asset Insurance\", \"col\": 12}}, {\"id\": \"ai-h\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Asset Insurance</b></span>\", \"col\": 12}}, {\"id\": \"ai-oph\", \"type\": \"header\", \"data\": {\"text\": \"<b>\ud83d\udccc Shortcuts</b>\", \"col\": 12}}, {\"id\": \"ai-sc0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"New Insurance Policy\", \"col\": 4}}, {\"id\": \"ai-sc1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Insurance Claims\", \"col\": 4}}, {\"id\": \"ai-sc2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Fixed Assets\", \"col\": 4}}, {\"id\": \"ai-sc3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Asset Insurance Register\", \"col\": 4}}, {\"id\": \"ai-rph\", \"type\": \"header\", \"data\": {\"text\": \"<b>\ud83d\udcca Report shortcuts</b>\", \"col\": 12}}, {\"id\": \"ai-rp0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Expiring Policies Report\", \"col\": 4}}, {\"id\": \"ai-rp1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Uninsured Assets Report\", \"col\": 4}}, {\"id\": \"ai-rp2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Claims Register\", \"col\": 4}}, {\"id\": \"ai-kph\", \"type\": \"header\", \"data\": {\"text\": \"<b>\ud83d\udcca KPIs</b>\", \"col\": 12}}, {\"id\": \"ai-nc0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Submitted Policies\", \"col\": 4}}, {\"id\": \"ai-nc1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active Policies\", \"col\": 4}}, {\"id\": \"ai-nc2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Claims\", \"col\": 4}}, {\"id\": \"ai-nc3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Annual Premium\", \"col\": 4}}, {\"id\": \"ai-chh\", \"type\": \"header\", \"data\": {\"text\": \"<b>\ud83d\udcc8 Charts</b>\", \"col\": 12}}, {\"id\": \"ai-ch0\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Policies by status\", \"col\": 4}}, {\"id\": \"ai-ch1\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Claims by status\", \"col\": 4}}, {\"id\": \"ai-ch2\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Policies by coverage\", \"col\": 4}}, {\"id\": \"ai-ch3\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Claims filed trend\", \"col\": 4}}, {\"id\": \"ai-ch4\", \"type\": \"chart\", \"data\": {\"chart_name\": \"New policies trend\", \"col\": 4}}, {\"id\": \"ai-moreh\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5 text-muted\\\"><b>All modules & links</b></span>\", \"col\": 12}}, {\"id\": \"ai-c0\", \"type\": \"card\", \"data\": {\"card_name\": \"Master data\", \"col\": 4}}, {\"id\": \"ai-c1\", \"type\": \"card\", \"data\": {\"card_name\": \"Operations\", \"col\": 4}}, {\"id\": \"ai-c2\", \"type\": \"card\", \"data\": {\"card_name\": \"Analytics\", \"col\": 4}}]",
+ "content": "[{\"id\": \"erpgenex-onboarding\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"ERPGENEX — Asset Insurance\", \"col\": 12}}, {\"id\": \"ai-h\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Asset Insurance</b></span>\", \"col\": 12}}, {\"id\": \"ai-oph\", \"type\": \"header\", \"data\": {\"text\": \"<b>📌 Shortcuts</b>\", \"col\": 12}}, {\"id\": \"ai-sc0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"New Insurance Policy\", \"col\": 4}}, {\"id\": \"ai-sc1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Insurance Claims\", \"col\": 4}}, {\"id\": \"ai-sc2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Fixed Assets\", \"col\": 4}}, {\"id\": \"ai-sc3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Asset Insurance Register\", \"col\": 4}}, {\"id\": \"ai-rph\", \"type\": \"header\", \"data\": {\"text\": \"<b>📊 Report shortcuts</b>\", \"col\": 12}}, {\"id\": \"ai-rp0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Expiring Policies Report\", \"col\": 4}}, {\"id\": \"ai-rp1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Uninsured Assets Report\", \"col\": 4}}, {\"id\": \"ai-rp2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Claims Register\", \"col\": 4}}, {\"id\": \"ai-kph\", \"type\": \"header\", \"data\": {\"text\": \"<b>📊 KPIs</b>\", \"col\": 12}}, {\"id\": \"ai-nc0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Submitted Policies\", \"col\": 4}}, {\"id\": \"ai-nc1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active Policies\", \"col\": 4}}, {\"id\": \"ai-nc2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Claims\", \"col\": 4}}, {\"id\": \"ai-nc3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Annual Premium\", \"col\": 4}}, {\"id\": \"ai-chh\", \"type\": \"header\", \"data\": {\"text\": \"<b>📈 Charts</b>\", \"col\": 12}}, {\"id\": \"ai-ch0\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Policies by status\", \"col\": 4}}, {\"id\": \"ai-ch1\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Claims by status\", \"col\": 4}}, {\"id\": \"ai-ch2\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Policies by coverage\", \"col\": 4}}, {\"id\": \"ai-ch3\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Claims filed trend\", \"col\": 4}}, {\"id\": \"ai-ch4\", \"type\": \"chart\", \"data\": {\"chart_name\": \"New policies trend\", \"col\": 4}}, {\"id\": \"ai-moreh\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5 text-muted\\\"><b>All modules & links</b></span>\", \"col\": 12}}, {\"id\": \"ai-c0\", \"type\": \"card\", \"data\": {\"card_name\": \"Master data\", \"col\": 4}}, {\"id\": \"ai-c1\", \"type\": \"card\", \"data\": {\"card_name\": \"Operations\", \"col\": 4}}, {\"id\": \"ai-c2\", \"type\": \"card\", \"data\": {\"card_name\": \"Analytics\", \"col\": 4}}]",
  "creation": "2026-12-05 20:30:15.026707",
  "custom_blocks": [],
  "docstatus": 0,
@@ -191,7 +191,7 @@
   }
  ],
  "owner": "Administrator",
- "parent_page": "Fixed Assets",
+ "parent_page": "Fixed assets",
  "public": 1,
  "quick_lists": [],
  "roles": [],
