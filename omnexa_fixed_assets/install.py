@@ -4,6 +4,37 @@
 import frappe
 from frappe.custom.doctype.custom_field.custom_field import create_custom_fields
 
+
+def _drop_standard_fields(custom_fields):
+	"""Skip fieldnames already promoted to standard DocType fields.
+
+	After fields are merged into a DocType JSON, creating a Custom Field with
+	the same fieldname fails validation. Custom Field records still update
+	normally via create_custom_fields(update=True).
+	"""
+	out = {}
+	for doctype, fields in custom_fields.items():
+		if isinstance(fields, dict):
+			fields = [fields]
+		meta = frappe.get_meta(doctype)
+		kept = []
+		for df in fields:
+			fn = df.get("fieldname")
+			if (
+				fn
+				and meta.get_field(fn)
+				and not frappe.db.exists("Custom Field", {"dt": doctype, "fieldname": fn})
+			):
+				continue
+			kept.append(df)
+		if kept:
+			out[doctype] = kept
+	return out
+
+
+def _create_custom_fields(custom_fields, update=True):
+	return create_custom_fields(_drop_standard_fields(custom_fields), update=update)
+
 from omnexa_fixed_assets.utils.feature_flags import (
 	HOTEL_ASSETS_ACTIVITY_OPTION,
 	site_has_any_hotel_assets_company,
@@ -269,7 +300,7 @@ def ensure_enterprise_eam_custom_fields():
 	},
 		]
 	}
-	create_custom_fields(custom_fields, update=True)
+	_create_custom_fields(custom_fields, update=True)
 
 
 def ensure_hotel_asset_management_custom_fields():
@@ -444,12 +475,12 @@ def ensure_hotel_asset_management_custom_fields():
 				"insert_after": "hotel_room"
 	},
 		)
-	create_custom_fields(custom_fields, update=True)
+	_create_custom_fields(custom_fields, update=True)
 
 
 def ensure_rfid_offline_custom_fields():
 	"""Offline sync metadata on RFID Scan Log (additive)."""
-	create_custom_fields(
+	_create_custom_fields(
 		{
 			"RFID Scan Log": [
 				{
