@@ -206,5 +206,5 @@ def asset_lifecycle_wizard_session_query_conditions(user=None, **kwargs):
 	branch_cond = _query_conditions_for("Asset Lifecycle Wizard Session", user)
 	if branch_cond:
 		conditions.append(f"({branch_cond})")
-	conditions.append(f"`tabAsset Lifecycle Wizard Session`.owner_user = {frappe.db.escape(user)}")
+	conditions.append(f"`tabAsset Lifecycle Wizard Session`.`owner_user` = {frappe.db.escape(user)}")
 	return " AND ".join(conditions) if conditions else ""
