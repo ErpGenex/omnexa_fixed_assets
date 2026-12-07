@@ -1,0 +1,21 @@
+{
+ "action": "Create Entry",
+ "action_label": "Create",
+ "creation": "2026-12-07 23:31:30.334343",
+ "description": "Create or review your first **Fixed Asset Acquisition** record from this workspace.",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "idx": 0,
+ "is_complete": 0,
+ "is_single": 0,
+ "is_skipped": 0,
+ "modified": "2026-12-07 23:31:30.334343",
+ "modified_by": "Administrator",
+ "name": "ERPGENEX-WS-fixed_assets-03-fixed_asset_acquisition",
+ "owner": "Administrator",
+ "reference_document": "Fixed Asset Acquisition",
+ "show_form_tour": 0,
+ "show_full_form": 0,
+ "title": "Get started with Fixed Asset Acquisition",
+ "validate_action": 1
+}
