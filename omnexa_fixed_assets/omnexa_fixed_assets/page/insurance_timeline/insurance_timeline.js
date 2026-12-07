@@ -26,6 +26,7 @@ frappe.pages["insurance-timeline"].on_page_load = function (wrapper) {
 		frappe.setup_link_autocompletion($main.find(".omnexa-tl-company"), {
 			options: "Company",
 		});
+		{ const _sc = window.omnexa_core && omnexa_core.view_scope ? omnexa_core.view_scope.get() : {}; if (_sc.company) $main.find(".omnexa-tl-company").val(_sc.company); }
 	});
 
 	function render(events) {
