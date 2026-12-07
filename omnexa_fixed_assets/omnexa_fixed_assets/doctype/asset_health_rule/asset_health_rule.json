@@ -9,6 +9,7 @@
   "tab_break_overview",
   "rule_name",
   "company",
+  "activity",
   "branch",
   "enabled",
   "condition_expression",
@@ -40,6 +41,15 @@
    "hidden": 1,
    "read_only": 1,
    "in_standard_filter": 0
+  },
+  {
+   "fieldname": "activity",
+   "fieldtype": "Link",
+   "options": "Activity",
+   "label": "Activity",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "description": "Owning business activity (org scope)."
   },
   {
    "fieldname": "branch",

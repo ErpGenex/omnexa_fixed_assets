@@ -8,6 +8,7 @@
  "field_order": [
   "tab_main",
   "company",
+  "activity",
   "branch",
   "insurance_policy",
   "insurance_incident",
@@ -35,6 +36,15 @@
    "hidden": 1,
    "read_only": 1,
    "in_standard_filter": 0
+  },
+  {
+   "fieldname": "activity",
+   "fieldtype": "Link",
+   "options": "Activity",
+   "label": "Activity",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "description": "Owning business activity (org scope)."
   },
   {
    "fieldname": "insurance_policy",
