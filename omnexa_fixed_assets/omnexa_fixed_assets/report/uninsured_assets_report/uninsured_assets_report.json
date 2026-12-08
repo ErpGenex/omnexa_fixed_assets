@@ -6,8 +6,37 @@
  "docstatus": 0,
  "doctype": "Report",
  "filters": [
-  {"fieldname": "company", "fieldtype": "Link", "label": "Company", "options": "Company", "reqd": 1, "width": "180px"},
-  {"fieldname": "fixed_asset_category", "fieldtype": "Link", "label": "Fixed Asset Category", "options": "Fixed Asset Category", "width": "220px"}
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1,
+   "width": "180px"
+  },
+  {
+   "fieldname": "activity",
+   "fieldtype": "Link",
+   "label": "Activity",
+   "options": "Activity",
+   "reqd": 0,
+   "width": "180px"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 0,
+   "width": "180px"
+  },
+  {
+   "fieldname": "fixed_asset_category",
+   "fieldtype": "Link",
+   "label": "Fixed Asset Category",
+   "options": "Fixed Asset Category",
+   "width": "220px"
+  }
  ],
  "is_standard": "Yes",
  "module": "Omnexa Fixed Assets",
@@ -16,9 +45,19 @@
  "report_name": "Uninsured Assets Report",
  "report_type": "Script Report",
  "roles": [
-  {"role": "System Manager"},
-  {"role": "Accounts Manager"},
-  {"role": "Accounts User"},
-  {"role": "Desk User"}
- ]
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Accounts Manager"
+  },
+  {
+   "role": "Accounts User"
+  },
+  {
+   "role": "Desk User"
+  }
+ ],
+ "modified": "2026-12-08 00:00:00.000000",
+ "modified_by": "Administrator"
 }

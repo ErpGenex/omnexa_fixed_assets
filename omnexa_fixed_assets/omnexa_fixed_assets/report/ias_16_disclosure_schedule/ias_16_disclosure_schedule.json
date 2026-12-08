@@ -6,10 +6,43 @@
  "docstatus": 0,
  "doctype": "Report",
  "filters": [
-  {"fieldname": "company", "fieldtype": "Link", "label": "Company", "options": "Company", "reqd": 1, "width": "180px"},
-  {"fieldname": "branch", "fieldtype": "Link", "label": "Branch", "options": "Branch", "width": "140px"},
-  {"fieldname": "category", "fieldtype": "Link", "label": "Category", "options": "Fixed Asset Category", "width": "160px"},
-  {"fieldname": "status", "fieldtype": "Select", "label": "Status", "options": "\nIn Use\nUnder Maintenance\nDisposed\n", "width": "120px"}
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1,
+   "width": "180px"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "label": "Branch",
+   "options": "Branch",
+   "width": "140px"
+  },
+  {
+   "fieldname": "activity",
+   "fieldtype": "Link",
+   "label": "Activity",
+   "options": "Activity",
+   "reqd": 0,
+   "width": "180px"
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Link",
+   "label": "Category",
+   "options": "Fixed Asset Category",
+   "width": "160px"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "\nIn Use\nUnder Maintenance\nDisposed\n",
+   "width": "120px"
+  }
  ],
  "is_standard": "Yes",
  "module": "Omnexa Fixed Assets",
@@ -17,5 +50,14 @@
  "ref_doctype": "Fixed Asset",
  "report_name": "IAS 16 Disclosure Schedule",
  "report_type": "Script Report",
- "roles": [{"role": "System Manager"}, {"role": "Desk User"}]
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Desk User"
+  }
+ ],
+ "modified": "2026-12-08 00:00:00.000000",
+ "modified_by": "Administrator"
 }

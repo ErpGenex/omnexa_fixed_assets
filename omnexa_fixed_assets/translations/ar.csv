@@ -14,7 +14,7 @@ Accounts Manager,حسابات مدير
 Accounts Payable,الذمم الدائنة
 Accounts Receivable,الذمم المدينة
 Accounts User,حسابات مستخدم
-Accum. Depreciation,Accum. Depreciation
+Accum. Depreciation,Accum. استهلاك
 Accumulated Depreciation,Accumulated Depreciation
 Accumulated depreciation,Accumulated depreciation
 Accumulated depreciation account,Accumulated depreciation account
@@ -24,16 +24,18 @@ Acquisition,Acquisition
 Acquisition Cost,Acquisition Cost
 Acquisition cost,Acquisition cost
 Acquisition Date,Acquisition Date
-Acquisition documents over time,Acquisition documents over time
+Acquisition documents over time,Acquisition المستندات فوق وقت
 Action,إجراء
-Action Payload,Action Payload
+Action Payload,إجراء حمولة
 Action Type,نوع إجراء
 Actions,إجراءات
 Active,نشط
-Actual Cost,Actual Cost
+Activity,النشاط
+Actual Cost,فعلي التكلفة
 add_asset,إضافة أصل
 Address,العنوان
 Administrator,المسؤول
+Age (days),Age (الأيام)
 Age Weight,Age Weight
 Agriculture,الزراعة
 AI & Intelligence,الذكاء الاصطناعي والتحليلات
@@ -46,16 +48,16 @@ Alert Type,نوع تنبيه
 All,الكل
 All activities,كل الأنشطة
 All branches,كل الفروع
-Allow Photo,Allow Photo
+Allow Photo,السماح صورة
 Allow Signature,السماح التوقيع
 ALM,إدارة الأصول والخصوم
 Already completed.,بالفعل مكتمل.
 Amended From,معدّل من
 Amount,المبلغ
 Amount exceeds remaining depreciable balance ({0}).,Amount exceeds remaining depreciable balance ({0}).
-Amount must be positive.,Amount must be positive.
+Amount must be positive.,يجب أن المبلغ يكون إيجابي.
 Analytics Dashboard,لوحة التحليلات
-Annual percentage applied to carrying amount (monthly = annual / 12). Used when method is Declining Balance.,Annual percentage applied to carrying amount (monthly = annual / 12). Used when method is Declining Balance.
+Annual percentage applied to carrying amount (monthly = annual / 12). Used when method is Declining Balance.,سنوي نسبة applied إلى carrying مبلغ (شهري = سنوي / 12). مستخدم عند طريقة هو Declining رصيد.
 Annual Premium,سنوي متميز
 Antenna ID,Antenna ID
 API,واجهة API
@@ -64,7 +66,7 @@ Approval,موافقة
 APPROVED,معتمد
 Approved,معتمد
 Area Code,رمز مساحة
-Area Code must be unique per hotel property.,Area Code must be unique per hotel property.
+Area Code must be unique per hotel property.,يجب أن رمز منطقة يكون فريد لكل hotel عقار.
 Area Name,اسم مساحة
 Area Type,نوع مساحة
 As Of,كـ من
@@ -72,15 +74,15 @@ As Of Date,تاريخ كـ من
 Asset,أصل
 Asset account,أصل حساب
 Asset Alert,أصل تنبيه
-Asset Condition Snapshot,أصل شرط لقطة
-Asset cost in books at validation time.,Asset cost in books at validation time.
+Asset Condition Snapshot,أصل حالة لقطة
+Asset cost in books at validation time.,أصل تكلفة في books في التحقق وقت.
 Asset Count,أصل عدد
 Asset Depreciation Schedule,أصل إهلاك جدولة
 Asset Disposal Report,Asset Disposal Report
 Asset does not exist.,أصل غير موجود
 Asset Failure Event,أصل فشل حدث
-Asset has no gross book value to derecognize.,Asset has no gross book value to derecognize.
-Asset Health Formula Settings,Asset Health Formula Settings
+Asset has no gross book value to derecognize.,أصل لديه لا إجمالي book قيمة إلى derecognize.
+Asset Health Formula Settings,أصل الصحة Formula الإعدادات
 Asset Health Report,تقرير أصل الصحة
 Asset Health Rule,أصل الصحة قاعدة
 Asset Inspection,أصل فحص
@@ -89,39 +91,39 @@ Asset Inspection Template Line,أصل فحص قالب خط
 Asset Insurance,تأمين الأصول
 Asset Insurance Register,سجل تأمين الأصول
 Asset IoT Gateway Settings,إعدادات أصل Io T بوابة
-Asset is already disposed.,Asset is already disposed.
+Asset is already disposed.,أصل هو بالفعل disposed.
 Asset is required.,أصل مطلوب
 Asset Level,أصل مستوى
-Asset Lifecycle Wizard Session,Asset Lifecycle Wizard Session
+Asset Lifecycle Wizard Session,أصل Lifecycle معالج جلسة
 Asset Lifecycle Wizards,Asset Lifecycle Wizards
 Asset Maintenance Report,تقرير أصل صيانة
-Asset Media & Attachments,Asset Media & Attachments
-Asset Media Attachment,Asset Media Attachment
+Asset Media & Attachments,أصل Media & مرفقات
+Asset Media Attachment,أصل Media مرفق
 Asset Meter Reading,Asset Meter Reading
 Asset Meter Reading DocType is not installed,Asset Meter Reading Doc Type is not installed
 Asset Movement Report,Asset Movement Report
-Asset must belong to the same company and branch.,يجب أن ينتمي أصل لنفس الشركة و فرع.
+Asset must belong to the same company and branch.,يجب أن أصل ينتمي إلى نفس شركة و فرع.
 Asset Name,اسم أصل
 Asset name,أصل الاسم
 Asset not found.,لم يُعثر على أصل
-Asset not seen via RFID for {0}+ days — missing risk.,Asset not seen via RFID for {0}+ days — missing risk.
+Asset not seen via RFID for {0}+ days — missing risk.,أصل ليس seen via RFID لـ {0}+ الأيام — مفقود مخاطرة.
 Asset Owner,أصل المالك
 Asset Path,أصل مسار
 Asset Recommendation,أصل التوصية
 Asset Register Report,تقرير سجل أصل
 Asset Relationship,Asset Relationship
-Asset Reliability Trend,Asset Reliability Trend
-Asset Risk Matrix,Asset Risk Matrix
+Asset Reliability Trend,أصل موثوقية اتجاه
+Asset Risk Matrix,أصل مخاطر Matrix
 Asset Risk Register,سجل أصل مخاطر
 Asset Threshold Profile,أصل عتبة الملف الشخصي
 Asset uses cost model; revaluation is optional under IAS 16 revaluation model.,Asset uses cost model; revaluation is optional under IAS 16 revaluation model.
-Asset Valuation Report,Asset Valuation Report
+Asset Valuation Report,تقرير أصل تقييم
 Asset Work Order,أصل عمل أمر
 Asset {0} does not exist.,أصل {0} غير موجود
-"Asset, linen RFID tag, or identifier is required.","Asset, linen RFID tag, or identifier is required."
+"Asset, linen RFID tag, or identifier is required.","أصل, linen RFID وسم, أو معرّف مطلوب"
 Assets,أصول
 Assets by category,أصول بواسطة فئة
-Assets by lifecycle status,Assets by lifecycle status
+Assets by lifecycle status,الأصول بواسطة lifecycle حالة
 Assets by Room,أصول بواسطة غرفة
 Assigned,مُسند
 Assigned To,مُسند إلى
@@ -132,15 +134,20 @@ Audit reconciliation wizard,تدقيق تسوية معالج
 audit_reconciliation,تدقيق تسوية
 Auditor,مدقق
 Auto Depreciation,آلي إهلاك
-Auto-numbered asset code (equals document name).,Auto-numbered asset code (equals document name).
-Automated depreciation entries support cost model only.,آلي إهلاك قيود دعم التكلفة نموذج فقط .
-Availability %,Availability %
+Auto-calculated from all media rows.,آلي محسوب من الكل media الصفوف.
+Auto-calculated from Fixed Asset Maintenance records.,آلي محسوب من ثابت أصل صيانة السجلات.
+Auto-calculated from media rows where type is Image.,آلي محسوب من media الصفوف أين نوع هو صورة.
+Auto-calculated from RFID scan logs.,آلي محسوب من RFID scan السجلات.
+Auto-numbered asset code (equals document name).,آلي-numbered أصل الرمز (equals مستند الاسم).
+Automated depreciation entries support cost model only.,آلي استهلاك القيود دعم تكلفة نموذج فقط.
+Availability %,توفر %
 Available,متاح
+Avg Premium,Avg مميز
 Back of House,Back of House
 Balance Sheet,الميزانية العمومية
 Bank Unmatched Statement Lines,بنود كشف بنك غير مطابقة
-Barcode,Barcode
-Barcode Image,Barcode Image
+Barcode,الباركود
+Barcode Image,الباركود صورة
 Bath Mat,Bath Mat
 Bath Towel,Bath Towel
 Bedsheet,Bedsheet
@@ -153,7 +160,7 @@ Branch,الفرع
 Branch belongs to a different company.,الفرع ينتمي لشركة أخرى.
 Branch does not belong to this company.,الفرع يفعل لا ينتمي إلى هذا الشركة.
 Branch filter (optional),الفرع تصفية (اختياري)
-Branch is required — hotel demo is branch-scoped only.,Branch is required — hotel demo is branch-scoped only.
+Branch is required — hotel demo is branch-scoped only.,الفرع مطلوب — hotel تجريبي هو فرع scoped فقط.
 Branch {0} does not exist.,الفرع {0} غير موجود.
 Brand,العلامة
 Budget & cost control,الميزانية وضبط التكلفة
@@ -172,12 +179,12 @@ Capacity Warning,السعة تحذير
 Capital Risk,رأس المال مخاطر
 Capitalization,Capitalization
 Capitalization amount,Capitalization amount
-Capitalization amount must be positive.,Capitalization amount must be positive.
+Capitalization amount must be positive.,Capitalization المبلغ يجب يكون إيجابي.
 Capitalization date,Capitalization date
 Capitalization journal entry,Capitalization journal entry
-Capitalize the asset before depreciation.,Capitalize the asset before depreciation.
+Capitalize the asset before depreciation.,Capitalize أصل قبل استهلاك.
 Capitalized cost (Dr on acquisition),Capitalized cost (Dr on acquisition)
-Caption,Caption
+Caption,التسمية
 Car Rental,تأجير السيارات
 Card Break,قسم
 Carrying Amount,Carrying Amount
@@ -187,16 +194,18 @@ Cash / bank account,نقدي / بنك حساب
 Category,الفئة
 Category Code,رمز الفئة
 Category does not exist.,الفئة غير موجود
-Category must belong to the same company.,يجب أن ينتمي الفئة لنفس الشركة.
+Category must belong to the same company.,يجب أن الفئة ينتمي إلى نفس شركة.
 Category Name,اسم الفئة
-Cause,Cause
+Cause,السبب
 chainway,chainway
 Chart,مخطط
 Chart of Accounts,دليل الحسابات
 Check Item,فحص الصنف
-City / address or geographic label,City / address or geographic label
+City / address or geographic label,المدينة / العنوان أو geographic التسمية
+Claim,مطالبة
 Claim Amount,مبلغ المطالبة
 Claim Date,تاريخ مطالبة
+Claim Settlement Analysis,مطالبة Settlement التحليل
 Claim Status,حالة مطالبة
 Claims Register,سجل المطالبات
 Classification Code,رمز التصنيف
@@ -211,14 +220,14 @@ Company and floor are required.,الشركة و طابق مطلوبة
 Company filter is required.,الشركة تصفية مطلوب
 Company is required,الشركة مطلوب
 Company is required.,الشركة مطلوب
-Company must match the selected Insurance Policy.,Company must match the selected Insurance Policy.
+Company must match the selected Insurance Policy.,يجب أن الشركة سياسة مطابقة محدد تأمين.
 Company Name,اسم الشركة
 Company {0} has no default currency; cannot post Journal Entry.,الشركة {0} لديه لا افتراضي عملة; لا يمكن منشور يومية قيد.
 Comparison Operator,Comparison Operator
 Completed,مكتمل
 completed,مكتمل
 Completed At,مكتمل في
-Completion Date,Completion Date
+Completion Date,تاريخ إكمال
 Compliance,امتثال
 Compliance Basis,Compliance Basis
 Compliance checks complete,اكتملت فحوصات الامتثال
@@ -228,25 +237,25 @@ Compliance Exceptions (Tax),استثناءات الامتثال (ضريبي)
 Compliance Exceptions Dashboard,لوحة استثناءات الامتثال
 Compliance Reference,امتثال المرجع
 Compliance Reports,تقارير الامتثال
-Condition,شرط
+Condition,حالة
 Condition Expression,Condition Expression
-Condition Rating (1-5),شرط التقييم (1 5)
-Condition review wizard,شرط مراجعة معالج
-Condition State,شرط الحالة
-Condition Weight,شرط وزن
-Conditional Branch Rule,Conditional Branch Rule
+Condition Rating (1-5),حالة التقييم (1 5)
+Condition review wizard,حالة مراجعة معالج
+Condition State,حالة الحالة
+Condition Weight,حالة وزن
+Conditional Branch Rule,شرطي الفرع قاعدة
 Confidence,الثقة
 Confidence Score,الثقة درجة
 Connected To,متصل إلى
 Construction,المقاولات
 Construction & Engineering,المقاولات والهندسة
 Consumer Finance,التمويل الاستهلاكي
-Contact Person,Contact Person
-Contra-asset (Cr on depreciation),Contra-asset (Cr on depreciation)
+Contact Person,جهة الاتصال
+Contra-asset (Cr on depreciation),Contra أصل (Cr في استهلاك)
 Convention Center,Convention Center
 Core ERP,ERP الأساسي
 Core Work Order,النواة عمل أمر
-Corrective,Corrective
+Corrective,تصحيحي
 Cost,التكلفة
 Cost & dates,التكلفة و تواريخ
 Cost Amount,التكلفة المبلغ
@@ -254,26 +263,32 @@ Cost Center,مركز التكلفة
 Cost Efficiency Weight,التكلفة كفاءة وزن
 Cost Model,التكلفة نموذج
 Country,الدولة
+Coverage,Coverage
 Coverage period,Coverage period
 Coverage Type,Coverage Type
 Create,إنشاء
 Create Alert,أنشئ تنبيه
-Create at least one Branch for company {0}.,Create at least one Branch for company {0}.
+Create at least one Branch for company {0}.,أنشئ في أقل واحد الفرع لـ شركة {0}.
 Create Inspection,أنشئ فحص
+Create or review your first **Fixed Asset Acquisition** record from this workspace.,أنشئ أو راجع أول سجل **Fixed Asset Acquisition** من مساحة العمل هذه.
 Create or review your first **Fixed Asset Category** record from this workspace.,أنشئ أو راجع أول سجل **ثابت أصل الفئة** من مساحة العمل هذه.
+Create or review your first **Fixed Asset Depreciation Entry** record from this workspace.,أنشئ أو راجع أول سجل **ثابت أصل إهلاك قيد** من مساحة العمل هذه.
 Create or review your first **Fixed Asset Depreciation Method** record from this workspace.,أنشئ أو راجع أول سجل **ثابت أصل إهلاك طريقة** من مساحة العمل هذه.
 Create or review your first **Fixed Asset Location** record from this workspace.,أنشئ أو راجع أول سجل **ثابت أصل الموقع** من مساحة العمل هذه.
 Create or review your first **Fixed Asset Status** record from this workspace.,أنشئ أو راجع أول سجل **حالة ثابت أصل** من مساحة العمل هذه.
 Create or review your first **Fixed Asset** record from this workspace.,أنشئ أو راجع أول سجل **ثابت أصل** من مساحة العمل هذه.
 Create or review your first **Insurance Claim** record from this workspace.,أنشئ أو راجع أول سجل **تأمين مطالبة** من مساحة العمل هذه.
+Create or review your first **Insurance Company** record from this workspace.,أنشئ أو راجع أول سجل **تأمين الشركة** من مساحة العمل هذه.
+Create or review your first **Insurance Coverage Type** record from this workspace.,أنشئ أو راجع أول سجل **تأمين Coverage النوع** من مساحة العمل هذه.
 Create or review your first **Insurance Policy** record from this workspace.,أنشئ أو راجع أول سجل **تأمين سياسة** من مساحة العمل هذه.
+Create or review your first **Insurance Renewal** record from this workspace.,أنشئ أو راجع أول سجل **Insurance Renewal** من مساحة العمل هذه.
 Create Work Order,أنشئ عمل أمر
-Credit account (cash / payables),Credit account (cash / payables)
-Credit account cannot be the same as the asset GL account.,Credit account cannot be the same as the asset GL account.
+Credit account (cash / payables),ائتمان حساب (نقدي / الذمم الدائنة)
+Credit account cannot be the same as the asset GL account.,ائتمان حساب لا يمكن يكون نفس كـ أصل الأستاذ العام حساب.
 Credit account must be a leaf account.,يجب أن دائن حساب يكون a ورقة حساب.
 Credit account must be a leaf GL account for this company.,يجب أن دائن حساب يكون a ورقة GL حساب لـ هذا الشركة.
 Credit Engine,محرك الائتمان
-"Credit for gain, debit for loss (balancing line).","Credit for gain, debit for loss (balancing line)."
+"Credit for gain, debit for loss (balancing line).","ائتمان لـ gain, مدين لـ خسارة (balancing خط)."
 Credit Risk,مخاطر الائتمان
 Critical,حرج
 Critical Failure,حرج فشل
@@ -283,8 +298,8 @@ Criticality Weight,Criticality Weight
 CRM,إدارة العملاء
 Cross-module operations,عمليات متكاملة
 Currency,العملة
-Current Location,Current Location
-Current Step,Current Step
+Current Location,حالي الموقع
+Current Step,حالي خطوة
 Custodian,Custodian
 Custom,مخصص
 Custom Documents,المستندات المخصصة
@@ -295,22 +310,22 @@ Cycle Number,دورة الرقم
 Damage Count,Damage Count
 Damaged,Damaged
 Dashboard,لوحة معلومات
-Days ahead cannot be negative.,Days ahead cannot be negative.
+Days ahead cannot be negative.,الأيام متقدم لا يمكن يكون سلبي.
 Days Remaining,أيام متبقٍ
 Days Since,أيام منذ
-Days to Expiry,أيام إلى انتهاء
+Days to Expiry,أيام إلى انتهاء الصلاحية
 Declining Balance,Declining Balance
-Declining balance annual rate %,Declining balance annual rate %
-Default declining balance rate % (annual),Default declining balance rate % (annual)
+Declining balance annual rate %,Declining رصيد سنوي معدل %
+Default declining balance rate % (annual),افتراضي declining رصيد معدل % (سنوي)
 Default depreciation,افتراضي إهلاك
-Default depreciation (IAS 16),Default depreciation (IAS 16)
+Default depreciation (IAS 16),افتراضي استهلاك (IAS 16)
 Default depreciation method,افتراضي إهلاك طريقة
-Default GL accounts (IAS 16),Default GL accounts (IAS 16)
+Default GL accounts (IAS 16),افتراضي الأستاذ العام الحسابات (IAS 16)
 Default Location,افتراضي الموقع
 Default total units (UoP),افتراضي الإجمالي وحدات (Uo P)
-Default useful life (months),Default useful life (months)
-Default useful life must be at least 1 month.,Default useful life must be at least 1 month.
-Degradation Index,Degradation Index
+Default useful life (months),افتراضي useful life (الأشهر)
+Default useful life must be at least 1 month.,افتراضي useful life يجب يكون في أقل 1 شهر.
+Degradation Index,تدهور فهرس
 Degraded,Degraded
 Delete,حذف
 Deluxe,Deluxe
@@ -321,14 +336,14 @@ Depreciation,إهلاك
 depreciation,إهلاك
 Depreciation Amount,إهلاك المبلغ
 Depreciation amount,إهلاك المبلغ
-Depreciation amount must be positive.,Depreciation amount must be positive.
-Depreciation book,Depreciation book
+Depreciation amount must be positive.,يجب أن استهلاك مبلغ يكون إيجابي.
+Depreciation book,استهلاك book
 Depreciation Entry,إهلاك قيد
 Depreciation expense,إهلاك مصروف
 Depreciation expense account,إهلاك مصروف حساب
 Depreciation method,إهلاك طريقة
 Depreciation start date,إهلاك بدء التاريخ
-Depreciation start date cannot be before capitalization date.,Depreciation start date cannot be before capitalization date.
+Depreciation start date cannot be before capitalization date.,استهلاك بدء تاريخ لا يمكن يكون قبل capitalization تاريخ.
 Depreciation {0} — {1},إهلاك {0} — {1}
 Derecognition {0} — {1},Derecognition {0} — {1}
 Description,الوصف
@@ -340,14 +355,14 @@ Development Budget,ميزانية التطوير
 Development Project,مشروع تطوير
 Development Project Register,سجل مشاريع التطوير
 Development project register,سجل مشاريع التطوير
-Device,Device
+Device,جهاز
 Digital Channel,رقمي قناة
 Dirty,Dirty
 Disposal,Disposal
 disposal,disposal
 Disposal Date,Disposal Date
 Disposal date,Disposal date
-Disposal Reason Code,Disposal Reason Code
+Disposal Reason Code,Disposal السبب الرمز
 Dispose,Dispose
 Disposed,Disposed
 disposed,disposed
@@ -355,9 +370,9 @@ Docstatus,Docstatus
 Document,مستند
 Documents & Integration,المستندات والتكامل
 Done,منجز
-Downtime (h),Downtime (h)
-Downtime (hours),Downtime (hours)
-Downtime Hours,Downtime Hours
+Downtime (h),وقت التوقف (h)
+Downtime (hours),وقت التوقف (الساعات)
+Downtime Hours,وقت التوقف الساعات
 DRAFT,مسودة
 Draft,مسودة
 draft,مسودة
@@ -369,13 +384,13 @@ E-Invoice,الفاتورة الإلكترونية
 Edit,تعديل
 Education,التعليم
 Email,البريد الإلكتروني
-Emergency,Emergency
+Emergency,طوارئ
 Enable monthly auto depreciation,تفعيل شهري آلي إهلاك
 Enabled,مفعّل
 End Date,تاريخ النهاية
 End Date cannot be before Start Date.,النهاية التاريخ لا يمكن يكون قبل بدء التاريخ.
-Energy,Energy
-Engineering Attention,Engineering Attention
+Energy,طاقة
+Engineering Attention,هندسة انتباه
 Engineering Consulting,الاستشارات الهندسية
 Engineering Manager,هندسة مدير
 Engineering Status,حالة هندسة
@@ -389,20 +404,21 @@ Erpgenex Realestate Sales,التسويق العقاري
 ERPGENEX — Core ERP,ERPGENEX — ERP الأساسي
 ERPGENEX — Dashboard,ERPGENEX — لوحة المعلومات
 Error Message,خطأ رسالة
-Escalate,Escalate
+Escalate,تصعيد
 Escalation Rule,قاعدة تصعيد الإيجار
 Estimated Cost,Estimated Cost
 Event,حدث
 Event Time,حدث الوقت
 Event Type,نوع حدث
 events must be a JSON list.,يجب أن أحداث يكون a JSON قائمة.
-Excellent,Excellent
+Excellent,ممتاز
 Executed at,نُفّذ في
-Execution Window,Execution Window
+Execution Window,التنفيذ نافذة
 Executive Dashboard,لوحة المدير التنفيذية
-Expected Life Cycles,Expected Life Cycles
+Expected Life Cycles,متوقع Life الدورات
 Expired,منتهي
-Expiring Policies Report,Expiring Policies Report
+Expiring Policies Report,Expiring السياسات تقرير
+Expiry Date,تاريخ الانتهاء
 Explore this workspace,استكشف مساحة العمل
 External Event ID,خارجي حدث المعرّف
 Extreme,Extreme
@@ -444,9 +460,9 @@ Fixed Asset does not exist.,ثابت أصل غير موجود
 Fixed Asset Inspection,ثابت أصل فحص
 Fixed Asset Location,ثابت أصل الموقع
 Fixed Asset Maintenance,ثابت أصل صيانة
-Fixed Asset Movement Log,Fixed Asset Movement Log
-Fixed Asset must belong to the same company.,يجب أن ينتمي ثابت أصل لنفس الشركة.
-Fixed Asset NBV by Category,Fixed Asset NBV by Category
+Fixed Asset Movement Log,ثابت أصل Movement السجل
+Fixed Asset must belong to the same company.,يجب أن ثابت أصل ينتمي إلى نفس شركة.
+Fixed Asset NBV by Category,ثابت أصل NBV بواسطة الفئة
 Fixed Asset Revaluation,Fixed Asset Revaluation
 Fixed Asset Status,حالة ثابت أصل
 Fixed Asset Summary,ملخص ثابت أصل
@@ -468,15 +484,15 @@ From Hotel Room,From Hotel Room
 From Location,من الموقع
 From Property,من عقار
 From Room,من غرفة
-From room and To room cannot be the same.,From room and To room cannot be the same.
+From room and To room cannot be the same.,من غرفة و إلى غرفة لا يمكن يكون نفس.
 fully_depreciated,fully_depreciated
 Functional Area,Functional Area
-Functional Area must belong to the same hotel property.,Functional Area must belong to the same hotel property.
+Functional Area must belong to the same hotel property.,Functional منطقة يجب ينتمي إلى نفس hotel عقار.
 Functional Location,Functional Location
 Functional Location Name,Functional Location Name
 Further,المزيد
-Gain / Loss,Gain / Loss
-Gain or loss,Gain or loss
+Gain / Loss,Gain / خسارة
+Gain or loss,Gain أو خسارة
 Gain or loss on disposal (P&L),Gain or loss on disposal (P&L)
 Gallery,Gallery
 Gate,Gate
@@ -485,35 +501,40 @@ Gateway ID,بوابة المعرّف
 Gateway ID and API token are required.,بوابة المعرّف و واجهة API رمز مطلوبة
 Gateway Name,اسم بوابة
 Gateway Offline,بوابة غير متصل
-Gateway rate limit exceeded.,Gateway rate limit exceeded.
+Gateway rate limit exceeded.,بوابة معدل حد exceeded.
 General Ledger,دفتر الأستاذ العام
 Generated at,أُنشئ في
 Generated by,أُنشئ بواسطة
 generic,generic
 Get started with Fixed Asset,ابدأ بـ ثابت أصل
+Get started with Fixed Asset Acquisition,احصل بدأ مع ثابت أصل Acquisition
 Get started with Fixed Asset Category,ابدأ بـ ثابت أصل الفئة
+Get started with Fixed Asset Depreciation Entry,ابدأ بـ ثابت أصل إهلاك قيد
 Get started with Fixed Asset Depreciation Method,ابدأ بـ ثابت أصل إهلاك طريقة
 Get started with Fixed Asset Location,ابدأ بـ ثابت أصل الموقع
 Get started with Fixed Asset Status,ابدأ بـ حالة ثابت أصل
 Get started with Insurance Claim,ابدأ بـ تأمين مطالبة
+Get started with Insurance Company,ابدأ بـ تأمين الشركة
+Get started with Insurance Coverage Type,ابدأ بـ تأمين Coverage النوع
 Get started with Insurance Policy,ابدأ بـ تأمين سياسة
+Get started with Insurance Renewal,احصل بدأ مع تأمين Renewal
 GL,الأستاذ العام
-GL & hierarchy,GL & hierarchy
+GL & hierarchy,الأستاذ العام و hierarchy
 GL Account,حساب GL
 GL Account {0} does not exist.,GL حساب {0} غير موجود
 GL Accounts,GL حسابات
 GL accounts,GL حسابات
-GL accounts (override),GL accounts (override)
+GL accounts (override),الأستاذ العام الحسابات (override)
 Global Defaults,الإعدادات العامة
 Global Hospitality Portfolio,Global Hospitality Portfolio
-Good,Good
+Good,جيد
 Governance,الحوكمة
 Governance Overview,نظرة عامة على الحوكمة
-Gross Carrying Amount,Gross Carrying Amount
-Gross carrying amount,Gross carrying amount
+Gross Carrying Amount,إجمالي Carrying المبلغ
+Gross carrying amount,إجمالي carrying مبلغ
 Gross less accumulated depreciation before derecognition.,Gross less accumulated depreciation before derecognition.
 Guest,زائر
-Guest Rooms,Guest Rooms
+Guest Rooms,زائر الغرف
 Hand Towel,Hand Towel
 Handheld,Handheld
 Handover & defects (snagging),التسليم والعيوب
@@ -529,34 +550,34 @@ Home,الرئيسية
 Hospitality Audit Event,Hospitality Audit Event
 Hospitality Command Center,Hospitality Command Center
 Hotel,Hotel
-Hotel Asset Admin,Hotel Asset Admin
-Hotel Asset Depreciation,Hotel Asset Depreciation
+Hotel Asset Admin,Hotel أصل المسؤول
+Hotel Asset Depreciation,Hotel أصل استهلاك
 Hotel Asset Inspection,Hotel Asset Inspection
-Hotel Asset Management,Hotel Asset Management
-Hotel Asset Operations,Hotel Asset Operations
-Hotel Asset Register,Hotel Asset Register
-Hotel Asset Transfer,Hotel Asset Transfer
-Hotel asset warranty expires on {0} ({1}),Hotel asset warranty expires on {0} ({1})
+Hotel Asset Management,Hotel أصل إدارة
+Hotel Asset Operations,Hotel أصل العمليات
+Hotel Asset Register,Hotel أصل تسجيل
+Hotel Asset Transfer,Hotel أصل تحويل
+Hotel asset warranty expires on {0} ({1}),Hotel أصل ضمان ينتهي في {0} ({1})
 Hotel Assets & Inspections,Hotel Assets & Inspections
-Hotel Assets by Floor,Hotel Assets by Floor
-Hotel Assets Dashboard,Hotel Assets Dashboard
-Hotel Floor Plan,Hotel Floor Plan
+Hotel Assets by Floor,Hotel الأصول بواسطة أرضية
+Hotel Assets Dashboard,Hotel الأصول لوحة المعلومات
+Hotel Floor Plan,Hotel أرضية الخطة
 Hotel Functional Area,Hotel Functional Area
 Hotel IAS 16 Disclosure Schedule,Hotel IAS 16 Disclosure Schedule
-Hotel Inspection Summary,Hotel Inspection Summary
+Hotel Inspection Summary,Hotel فحص الملخص
 Hotel Movement History,Hotel Movement History
-Hotel NBV by Property,Hotel NBV by Property
+Hotel NBV by Property,Hotel NBV بواسطة عقار
 Hotel Operational Asset Status,Hotel Operational Asset Status
 Hotel Property,Hotel Property
 Hotel Property does not exist.,Hotel Property does not exist.
-Hotel Property must belong to the same company.,Hotel Property must belong to the same company.
-Hotel Property must use the same branch.,Hotel Property must use the same branch.
+Hotel Property must belong to the same company.,يجب أن Hotel Property ينتمي إلى نفس شركة.
+Hotel Property must use the same branch.,يجب أن Hotel Property استخدام نفس فرع.
 Hotel Room,Hotel Room
 Hotel Structure,Hotel Structure
 Hotel vertical,Hotel vertical
 Hotel Zone,Hotel Zone
-Hotel-linked assets,Hotel-linked assets
-Hotel-linked assets by property,Hotel-linked assets by property
+Hotel-linked assets,Hotel مرتبط الأصول
+Hotel-linked assets by property,Hotel مرتبط الأصول بواسطة عقار
 Housekeeping,Housekeeping
 Housekeeping Attention,Housekeeping Attention
 Housekeeping Status,Housekeeping Status
@@ -565,14 +586,14 @@ HR,الموارد البشرية
 IAS 16,IAS 16
 IAS 16 / IFRS,IAS 16 / IFRS
 IAS 16 Disclosure Schedule,IAS 16 Disclosure Schedule
-"IAS 16.30–31 — After recognition, measure at cost or revalued amount. Revaluation ledger is not automated in this version.","IAS 16.30–31 — After recognition, measure at cost or revalued amount. Revaluation ledger is not automated in this version."
-IAS 16.43 — Choose a systematic basis when the asset is ready for use; None until policy is applied.,IAS 16.43 — Choose a systematic basis when the asset is ready for use; None until policy is applied.
+"IAS 16.30–31 — After recognition, measure at cost or revalued amount. Revaluation ledger is not automated in this version.","IAS 16.30–31 — بعد تقدير, قياس في تكلفة أو revalued مبلغ. Revaluation دفتر أستاذ هو ليس آلي في هذا إصدار."
+IAS 16.43 — Choose a systematic basis when the asset is ready for use; None until policy is applied.,IAS 16.43 — Choose منهجي basis عند أصل هو جاهز لـ استخدام; لا شيء حتى سياسة هو applied.
 IAS 16.43–59 — Systematic allocation of depreciable amount over useful life.,IAS 16.43–59 — Systematic allocation of depreciable amount over useful life.
-IAS 16.53 — Cost less residual value (cost model).,IAS 16.53 — Cost less residual value (cost model).
-IAS 16.56 — Total expected production units for units-of-production method.,IAS 16.56 — Total expected production units for units-of-production method.
+IAS 16.53 — Cost less residual value (cost model).,IAS 16.53 — التكلفة أقل residual قيمة (تكلفة نموذج).
+IAS 16.56 — Total expected production units for units-of-production method.,IAS 16.56 — الإجمالي متوقع إنتاج وحدات لـ وحدات من إنتاج طريقة.
 "IAS 16.6 — Estimated amount currently obtainable from disposal less costs, if asset were already of age and condition at end of useful life.","IAS 16.6 — Estimated amount currently obtainable from disposal less costs, if asset were already of age and condition at end of useful life."
-IAS 16.6 — Under cost model: cost less accumulated depreciation and impairment (impairment not automated here).,IAS 16.6 — Under cost model: cost less accumulated depreciation and impairment (impairment not automated here).
-IAS 16.72 — Consideration received.,IAS 16.72 — Consideration received.
+IAS 16.6 — Under cost model: cost less accumulated depreciation and impairment (impairment not automated here).,IAS 16.6 — تحت تكلفة نموذج: تكلفة أقل accumulated استهلاك و انخفاض قيمة (انخفاض قيمة ليس آلي هنا).
+IAS 16.72 — Consideration received.,IAS 16.72 — عوض مستلم.
 Identification,Identification
 Identification (no inventory link),Identification (no inventory link)
 "If set, only this branch is processed; otherwise all company branches.","إذا تعيين, فقط هذا فرع هو مُعالَج; وإلا كل الشركة فروع."
@@ -581,17 +602,17 @@ IFRS & cost,IFRS و التكلفة
 IFRS 16 Liability,التزام الإيجار IFRS 16
 Image,صورة
 Image Count,صورة عدد
-Impact,Impact
-Impact Score,Impact Score
+Impact,الأثر
+Impact Score,الأثر درجة
 impinj,impinj
 In Progress,قيد التنفيذ
 In Use,قيد الاستخدام
-in_progress,in_progress
+in_progress,في التقدم
 in_use,في استخدام
-Incident Date,Incident Date
+Incident Date,تاريخ حادث
 Incomplete wizard data.,غير مكتمل معالج بيانات.
 Industry Solutions,حلول القطاعات
-Initial inspection via Add Asset Wizard,Initial inspection via Add Asset Wizard
+Initial inspection via Add Asset Wizard,أولي فحص via إضافة أصل معالج
 Insights,رؤى وتحليلات
 Inspect,Inspect
 Inspection,فحص
@@ -605,40 +626,43 @@ Inspection Pending,فحص قيد الانتظار
 Inspection Weight,فحص وزن
 Inspection-Triggered,Inspection-Triggered
 Inspections,Inspections
-Inspector,Inspector
-Inspector sign-off,Inspector sign-off
+Inspector,مفتش
+Inspector sign-off,مفتش توقيع إيقاف
 Insurance Claim,تأمين مطالبة
 Insurance Company,تأمين الشركة
-Insurance Coverage Type,Insurance Coverage Type
-Insurance Incident,Insurance Incident
+Insurance Cost Analysis,تأمين التكلفة التحليل
+Insurance Coverage Type,تأمين Coverage النوع
+Insurance Incident,تأمين حادث
 Insurance Policy,تأمين سياسة
 Insurance Renewal,Insurance Renewal
+Insurance Timeline,تأمين الخط الزمني
+Insurer,Insurer
 Integration,تكامل
 Internal Code,رمز داخلي
-Internal Code must match the Asset ID.,Internal Code must match the Asset ID.
+Internal Code must match the Asset ID.,يجب أن رمز داخلي مطابقة أصل المعرّف.
 Invalid company.,الشركة. غير صالح
-Invalid gateway credentials.,Invalid gateway credentials.
+Invalid gateway credentials.,بوابة الاعتمادات. غير صالح
 Invalid IoT gateway API key,Io T بوابة واجهة API مفتاح غير صالح
-Invalid step payload JSON.,Invalid step payload JSON.
+Invalid step payload JSON.,خطوة حمولة JSON. غير صالح
 Invalid wizard step.,معالج خطوة. غير صالح
 Inventory & development context,المخزون وسياق التطوير
 Inventory KPI Dashboard,لوحة مؤشرات المخزون
 Inventory KPIs,مؤشرات المخزون
 Inventory Low Stock Items,أصناف منخفضة المخزون
 Inventory Reorder Needed,أصناف تحتاج إعادة طلب
-Inventory Scan Count,Inventory Scan Count
+Inventory Scan Count,مخزون Scan عدد
 Inventory Stock Items,أصناف المخزون
 IP Address,IP العنوان
 Is Active,هو نشط
 Is Group,هو مجموعة
 Issue,مشكلة
-Issued,Issued
-Issued Quantity,Issued Quantity
+Issued,صادر
+Issued Quantity,صادر الكمية
 Item,الصنف
 Items,أصناف
 Journal Entry,قيد يومية
 Jump to the **Analytics Dashboard** page.,انتقل إلى صفحة **لوحة التحليلات**.
-Jump to the **Asset Scan PWA** page.,Jump to the **Asset Scan PWA** page.
+Jump to the **Asset Scan PWA** page.,انتقل إلى  **أصل Scan PWA** صفحة.
 Jump to the **Executive Dashboard** page.,انتقل إلى صفحة **لوحة المدير التنفيذية**.
 Jump to the **Fixed Assets Workcenter** page.,انتقل إلى صفحة **ثابت أصول مركز العمل**.
 Jump to the **Operations Desk** page.,انتقل إلى صفحة **عمليات المكتب**.
@@ -649,7 +673,7 @@ Land Parcel,قطعة أرض
 Language,اللغة
 Last depreciation posting,آخر إهلاك ترحيل
 Last Inspection,آخر فحص
-Last Inventory Scan,Last Inventory Scan
+Last Inventory Scan,أخير مخزون Scan
 Last Laundry Cycle,Last Laundry Cycle
 Last Location,آخر الموقع
 Last Month,الشهر الماضي
@@ -660,10 +684,10 @@ Last run message,آخر تشغيل رسالة
 Last run status,آخر تشغيل الحالة
 Last Scan,Last Scan
 Last Seen,Last Seen
-Last Seen Assets,Last Seen Assets
-Last Seen At,Last Seen At
-Last Seen Time,Last Seen Time
-Last target posting date,آخر هدف ترحيل التاريخ
+Last Seen Assets,أخير Seen الأصول
+Last Seen At,أخير Seen في
+Last Seen Time,أخير Seen وقت
+Last target posting date,أخير هدف posting تاريخ
 Last Update,آخر تحديث
 Last Week,الأسبوع الماضي
 Laundry,Laundry
@@ -680,34 +704,34 @@ Lifecycle,Lifecycle
 Lifecycle Cost,Lifecycle Cost
 Lifecycle Cost Intelligence,Lifecycle Cost Intelligence
 Lifecycle Stage,Lifecycle Stage
-Linen Dashboard,Linen Dashboard
-Linen Issue Batch,Linen Issue Batch
+Linen Dashboard,Linen لوحة المعلومات
+Linen Issue Batch,Linen مشكلة دفعة
 Linen Item,Linen Item
-Linen item not found for RFID tag.,Linen item not found for RFID tag.
+Linen item not found for RFID tag.,Linen صنف ليس وُجد لـ RFID وسم.
 Linen Laundry Cycle,Linen Laundry Cycle
 Linen Movement,Linen Movement
 Linen Name,Linen Name
 Linen Shortage Alert,Linen Shortage Alert
 "LINEN SHORTAGE: {0} {1} missing (issued {2}, returned {3}).","LINEN SHORTAGE: {0} {1} missing (issued {2}, returned {3})."
 Linen Type,Linen Type
-Linen {0} has {1} wash cycles remaining.,Linen {0} has {1} wash cycles remaining.
+Linen {0} has {1} wash cycles remaining.,Linen {0} لديه {1} wash الدورات متبقٍ.
 Linen {0}: {1} wash cycles remaining — plan replacement.,Linen {0}: {1} wash cycles remaining — plan replacement.
-Linked ERPGenEx Maintenance Core work order (set by bridge; no cross-app Link).,Linked ERPGen Ex Maintenance Core work order (set by bridge; no cross-app Link).
+Linked ERPGenEx Maintenance Core work order (set by bridge; no cross-app Link).,مرتبط ERPGen Ex صيانة النواة عمل ترتيب (مجموعة بواسطة جسر; لا cross تطبيق رابط).
 List,قائمة
 Live Asset Tracking,مباشر أصل تتبع
 Load,تحميل
 Lobby,Lobby
 Local,محلي
 Location,الموقع
-Location correction wizard,Location correction wizard
+Location correction wizard,الموقع تصحيح معالج
 Location Name,اسم الموقع
 Location Path,الموقع مسار
 Location Type,نوع الموقع
-location_correction,location_correction
+location_correction,موقع تصحيح
 Login,تسجيل الدخول
 Login required,تسجيل الدخول مطلوب
 Logout,تسجيل الخروج
-Loss Investigation,Loss Investigation
+Loss Investigation,خسارة التحقيق
 Low,منخفض
 Maintenance,صيانة
 maintenance,صيانة
@@ -719,27 +743,27 @@ Maintenance Type,نوع صيانة
 Maintenance Weight,صيانة وزن
 Maintenance — service requests,الصيانة — طلبات الخدمة
 maintenance_return,صيانة عائد
-maintenance_send,maintenance_send
+maintenance_send,صيانة إرسال
 Major Issue,رئيسي مشكلة
 Management Agreement,اتفاقية إدارة
-Mandatory,Mandatory
+Mandatory,إلزامي
 Manual Action,يدوي إجراء
 Manufacturing,التصنيع
 Mattress Protector,Mattress Protector
-Max assets per run,Max assets per run
-Max assets per run must be at least 1.,Max assets per run must be at least 1.
-Maximum Value,الحد الأقصى القيمة
-Measurement model,Measurement model
-"Media Files (Images, Videos, Documents)","Media Files (Images, Videos, Documents)"
+Max assets per run,الحد الأقصى الأصول لكل تشغيل
+Max assets per run must be at least 1.,يجب أن الحد الأقصى الأصول لكل تشغيل يكون في أقل 1.
+Maximum Value,الحد الأقصى قيمة
+Measurement model,قياس نموذج
+"Media Files (Images, Videos, Documents)","Media ملفات (الصور, مقاطع فيديو, المستندات)"
 Media Type,Media Type
 Medium,متوسط
 Menu,القائمة
 Message,رسالة
 Meter Type,Meter Type
-meter_type is required,meter_type is required
+meter_type is required,meter نوع هو مطلوب
 Method Name,اسم طريقة
 Method Type,نوع طريقة
-Minimum Value,الحد الأدنى القيمة
+Minimum Value,الحد الأدنى قيمة
 Minor Issue,ثانوي مشكلة
 Mismatch,Mismatch
 Missing,مفقود
@@ -747,8 +771,8 @@ Missing Asset,أصل مفقود
 Missing Assets,أصول مفقود
 Missing Linen,Missing Linen
 Missing Quantity,الكمية مفقود
-Missing Scan,Missing Scan
-Mixed Use,Mixed Use
+Missing Scan,Scan مفقود
+Mixed Use,مختلط الاستخدام
 Mobile,الجوال
 Moderate,متوسط
 Monitor,مراقبة
@@ -759,24 +783,24 @@ Month Start,شهر بدء
 Mortgage Finance,التمويل العقاري
 Movement Time,Movement Time
 Movement Type,Movement Type
-MTBF (h),MTBF (h)
-MTBF (hours),MTBF (hours)
-MTTR (h),MTTR (h)
-MTTR (hours),MTTR (hours)
+MTBF (h),متوسط الوقت بين الأعطال (h)
+MTBF (hours),متوسط الوقت بين الأعطال (الساعات)
+MTTR (h),متوسط وقت الإصلاح (h)
+MTTR (hours),متوسط وقت الإصلاح (الساعات)
 My work,عملي
 Name,الاسم
 NBV,NBV
-Net Book Value,Net Book Value
+Net Book Value,صافي Book قيمة
 Network Path,شبكة مسار
 New,جديد
 New End Date,تاريخ جديد النهاية
 NFC identifier,معرّف NFC
 NFC tag UID or NDEF payload reference (mobile readiness).,NFC tag UID or NDEF payload reference (mobile readiness).
-No asset or linen found for RFID tag.,No asset or linen found for RFID tag.
+No asset or linen found for RFID tag.,لا أصل أو linen وُجد لـ RFID وسم.
 No branch found for company {0}.,لا فرع وُجد لـ الشركة {0}.
 No Data,لا بيانات
 No leaf Fixed Asset Category with GL accounts found for company {0}.,لا ورقة ثابت أصل الفئة مع GL حسابات وُجد لـ الشركة {0}.
-No suitable leaf GL account for acquisition credit (exclude asset accounts) for company {0}.,No suitable leaf GL account for acquisition credit (exclude asset accounts) for company {0}.
+No suitable leaf GL account for acquisition credit (exclude asset accounts) for company {0}.,لا suitable ورقة الأستاذ العام حساب لـ acquisition ائتمان (exclude أصل الحسابات) لـ شركة {0}.
 None,لا شيء
 Normal,Normal
 Not permitted.,Not permitted.
@@ -784,7 +808,7 @@ Not Scanned,Not Scanned
 Notes,ملاحظات
 Notifications,الإشعارات
 Number Card,بطاقة رقمية
-Number of Floors,Number of Floors
+Number of Floors,الرقم من الطوابق
 Numeric,Numeric
 Occupancy,الإشغال
 Occupied,مشغول
@@ -809,9 +833,10 @@ Open Asset Scan PWA,Open Asset Scan PWA
 Open Executive Dashboard,لوحة فتح تنفيذي
 Open Fixed Assets Workcenter,فتح ثابت أصول مركز العمل
 Open Operations Desk,فتح عمليات المكتب
+Open report Asset Insurance Register,فتح تقرير سجل تأمين الأصول
 Open report Compliance Exceptions Dashboard,فتح تقرير لوحة استثناءات الامتثال
-Open report Expiring Policies Report,Open report Expiring Policies Report
-Open report Uninsured Assets Report,Open report Uninsured Assets Report
+Open report Expiring Policies Report,فتح تقرير Expiring السياسات تقرير
+Open report Uninsured Assets Report,فتح تقرير Uninsured الأصول تقرير
 Open Work Order,فتح عمل أمر
 Operating Cycles,Operating Cycles
 Operating Scenarios,سيناريوهات التشغيل
@@ -821,7 +846,7 @@ Operational Risk,المخاطر التشغيلية
 Operational Status,Operational Status
 Operations,عمليات
 Operations Desk,عمليات المكتب
-Optional defaults copied to new assets in this category (can be overridden per asset).,Optional defaults copied to new assets in this category (can be overridden per asset).
+Optional defaults copied to new assets in this category (can be overridden per asset).,اختياري الافتراضيات نُسخ إلى جديد الأصول في هذا فئة (يمكن يكون overridden لكل أصل).
 Other,أخرى
 Out of Service,خارج من خدمة
 Overdue,متأخر
@@ -829,21 +854,22 @@ Overview,نظرة عامة
 Owner,المالك
 Owner reporting & trust accounting,تقارير الملاك والحسابات الائتمانية
 Owner Statement,كشف حساب المالك
+Owning business activity (org scope).,Owning أعمال نشاط (منظمة نطاق).
 Page,صفحة
 Parallel depreciation ledger (SAP FI-AA multi-book). Default Local — existing assets unchanged.,Parallel depreciation ledger (SAP FI-AA multi-book). Default Local — existing assets unchanged.
 Parent Asset,أب أصل
-Parent asset cannot be the same asset.,Parent asset cannot be the same asset.
+Parent asset cannot be the same asset.,أب أصل لا يمكن يكون نفس أصل.
 Parent asset does not exist.,أب أصل غير موجود
-Parent asset must belong to the same company.,يجب أن ينتمي أب أصل لنفس الشركة.
+Parent asset must belong to the same company.,يجب أن أب أصل ينتمي إلى نفس شركة.
 Parent Category,أب الفئة
-Parent category must belong to the same company.,يجب أن ينتمي أب فئة لنفس الشركة.
+Parent category must belong to the same company.,يجب أن أب فئة ينتمي إلى نفس شركة.
 Parent Location,أب الموقع
 Parent-Child,أب فرعي
 Parking,Parking
 Partial Shutdown,Partial Shutdown
 Pass,Pass
-Pattern Drift,Pattern Drift
-Payload JSON,Payload JSON
+Pattern Drift,نمط انحراف
+Payload JSON,حمولة JSON
 Payment Entry,سند قبض/صرف
 Payment Plan Item,بند خطة السداد
 PENDING,قيد الانتظار
@@ -854,9 +880,9 @@ PENDING_APPROVAL,قيد الموافقة
 Period (YYYY-MM),Period (YYYY-MM)
 Permit Milestone,معلم التصريح
 Phone,الهاتف
-Photo,Photo
-Photo / attachment,Photo / attachment
-Photos & documents,Photos & documents
+Photo,صورة
+Photo / attachment,صورة / مرفق
+Photos & documents,الصور و المستندات
 Pillowcase,Pillowcase
 Planned,مخطط
 planned,مخطط
@@ -878,31 +904,35 @@ PMC Rent Aging,أعمار الإيجارات
 PMC Rent Billing Register,سجل فوترة الإيجار
 PMC Rent Roll,سجل الإيجارات
 PMC Rental Contract Register,سجل عقود الإيجار
+Policies,سياسات
+Policy,سياسة
+Policy #,سياسة #
 Policy name is required.,سياسة الاسم مطلوب
 Policy Number,سياسة الرقم
 Policy Reference,مرجع الوثيقة
+Policy Renewal Forecast,سياسة Renewal توقع
 Policy Status,حالة سياسة
 Pool,مجموعة
 Pool Towel,Pool Towel
-Poor,Poor
+Poor,ضعيف
 Portfolio & asset registry,المحفظة وسجل الأصول
-Posted depreciation trend,Posted depreciation trend
+Posted depreciation trend,مرحّل استهلاك اتجاه
 Posting,ترحيل
 Posting Date,تاريخ ترحيل
 Posting date,تاريخ الترحيل
-Posting date cannot be before depreciation start date on the asset.,Posting date cannot be before depreciation start date on the asset.
+Posting date cannot be before depreciation start date on the asset.,ترحيل تاريخ لا يمكن يكون قبل استهلاك بدء تاريخ في أصل.
 Posting Reference,ترحيل المرجع
 Postings,Postings
 Predictive,Predictive
 Predictive maintenance for {0},Predictive maintenance for {0}
 Pressure,Pressure
-Preventive,Preventive
+Preventive,وقائي
 Previous asset status,السابق أصل الحالة
 Priority,الأولوية
 Probability Score,Probability Score
 Problem,مشكلة
 Proceeds,Proceeds
-Proceeds & GL,Proceeds & GL
+Proceeds & GL,Proceeds و الأستاذ العام
 Proceeds (cash),Proceeds (cash)
 Processing,قيد المعالجة
 Procurement link,المشتريات رابط
@@ -922,7 +952,7 @@ Property Sales Lead,عميل مبيعات عقارية
 Property Type,نوع عقار
 "Property, plant and equipment — cost or revaluation model; depreciate depreciable amount over useful life.","Property, plant and equipment — cost or revaluation model; depreciate depreciable amount over useful life."
 Provide revalued amount or condition assessment.,Provide revalued amount or condition assessment.
-Provide SVG content or attach a floor plan image.,Provide SVG content or attach a floor plan image.
+Provide SVG content or attach a floor plan image.,Provide SVG محتوى أو إرفاق أرضية مخطط صورة.
 Provider,المزود
 Purchase Date,تاريخ شراء
 Purchase Invoice,فاتورة شراء
@@ -931,10 +961,10 @@ Purchase Register,سجل المشتريات
 Purchased,Purchased
 QR Code,رمز QR
 QR Code Image,QR الرمز صورة
-QR payload,QR payload
+QR payload,QR حمولة
 Quality Result,الجودة النتيجة
 Quality Score,الجودة درجة
-Quantities,Quantities
+Quantities,الكميات
 Rapid Degradation,Rapid Degradation
 RE BOQ,جدول كميات التطوير
 RE Development,التطوير العقاري
@@ -962,7 +992,7 @@ Recommendation Date,تاريخ التوصية
 Recommendations,Recommendations
 Recurrence,تكرار
 Redundant,Redundant
-Reference DocType,Reference Doc Type
+Reference DocType,نوع المرجع Doc
 Reference Doctype,المرجع نوع المستند
 Reference Name,اسم المرجع
 Refresh,تحديث
@@ -971,11 +1001,11 @@ REJECTED,مرفوض
 Rejected,مرفوض
 Related Asset,Related Asset
 Relationship Type,Relationship Type
-Reliability %,Reliability %
-Reliability & Health,Reliability & Health
-Reliability Report,Reliability Report
-Reliability Score,Reliability Score
-Reliability Weight,Reliability Weight
+Reliability %,موثوقية %
+Reliability & Health,موثوقية و الصحة
+Reliability Report,تقرير موثوقية
+Reliability Score,موثوقية درجة
+Reliability Weight,موثوقية وزن
 Reload,إعادة تحميل
 Remarks,ملاحظات
 Renewal Date,Renewal Date
@@ -989,7 +1019,7 @@ Repair,إصلاح
 Repair Efficiency,إصلاح كفاءة
 Repeated,Repeated
 Replace,Replace
-Replacement candidate: low NBV ratio or poor health.,Replacement candidate: low NBV ratio or poor health.
+Replacement candidate: low NBV ratio or poor health.,Replacement مرشح: منخفض NBV نسبة أو ضعيف صحة.
 Replacement Forecast Report,Replacement Forecast Report
 Replacement Projection,Replacement Projection
 Replacement Recommendation,Replacement Recommendation
@@ -1010,7 +1040,7 @@ Result,النتيجة
 Result Action,النتيجة إجراء
 Result action,النتيجة إجراء
 Result Detail,النتيجة تفصيل
-Result DocType,Result Doc Type
+Result DocType,نوع النتيجة Doc
 Result Name,اسم النتيجة
 Results & evidence,نتائج و دليل
 Retire,Retire
@@ -1021,12 +1051,12 @@ Return from maintenance wizard,ارجع من صيانة معالج
 "Return here for shortcuts, charts, and lists for **Core ERP**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **ERP الأساسي**.
 "Return here for shortcuts, charts, and lists for **Fixed assets**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **ثابت أصول**.
 Returned Quantity,Returned الكمية
-Returned quantity cannot exceed issued quantity.,Returned quantity cannot exceed issued quantity.
+Returned quantity cannot exceed issued quantity.,Returned كمية لا يمكن exceed صادر كمية.
 revaluation,revaluation
 Revaluation Model,Revaluation Model
 Revalued Amount,Revalued Amount
-Revalued amount is close to current net book value.,Revalued amount is close to current net book value.
-Revalued Amount must be positive,Revalued Amount must be positive
+Revalued amount is close to current net book value.,Revalued مبلغ هو إغلاق إلى حالي صافي book قيمة.
+Revalued Amount must be positive,Revalued المبلغ يجب يكون إيجابي
 RFID,RFID
 RFID assignment,تعيين RFID
 RFID detected asset at {0},RFID detected asset at {0}
@@ -1044,6 +1074,7 @@ RFID tag is required.,RFID وسم مطلوب
 RFID Tag must be unique. Existing linen: {0},RFID Tag must be unique. Existing linen: {0}
 rfid_assignment,rfid_assignment
 Right,يمين
+Risk Exposure Report,تقرير مخاطر تعرض
 Risk Level,مخاطر مستوى
 Risk Score,مخاطر درجة
 Room,غرفة
@@ -1051,10 +1082,10 @@ Room Assets,غرفة أصول
 Room Number,غرفة الرقم
 Room Type,نوع غرفة
 Rule Name,اسم القاعدة
-Running total of units posted via depreciation entries (UoP).,Running total of units posted via depreciation entries (Uo P).
+Running total of units posted via depreciation entries (UoP).,قيد التشغيل الإجمالي من وحدات مرحّل via استهلاك القيود (Uo P).
 Runtime,Runtime
 Runtime Hours,Runtime Hours
-Safety cap per monthly run.,Safety cap per monthly run.
+Safety cap per monthly run.,السلامة حد أقصى لكل شهري تشغيل.
 Safety Critical,السلامة حرج
 Sales Booking,حجز بيع
 Sales booking register,سجل حجوزات البيع
@@ -1066,34 +1097,34 @@ Sales Portal,بوابة المبيعات
 Sales Register,سجل المبيعات
 Save,حفظ
 Scan Mismatch,Scan Mismatch
-Scan Result,Scan Result
-Scan Status,Scan Status
-Scan Time,Scan Time
-Schedule & costs,Schedule & costs
+Scan Result,Scan النتيجة
+Scan Status,Scan الحالة
+Scan Time,Scan الوقت
+Schedule & costs,جدولة و التكاليف
 Score,درجة
 Search or type a command,ابحث أو اكتب أمرًا
 Search or type a command ({0}),ابحث أو اكتب أمرًا ({0})
 Seen,Seen
-Select a company in the desk navbar to view this dashboard.,Select a company in the desk navbar to view this dashboard.
+Select a company in the desk navbar to view this dashboard.,اختيار شركة في desk شريط تنقل إلى عرض هذا لوحة تحكم.
 Select a leaf category with GL accounts.,اختيار a ورقة فئة مع GL حسابات.
 Sell,المبيعات
 Sensor Silence,Sensor Silence
 Sensor Stability Weight,Sensor Stability Weight
-Sensor State,Sensor State
+Sensor State,حساس حالة
 Sequence Number,تسلسل الرقم
 Serial Number,تسلسلي الرقم
-Serial number or physical tag on the asset label.,Serial number or physical tag on the asset label.
+Serial number or physical tag on the asset label.,مسلسل رقم أو جسدي وسم في أصل تسمية.
 Series,سلسلة
 Service Area,خدمة مساحة
 Service Provider,خدمة المزود
 Serviced Apartments,Serviced Apartments
 Services,الخدمات
-Set a depreciation method on the asset.,Set a depreciation method on the asset.
-Set a positive annual rate for declining balance depreciation.,Set a positive annual rate for declining balance depreciation.
-Set a positive default declining balance annual rate %.,Set a positive default declining balance annual rate %.
+Set a depreciation method on the asset.,مجموعة استهلاك طريقة في أصل.
+Set a positive annual rate for declining balance depreciation.,مجموعة إيجابي سنوي معدل لـ declining رصيد استهلاك.
+Set a positive default declining balance annual rate %.,مجموعة إيجابي افتراضي declining رصيد سنوي معدل %.
 Set by capitalization posting; may be zero until acquisition is submitted.,Set by capitalization posting; may be zero until acquisition is submitted.
-Set default total estimated units for units-of-production.,Set default total estimated units for units-of-production.
-Set {0} on the asset or category.,Set {0} on the asset or category.
+Set default total estimated units for units-of-production.,مجموعة افتراضي الإجمالي estimated وحدات لـ وحدات من إنتاج.
+Set {0} on the asset or category.,مجموعة {0} في أصل أو فئة.
 Settings,الإعدادات
 Settled,مسوّى
 Severity,الشدة
@@ -1105,20 +1136,20 @@ Signature,التوقيع
 Silent,Silent
 Site,الموقع
 Size,حجم
-SLA Breach,SLA Breach
+SLA Breach,اتفاقية مستوى الخدمة خرق
 SLA Due,SLA مستحق
 SLA Hours,SLA ساعات
 SME Microfinance,التمويل متناهي الصغر
 SME Retail Finance,تمويل المنشآت والتجزئة
 Snapshot Time,لقطة الوقت
 Source,المصدر
-Source of funding: e.g. bank or accounts payable (Cr on acquisition).,Source of funding: e.g. bank or accounts payable (Cr on acquisition).
+Source of funding: e.g. bank or accounts payable (Cr on acquisition).,المصدر من funding: e.g. بنك أو الحسابات دائن (Cr في acquisition).
 Spa,Spa
 Spa Linen,Spa Linen
-Stable identifier for mobile scan APIs (e.g. FA name or UUID).,Stable identifier for mobile scan APIs (e.g. FA name or UUID).
+Stable identifier for mobile scan APIs (e.g. FA name or UUID).,Stable معرّف لـ جوال scan واجهات برمجة التطبيقات (e.g. FA اسم أو UUID).
 Staff Uniform,Staff Uniform
 Standard,معيار
-Star Classification,Star Classification
+Star Classification,Star تصنيف
 Start Date,تاريخ البدء
 Status,الحالة
 Status Name,اسم الحالة
@@ -1135,35 +1166,35 @@ Submit entries automatically,إرسال قيود تلقائيًا
 Submit only after workflow status is Approved.,إرسال فقط بعد سير عمل الحالة هو معتمد.
 Submitted,مُرسل
 Success,نجاح
-Suggested (IAS 16),Suggested (IAS 16)
+Suggested (IAS 16),مقترح (IAS 16)
 Suite,Suite
 Supplier,المورد
 Supplier Reference,المورد المرجع
 Supporting Attachment,مرفق داعم
-SVG Content,SVG Content
+SVG Content,SVG محتوى
 Swimming Pool,Swimming Pool
 System Automation,System Automation
 System Group,النظام مجموعة
 System Manager,مدير النظام
-System suggestion for this period; adjust posting date or units (UoP) and match your policy.,System suggestion for this period; adjust posting date or units (Uo P) and match your policy.
+System suggestion for this period; adjust posting date or units (UoP) and match your policy.,System suggestion لـ هذا فترة; ضبط posting تاريخ أو وحدات (Uo P) و مطابقة خاصتك سياسة.
 Table Linen,Table Linen
 Tagged,Tagged
 tagged,tagged
 Task List,قائمة المهام
 Tax,ضريبة
-Temperature,Temperature
+Temperature,درجة الحرارة
 Template Name,اسم القالب
 Tenant (Customer),المستأجر (العميل)
 Text,Text
-This asset is already capitalized.,This asset is already capitalized.
+This asset is already capitalized.,هذا أصل هو بالفعل capitalized.
 This Month,هذا الشهر
 This policy is disabled.,هذا سياسة هو معطّل.
 This Week,هذا الأسبوع
-Threshold Breach,Threshold Breach
+Threshold Breach,عتبة خرق
 Timezone,المنطقة الزمنية
 Title,العنوان
-To Hotel Property,To Hotel Property
-To Hotel Room,To Hotel Room
+To Hotel Property,إلى Hotel عقار
+To Hotel Room,إلى Hotel غرفة
 To Location,إلى الموقع
 To Property,إلى عقار
 To Room,إلى غرفة
@@ -1175,9 +1206,10 @@ Total active assets,الإجمالي نشط أصول
 Total Assets,الإجمالي أصول
 Total Attachments,الإجمالي مرفقات
 Total estimated units (UoP),Total estimated units (Uo P)
-Total estimated units is required for units-of-production depreciation.,Total estimated units is required for units-of-production depreciation.
-Total net book value,Total net book value
-Total Rooms,Total Rooms
+Total estimated units is required for units-of-production depreciation.,الإجمالي estimated وحدات مطلوب لـ وحدات من إنتاج استهلاك.
+Total net book value,الإجمالي صافي book قيمة
+Total Premium,الإجمالي متميز
+Total Rooms,الإجمالي الغرف
 Tourism,السياحة
 Tracking,تتبع
 Trading,التجارة
@@ -1188,26 +1220,26 @@ Transfer Owner,تحويل المالك
 transferred,حُوّل
 Trial Balance,ميزان المراجعة
 Type,النوع
-Typed name or reference; use attachment for captured signature image.,Typed name or reference; use attachment for captured signature image.
+Typed name or reference; use attachment for captured signature image.,Typed اسم أو مرجع; استخدام مرفق لـ captured توقيع صورة.
 Unable to process RFID scan.,Unable to process RFID scan.
 Unauthorized Movement,Unauthorized Movement
 Under Review,قيد المراجعة
 under_maintenance,تحت صيانة
-Uninsured Assets Report,Uninsured Assets Report
+Uninsured Assets Report,Uninsured الأصول تقرير
 Unit,وحدة
 Unit Inventory,مخزون الوحدات
 Unit inventory & sales readiness,مخزون الوحدات وجاهزية البيع
 Unit inventory overview,نظرة عامة على مخزون الوحدات
 Unit Reservation,حجز وحدة
 Unit Reservation Register,سجل حجز الوحدات
-Units depreciated to date,Units depreciated to date
+Units depreciated to date,وحدات depreciated إلى التاريخ
 Units of Production,وحدات من إنتاج
 Units this run (UoP),وحدات هذا تشغيل (Uo P)
 Unknown,غير معروف
 Unknown asset,غير معروف أصل
 Unknown RFID gateway.,غير معروف RFID بوابة .
-Unknown wizard type.,غير معروف معالج النوع .
-Unknown wizard type: {0},غير معروف معالج النوع : { 0 }
+Unknown wizard type.,غير معروف معالج نوع.
+Unknown wizard type: {0},غير معروف معالج نوع: {0}
 Unrated,Unrated
 Unscanned Assets,Unscanned Assets
 Unusual movement: {0} RFID moves in {1} minutes.,Unusual movement: {0} RFID moves in {1} minutes.
@@ -1216,35 +1248,35 @@ Uploaded By,رُفع بواسطة
 Uptime (hours),وقت التشغيل (ساعات)
 Usage Count,الاستخدام عدد
 Useful life (months),Useful life (months)
-Useful life in months is required for straight-line depreciation.,Useful life in months is required for straight-line depreciation.
+Useful life in months is required for straight-line depreciation.,Useful life في الأشهر هو مطلوب لـ straight خط استهلاك.
 User,مستخدم
 Utilization,استخدام
 Validation,التحقق
 Valuation Basis,Valuation Basis
-Value,القيمة
+Value,قيمة
 Vehicle Finance,تمويل المركبات
-Verification date,Verification date
+Verification date,التحقق التاريخ
 Verified by,مُحقَّق بواسطة
 Verify,تحقق
 Vibration,Vibration
-Video,Video
+Video,فيديو
 Warehouse,المستودع
 Warning Threshold,تحذير عتبة
 Warranty,الضمان
-Warranty & supply chain,Warranty & supply chain
-Warranty end,الضمان النهاية
+Warranty & supply chain,الضمان و مستلزمات سلسلة
+Warranty end,الضمان نهاية
 Warranty End Date,تاريخ الضمان النهاية
-Warranty Expiring Assets,Warranty Expiring Assets
+Warranty Expiring Assets,الضمان Expiring الأصول
 Warranty reference / policy,الضمان مرجع / سياسة
 Warranty start,الضمان بدء
 Warranty Supplier,الضمان المورد
-Warranty terms / coverage,Warranty terms / coverage
+Warranty terms / coverage,الضمان فترات / coverage
 Warranty vendor,الضمان مورد
 Warranty Warning,الضمان تحذير
 Wash Count,Wash Count
 Washed,Washed
-Watch,Watch
-Wing / Zone,Wing / Zone
+Watch,مراقبة
+Wing / Zone,Wing / منطقة
 Wizard Data,معالج بيانات
 Wizard executor not implemented.,Wizard executor not implemented.
 Wizard session was cancelled.,معالج جلسة كان أُلغي.
@@ -1257,13 +1289,14 @@ Workspace {0} not found.,لم يُعثر على مساحة العمل {0}
 Workspaces,مساحات العمل
 Write-Off Amount,كتابة إيقاف المبلغ
 Write-Off Reason,كتابة إيقاف السبب
+Year,السنة
 Yesterday,أمس
 You are ready to work in Core ERP.,أنت جاهز للعمل في ERP الأساسي.
 zebra,zebra
 Zone,منطقة
 {0} is required.,{0} مطلوب
-{0} must be unique. Existing asset: {1},{0} must be unique. Existing asset: {1}
-{0}: account must belong to the same company.,يجب أن ينتمي {0}: حساب لنفس الشركة.
+{0} must be unique. Existing asset: {1},{0} يجب يكون فريد. Existing أصل: {1}
+{0}: account must belong to the same company.,يجب أن {0}: حساب ينتمي إلى نفس شركة.
 {0}: invalid account for company.,{0}: غير صالح حساب لـ الشركة.
 {0}: invalid GL account.,{0}: غير صالح GL حساب.
 {0}: must be a leaf account.,يجب أن {0}: يكون a ورقة حساب.

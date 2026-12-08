@@ -5,8 +5,26 @@
  "docstatus": 0,
  "doctype": "Report",
  "filters": [
-  {"fieldname": "company", "fieldtype": "Link", "label": "Company", "options": "Company"},
-  {"fieldname": "branch", "fieldtype": "Link", "label": "Branch", "options": "Branch"}
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "label": "Branch",
+   "options": "Branch"
+  },
+  {
+   "fieldname": "activity",
+   "fieldtype": "Link",
+   "label": "Activity",
+   "options": "Activity",
+   "reqd": 0,
+   "width": "180px"
+  }
  ],
  "is_standard": "Yes",
  "module": "Omnexa Fixed Assets",
@@ -15,9 +33,19 @@
  "report_name": "Missing Linen",
  "report_type": "Script Report",
  "roles": [
-  {"role": "System Manager"},
-  {"role": "Hotel Asset Admin"},
-  {"role": "Housekeeping Supervisor"},
-  {"role": "Auditor"}
- ]
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Hotel Asset Admin"
+  },
+  {
+   "role": "Housekeeping Supervisor"
+  },
+  {
+   "role": "Auditor"
+  }
+ ],
+ "modified": "2026-12-08 00:00:00.000000",
+ "modified_by": "Administrator"
 }
