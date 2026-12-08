@@ -1,23 +1,23 @@
 {
  "charts": [
   {
-   "chart_name": "OMX FA INS \u2014 Policies by status",
+   "chart_name": "OMX FA INS — Policies by status",
    "label": "Policies by status"
   },
   {
-   "chart_name": "OMX FA INS \u2014 Claims by status",
+   "chart_name": "OMX FA INS — Claims by status",
    "label": "Claims by status"
   },
   {
-   "chart_name": "OMX FA INS \u2014 Policies by coverage",
+   "chart_name": "OMX FA INS — Policies by coverage",
    "label": "Policies by coverage"
   },
   {
-   "chart_name": "OMX FA INS \u2014 Claims filed trend",
+   "chart_name": "OMX FA INS — Claims filed trend",
    "label": "Claims filed trend"
   },
   {
-   "chart_name": "OMX FA INS \u2014 New policies trend",
+   "chart_name": "OMX FA INS — New policies trend",
    "label": "New policies trend"
   }
  ],
@@ -37,7 +37,7 @@
    "hidden": 0,
    "icon": "es-line-zap",
    "is_query_report": 0,
-   "label": "\ud83d\udccb Master data",
+   "label": "📋 Master data",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -69,7 +69,7 @@
    "hidden": 0,
    "icon": "es-line-zap",
    "is_query_report": 0,
-   "label": "\u2699\ufe0f Operations",
+   "label": "⚙️ Operations",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -123,7 +123,7 @@
    "hidden": 0,
    "icon": "es-line-dashboard",
    "is_query_report": 0,
-   "label": "\ud83d\udcca Analytics",
+   "label": "📊 Analytics",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -292,37 +292,12 @@
    "type": "Report"
   },
   {
-   "color": "Purple",
-   "doc_view": "List",
-   "icon": "es-line-filetype",
-   "label": "New Insurance Policy",
-   "link_to": "Insurance Policy",
-   "type": "DocType"
-  },
-  {
-   "color": "Orange",
-   "doc_view": "List",
-   "icon": "es-line-filetype",
-   "label": "Insurance Claims",
-   "link_to": "Insurance Claim",
-   "type": "DocType"
-  },
-  {
    "color": "Green",
    "doc_view": "",
    "icon": "es-line-link",
    "label": "Fixed Assets",
    "type": "URL",
    "url": "/app/fixed-assets"
-  },
-  {
-   "color": "Red",
-   "doc_view": "",
-   "icon": "es-line-reports",
-   "label": "Asset Insurance Register",
-   "link_to": "Asset Insurance Register",
-   "report_ref_doctype": "Insurance Policy",
-   "type": "Report"
   },
   {
    "color": "Green",
