@@ -24,7 +24,7 @@
  "doctype": "Workspace",
  "for_user": "",
  "hide_custom": 0,
- "icon": "folder-normal",
+ "icon": "assets",
  "idx": 0,
  "is_hidden": 0,
  "label": "Fixed assets",
@@ -1317,7 +1317,7 @@
    "type": "Link"
   }
  ],
- "modified": "2026-12-08 15:27:31.318988",
+ "modified": "2026-12-09 00:18:46.312907",
  "modified_by": "Administrator",
  "module": "Omnexa Fixed Assets",
  "name": "Fixed assets",

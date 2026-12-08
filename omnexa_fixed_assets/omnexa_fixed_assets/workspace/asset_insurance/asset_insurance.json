@@ -1,23 +1,23 @@
 {
  "charts": [
   {
-   "chart_name": "OMX FA INS — Policies by status",
+   "chart_name": "OMX FA INS \u2014 Policies by status",
    "label": "Policies by status"
   },
   {
-   "chart_name": "OMX FA INS — Claims by status",
+   "chart_name": "OMX FA INS \u2014 Claims by status",
    "label": "Claims by status"
   },
   {
-   "chart_name": "OMX FA INS — Policies by coverage",
+   "chart_name": "OMX FA INS \u2014 Policies by coverage",
    "label": "Policies by coverage"
   },
   {
-   "chart_name": "OMX FA INS — Claims filed trend",
+   "chart_name": "OMX FA INS \u2014 Claims filed trend",
    "label": "Claims filed trend"
   },
   {
-   "chart_name": "OMX FA INS — New policies trend",
+   "chart_name": "OMX FA INS \u2014 New policies trend",
    "label": "New policies trend"
   }
  ],
@@ -37,7 +37,7 @@
    "hidden": 0,
    "icon": "es-line-zap",
    "is_query_report": 0,
-   "label": "📋 Master data",
+   "label": "\ud83d\udccb Master data",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -69,7 +69,7 @@
    "hidden": 0,
    "icon": "es-line-zap",
    "is_query_report": 0,
-   "label": "⚙️ Operations",
+   "label": "\u2699\ufe0f Operations",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -123,7 +123,7 @@
    "hidden": 0,
    "icon": "es-line-dashboard",
    "is_query_report": 0,
-   "label": "📊 Analytics",
+   "label": "\ud83d\udcca Analytics",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -178,7 +178,7 @@
    "type": "Link"
   }
  ],
- "modified": "2026-12-07 22:32:49.111991",
+ "modified": "2026-12-09 00:18:12.109929",
  "modified_by": "Administrator",
  "module": "Omnexa Fixed Assets",
  "name": "Asset Insurance",
@@ -290,6 +290,22 @@
    "link_to": "Claims Register",
    "report_ref_doctype": "Insurance Claim",
    "type": "Report"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "New Insurance Policy",
+   "link_to": "Insurance Policy",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Insurance Claims",
+   "link_to": "Insurance Claim",
+   "type": "DocType"
   },
   {
    "color": "Green",
