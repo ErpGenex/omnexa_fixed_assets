@@ -268,7 +268,7 @@ TRANSLATIONS: dict[str, str] = {
 	"Generate / Refresh Codes": "إنشاء / تحديث الرموز",
 	"GL": "الأستاذ العام",
 	"GL & hierarchy": "الأستاذ العام والتسلسل الهرمي",
-	"GL Account": "حساب الأستاذ العام",
+	"Chart of Account": "حساب الأستاذ العام",
 	"GL Account {0} does not exist.": "حساب الأستاذ العام {0} غير موجود.",
 	"GL Accounts": "حسابات الأستاذ العام",
 	"GL accounts": "حسابات الأستاذ العام",

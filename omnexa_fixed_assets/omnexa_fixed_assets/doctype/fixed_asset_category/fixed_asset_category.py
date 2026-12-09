@@ -39,7 +39,7 @@ class FixedAssetCategory(NestedSet):
 
 	def _validate_leaf_gl_account(self, account_name: str, label):
 		row = frappe.db.get_value(
-			"GL Account",
+			"Chart of Account",
 			account_name,
 			["company", "is_group"],
 			as_dict=True,

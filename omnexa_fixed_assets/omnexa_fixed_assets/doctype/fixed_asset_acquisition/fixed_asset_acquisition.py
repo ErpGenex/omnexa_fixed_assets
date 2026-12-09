@@ -43,7 +43,7 @@ class FixedAssetAcquisition(Document):
 
 	def _validate_credit_account(self):
 		row = frappe.db.get_value(
-			"GL Account",
+			"Chart of Account",
 			self.credit_account,
 			["company", "is_group"],
 			as_dict=True,

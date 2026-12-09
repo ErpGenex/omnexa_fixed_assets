@@ -432,7 +432,7 @@
    "is_query_report": 0,
    "label": "GL Account",
    "link_count": 0,
-   "link_to": "GL Account",
+   "link_to": "Chart of Account",
    "link_type": "DocType",
    "onboard": 0,
    "type": "Link"
@@ -1572,7 +1572,7 @@
    "color": "Blue",
    "doc_view": "List",
    "label": "GL Account",
-   "link_to": "GL Account",
+   "link_to": "Chart of Account",
    "type": "DocType"
   },
   {

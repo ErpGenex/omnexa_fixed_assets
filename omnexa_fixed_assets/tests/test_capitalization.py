@@ -75,7 +75,7 @@ class TestFixedAssetCapitalization(FrappeTestCase):
 		return doc.name
 
 	def _gl(self, number, name, company=None):
-		d = frappe.new_doc("GL Account")
+		d = frappe.new_doc("Chart of Account")
 		d.company = company or self.company
 		d.account_number = number
 		d.account_name = name

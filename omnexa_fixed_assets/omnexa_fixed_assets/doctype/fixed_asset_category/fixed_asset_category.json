@@ -140,21 +140,21 @@
    "fieldname": "asset_gl_account",
    "fieldtype": "Link",
    "label": "Asset account",
-   "options": "GL Account",
+   "options": "Chart of Account",
    "description": "Capitalized cost (Dr on acquisition)"
   },
   {
    "fieldname": "accumulated_depreciation_gl_account",
    "fieldtype": "Link",
    "label": "Accumulated depreciation",
-   "options": "GL Account",
+   "options": "Chart of Account",
    "description": "Contra-asset (Cr on depreciation)"
   },
   {
    "fieldname": "depreciation_expense_gl_account",
    "fieldtype": "Link",
    "label": "Depreciation expense",
-   "options": "GL Account",
+   "options": "Chart of Account",
    "description": "Profit and loss expense (Dr on depreciation)"
   },
   {

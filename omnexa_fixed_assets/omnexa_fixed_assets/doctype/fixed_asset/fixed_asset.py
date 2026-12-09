@@ -122,7 +122,7 @@ class FixedAsset(Document):
 			if not acc:
 				frappe.throw(_("Set {0} on the asset or category.").format(label), title=_("GL"))
 			row = frappe.db.get_value(
-				"GL Account",
+				"Chart of Account",
 				acc,
 				["company", "is_group"],
 				as_dict=True,

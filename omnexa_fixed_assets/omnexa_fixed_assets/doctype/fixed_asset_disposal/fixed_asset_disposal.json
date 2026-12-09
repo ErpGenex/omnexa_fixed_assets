@@ -161,14 +161,14 @@
    "fieldname": "cash_account",
    "fieldtype": "Link",
    "label": "Cash / bank account",
-   "options": "GL Account",
+   "options": "Chart of Account",
    "reqd": 1
   },
   {
    "fieldname": "gain_or_loss_account",
    "fieldtype": "Link",
    "label": "Gain or loss on disposal (P&L)",
-   "options": "GL Account",
+   "options": "Chart of Account",
    "reqd": 1,
    "description": "Credit for gain, debit for loss (balancing line)."
   },

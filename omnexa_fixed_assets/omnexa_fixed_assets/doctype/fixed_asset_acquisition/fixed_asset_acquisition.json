@@ -116,7 +116,7 @@
    "fieldname": "credit_account",
    "fieldtype": "Link",
    "label": "Credit account (cash / payables)",
-   "options": "GL Account",
+   "options": "Chart of Account",
    "reqd": 1,
    "description": "Source of funding: e.g. bank or accounts payable (Cr on acquisition)."
   },

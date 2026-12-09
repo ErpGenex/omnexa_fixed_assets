@@ -364,19 +364,19 @@
    "fieldname": "asset_gl_account",
    "fieldtype": "Link",
    "label": "Asset account",
-   "options": "GL Account"
+   "options": "Chart of Account"
   },
   {
    "fieldname": "accumulated_depreciation_gl_account",
    "fieldtype": "Link",
    "label": "Accumulated depreciation account",
-   "options": "GL Account"
+   "options": "Chart of Account"
   },
   {
    "fieldname": "depreciation_expense_gl_account",
    "fieldtype": "Link",
    "label": "Depreciation expense account",
-   "options": "GL Account"
+   "options": "Chart of Account"
   },
   {
    "fieldname": "tab_break_identification",

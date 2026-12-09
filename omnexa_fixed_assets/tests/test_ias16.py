@@ -101,7 +101,7 @@ class TestIAS16Posting(FrappeTestCase):
 		return doc.name
 
 	def _gl(self, number, name):
-		d = frappe.new_doc("GL Account")
+		d = frappe.new_doc("Chart of Account")
 		d.company = self.company
 		d.account_number = number
 		d.account_name = name

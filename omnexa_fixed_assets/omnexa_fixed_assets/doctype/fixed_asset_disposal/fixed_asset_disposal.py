@@ -38,7 +38,7 @@ class FixedAssetDisposal(Document):
 	def _validate_accounts(self):
 		for field, label in (("cash_account", _("Cash / bank account")), ("gain_or_loss_account", _("Gain or loss"))):
 			acc = self.get(field)
-			row = frappe.db.get_value("GL Account", acc, ["company", "is_group"], as_dict=True)
+			row = frappe.db.get_value("Chart of Account", acc, ["company", "is_group"], as_dict=True)
 			if not row or row.company != self.company:
 				frappe.throw(_("{0}: invalid GL account.").format(label), title=_("GL"))
 			if row.is_group:

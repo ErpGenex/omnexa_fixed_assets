@@ -131,7 +131,7 @@ def _credit_account(company: str, *exclude: str) -> str:
 
 	def _first_match(filters: dict) -> str | None:
 		for name in frappe.get_all(
-			"GL Account",
+			"Chart of Account",
 			filters=filters,
 			pluck="name",
 			order_by="name asc",
@@ -150,7 +150,7 @@ def _credit_account(company: str, *exclude: str) -> str:
 		if n:
 			return n
 	for row in frappe.get_all(
-		"GL Account",
+		"Chart of Account",
 		filters={"company": company, "is_group": 0},
 		fields=["name", "account_type"],
 		order_by="name asc",
