@@ -7,9 +7,13 @@ from frappe.model.document import Document
 
 from omnexa_fixed_assets.utils.hotel_field_defaults import sync_hotel_fields_from_fixed_asset
 from omnexa_fixed_assets.utils.hotel_guard import enforce_hotel_feature_enabled
+from omnexa_accounting.utils.enterprise_codes import ensure_invoice_name
 
 
 class HotelAssetInspection(Document):
+
+	def autoname(self):
+		ensure_invoice_name(self, prefix="HAI-", digits=5)
 	def validate(self):
 		enforce_hotel_feature_enabled()
 		sync_hotel_fields_from_fixed_asset(self)
