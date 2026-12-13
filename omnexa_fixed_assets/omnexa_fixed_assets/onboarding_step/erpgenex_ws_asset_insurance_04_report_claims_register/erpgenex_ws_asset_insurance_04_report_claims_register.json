@@ -1,0 +1,23 @@
+{
+ "action": "View Report",
+ "action_label": "Open report",
+ "creation": "2026-12-14 00:45:40.872218",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "idx": 0,
+ "is_complete": 0,
+ "is_single": 0,
+ "is_skipped": 0,
+ "modified": "2026-12-14 00:45:40.872218",
+ "modified_by": "Administrator",
+ "name": "ERPGENEX-WS-asset_insurance-04-report-claims_register",
+ "owner": "Administrator",
+ "reference_report": "Claims Register",
+ "report_description": "Operational follow-up using **Claims Register**.",
+ "report_reference_doctype": "Insurance Claim",
+ "report_type": "Script Report",
+ "show_form_tour": 0,
+ "show_full_form": 0,
+ "title": "Open report Claims Register",
+ "validate_action": 1
+}
