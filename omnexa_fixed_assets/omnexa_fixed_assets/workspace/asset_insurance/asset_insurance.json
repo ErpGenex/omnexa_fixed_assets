@@ -178,7 +178,7 @@
    "type": "Link"
   }
  ],
- "modified": "2026-12-14 00:27:42.559253",
+ "modified": "2026-12-14 08:12:09.677248",
  "modified_by": "Administrator",
  "module": "Omnexa Fixed Assets",
  "name": "Asset Insurance",
@@ -207,6 +207,54 @@
  "roles": [],
  "sequence_id": 28.0,
  "shortcuts": [
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Insurance Company",
+   "link_to": "Insurance Company",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Insurance Coverage Type",
+   "link_to": "Insurance Coverage Type",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Insurance Policy",
+   "link_to": "Insurance Policy",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Insurance Renewal",
+   "link_to": "Insurance Renewal",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Insurance Incident",
+   "link_to": "Insurance Incident",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Insurance Claim",
+   "link_to": "Insurance Claim",
+   "type": "DocType"
+  },
   {
    "color": "Teal",
    "doc_view": "",
