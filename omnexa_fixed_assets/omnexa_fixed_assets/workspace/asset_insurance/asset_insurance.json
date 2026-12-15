@@ -293,7 +293,7 @@
   },
   {
    "color": "Purple",
-   "doc_view": "List",
+   "doc_view": "New",
    "icon": "es-line-filetype",
    "label": "New Insurance Policy",
    "link_to": "Insurance Policy",
@@ -314,15 +314,6 @@
    "label": "Fixed Assets",
    "type": "URL",
    "url": "/app/fixed-assets"
-  },
-  {
-   "color": "Red",
-   "doc_view": "",
-   "icon": "es-line-reports",
-   "label": "Asset Insurance Register",
-   "link_to": "Asset Insurance Register",
-   "report_ref_doctype": "Insurance Policy",
-   "type": "Report"
   },
   {
    "color": "Green",
