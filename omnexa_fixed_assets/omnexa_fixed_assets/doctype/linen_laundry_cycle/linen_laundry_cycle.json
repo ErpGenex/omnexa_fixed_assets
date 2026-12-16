@@ -163,7 +163,8 @@
    "read": 1,
    "report": 1,
    "role": "System Manager",
-   "write": 1
+   "write": 1,
+   "cancel": 1
   },
   {
    "create": 1,
@@ -174,7 +175,8 @@
    "read": 1,
    "report": 1,
    "role": "Hotel Asset Admin",
-   "write": 1
+   "write": 1,
+   "cancel": 1
   },
   {
    "create": 1,
