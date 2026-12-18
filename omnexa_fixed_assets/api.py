@@ -173,6 +173,7 @@ def ingest_asset_meter_reading(
 	payload_json: str | None = None,
 ):
 	"""Telemetry ingestion endpoint (industrial connector friendly)."""
+	frappe.has_permission("Fixed Asset", "write", throw=True)
 	if not asset:
 		frappe.throw(_("Asset is required."))
 	if not frappe.db.exists("Fixed Asset", asset):
@@ -378,6 +379,7 @@ def get_hotel_assets_portal_context(company: str | None = None, branch: str | No
 @frappe.whitelist()
 def get_hotel_assets_dashboard_data(company: str | None = None, branch: str | None = None):
 	"""Aggregate KPIs and breakdowns for the hotel asset management dashboard."""
+	frappe.has_permission("Fixed Asset", "read", throw=True)
 	if frappe.session.user in ("", "Guest"):
 		frappe.throw(_("Login required"))
 
@@ -934,6 +936,7 @@ def submit_inspection(
 @frappe.whitelist(methods=["GET", "POST"])
 def get_asset_command_center(company: str, branch: str | None = None):
 	"""Command Center payload: critical assets, alerts, health/risk and compliance KPIs."""
+	frappe.has_permission("Fixed Asset", "read", throw=True)
 	if not company:
 		frappe.throw(_("Company is required."))
 	asset_filters = {"company": company
@@ -1066,6 +1069,7 @@ def _hospitality_command_center_kpis(asset_filters: dict) -> dict:
 @frappe.whitelist(methods=["GET", "POST"])
 def get_reliability_analytics_workbench(company: str, branch: str | None = None, from_date: str | None = None, to_date: str | None = None):
 	"""Reliability workbench payload: mtbf/mttr trends + failure pareto."""
+	frappe.has_permission("Fixed Asset", "read", throw=True)
 	if not company:
 		frappe.throw(_("Company is required."))
 	filters = {"company": company
