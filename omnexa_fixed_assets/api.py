@@ -133,6 +133,7 @@ def run_monthly_depreciation_batch(
 @frappe.whitelist()
 def run_auto_depreciation_policy_now(policy_name: str, posting_date: str | None = None):
 	"""Run one auto-depreciation policy immediately from its form."""
+	frappe.has_permission("Fixed Asset Auto Depreciation Policy", "write", throw=True)
 	if not policy_name:
 		frappe.throw(_("Policy name is required."))
 
@@ -1168,6 +1169,7 @@ def get_condition_monitoring_console(company: str, branch: str | None = None, as
 @frappe.whitelist(methods=["POST"])
 def create_work_order_from_alert(alert_name: str, work_order_type: str = "Inspection-Triggered", priority: str = "High"):
 	"""Create maintenance work order from an open alert."""
+	frappe.has_permission("Asset Alert", "write", throw=True)
 	if not alert_name:
 		frappe.throw(_("Alert name is required."))
 	alert = frappe.get_doc("Asset Alert", alert_name)
